@@ -148,8 +148,8 @@ If the project is continued despite this result:
 1. **Run a harder test, registered before it starts.** Full-length studies or real PDFs, errors that need several sections or a supplement, a pilot so the baseline is well below 100 %, and also a smaller model. Keep this result on record.
 2. **If the value lies elsewhere, say so and test that.** For example refusing where journal rules require it, making no unverified statements about standards, and tying findings to sources. This moves the goal after a result, so it must be said openly and registered before a new run.
 3. **Cut the reports.** Fewer, ranked findings; default severities lowered; statement-type findings grouped.
-4. **Check the rules yourself** before anyone relies on them. (Done since: the maintainer has checked all 29.)
+4. **Check the rules yourself** before anyone relies on them. (Done since: the maintainer checked all 29. Two have since had a citation corrected and wait for a re-check.)
 
 ## Release readiness
 
-**Not ready for release.** The stop rule is met and the only evidence is self-made. The project was stopped on this result on 29 December 2026. This repository publishes the draft as it stands, not as a release. The maintainer has since checked all 29 rules (a release needs at least 15); the benchmark has not been repeated.
+**Not ready for release.** The stop rule is met and the only evidence is self-made. The project was stopped on this result on 29 December 2026. This repository publishes the draft as it stands, not as a release. The maintainer has since checked all 29 rules (a release needs at least 15). Two have since had a citation corrected and wait for a re-check. The benchmark has not been repeated.

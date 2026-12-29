@@ -80,7 +80,7 @@ Applies when: The study compares two or more products or systems.
 
 ## GS-04 Compared systems are modelled on the same basis
 
-Default severity: major · judgement: partial (Whether a difference favours one side can need expert knowledge) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether a difference favours one side can need expert knowledge) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -101,7 +101,7 @@ Applies when: The study compares two or more products or systems.
 - Different data sources are acceptable if the study shows their quality is comparable or tests the effect.
 - Truly identical parts may be left out of every alternative if the study says so.
 
-**Sources:** ILCD-PROV 6.10 II (SHALL, p. 49: "addressed consistently for all systems to be compared"); ILCD-PROV 6.10 V (SHALL, p. 49: "they may be left out of all models"); ILCD-PROV 9.4 I (SHALL, p. 113: "methodological choices between compared systems shall be consistent")
+**Sources:** ILCD-PROV 6.10 II (SHALL, p. 49: "addressed consistently for all systems to be compared"); ILCD-PROV 6.10 V (SHALL, p. 49: "shall remain in the model"); ILCD-PROV 9.4 I (SHALL, p. 113: "methodological choices between compared systems shall be consistent")
 
 ## GS-05 Public comparative claims carry the required safeguards
 

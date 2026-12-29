@@ -2,7 +2,7 @@
  "generated_by": "scripts/build.py. Do not edit.",
  "ruleset_version": "0.1.0",
  "ruleset_status": "draft",
- "status_line": "Ruleset 0.1.0, DRAFT: 29 rules, 27 of them checked by the maintainer. Put this line in every report.",
+ "status_line": "Ruleset 0.1.0, DRAFT: 32 rules, 16 of them checked by the maintainer. Put this line in every report.",
  "rules": [
   {
    "id": "GS-01",
@@ -139,6 +139,10 @@
     {
      "document": "ILCD-PROV",
      "location": "6.11 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 VI"
     }
    ]
   },
@@ -210,6 +214,14 @@
     {
      "document": "ILCD-PROV",
      "location": "7.2.3 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.4.2 I"
     }
    ]
   },
@@ -235,6 +247,23 @@
     {
      "document": "ILCD-PROV",
      "location": "6.8.4 I"
+    }
+   ]
+  },
+  {
+   "id": "SB-04",
+   "title": "Offsets and outside carbon credits are kept out of the results",
+   "category": "system_boundary",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.6 VII"
     }
    ]
   },
@@ -347,6 +376,18 @@
     {
      "document": "ILCD-PROV",
      "location": "7.9.3 VIII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.9.3 III"
     }
    ]
   },
@@ -372,6 +413,14 @@
     {
      "document": "ILCD-PROV",
      "location": "7.9.3 VIII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
     }
    ]
   },
@@ -442,6 +491,31 @@
    ]
   },
   {
+   "id": "LI-08",
+   "title": "Field emissions are modelled for farm and forest products",
+   "category": "inventory",
+   "default_severity": "major",
+   "human_judgement": "required",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.4.1 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.4.1 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.4.1 I"
+    }
+   ]
+  },
+  {
    "id": "IA-01",
    "title": "Impact categories and methods are named, versioned and fit the goal",
    "category": "impact_assessment",
@@ -483,7 +557,7 @@
    "title": "Characterisation factors and the climate metric are stated",
    "category": "impact_assessment",
    "default_severity": "moderate",
-   "human_judgement": "none",
+   "human_judgement": "partial",
    "study_types": [
     "single_system",
     "comparison"
@@ -697,7 +771,7 @@
    "id": "RC-01",
    "title": "Enough is disclosed to repeat the study",
    "category": "reporting",
-   "default_severity": "moderate",
+   "default_severity": "major",
    "human_judgement": "partial",
    "study_types": [
     "single_system",
@@ -790,6 +864,27 @@
     {
      "document": "ILCD-PROV",
      "location": "10.3 I"
+    }
+   ]
+  },
+  {
+   "id": "RC-05",
+   "title": "A stated critical review can be traced",
+   "category": "reporting",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.11 I"
     }
    ]
   }

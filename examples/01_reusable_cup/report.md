@@ -1,6 +1,6 @@
 # LCA Preflight report
 
-**Ruleset 0.1.0, DRAFT: 29 rules, 27 of them checked by the maintainer.**
+**Ruleset 0.1.0, DRAFT: 32 rules, 16 of them checked by the maintainer.**
 
 | Run record | |
 |---|---|
@@ -128,10 +128,10 @@ Moderate · high confidence · good practice · 1. Goal and scope; 2. Inventory 
 #### F-013 · SB-02 Exclusions and cut-off rules are stated and justified · missing information
 Moderate · high confidence · good practice · 1. Goal and scope · related: none
 
-- Evidence: "Cup lids are excluded from both systems." (1. Goal and scope)
-- Looked in: 1. Goal and scope; 2. Inventory: no cut-off rule, no mention of capital goods
-- Why it matters: Lids are excluded with no reason, no cut-off rule is stated, and capital goods such as the dishwasher are not mentioned.
-- To fix: Give the reason for each exclusion and the cut-off rule. If lids are the same for both cups and used equally often, say so.
+- Evidence: "Cup lids are excluded from both systems." (1. Goal and scope); "Per serving, washing uses 0.03 kWh of electricity, 0.5 L of water and 0.6 g of detergent." (2. Inventory)
+- Looked in: 1. Goal and scope; 2. Inventory: no cut-off rule, no mention of capital goods; 2. Inventory: nothing on what happens to the waste water from washing
+- Why it matters: Lids are excluded with no reason, no cut-off rule is stated, and capital goods such as the dishwasher are not mentioned. The study also does not say what happens to the waste water from washing.
+- To fix: Give the reason for each exclusion and the cut-off rule. If lids are the same for both cups and used equally often, say so. Say whether waste water treatment is included.
 - Source: ILCD-PROV 6.6 V, VIII; 7.2.3 I
 
 #### F-014 · SB-03 Time, place and technology coverage are stated and matched by the data · missing information
@@ -240,10 +240,13 @@ Nothing found does not mean correct.
 ## Skipped
 
 - IA-03 Normalisation and weighting are disclosed and kept separate: No normalised, weighted or single-score results.
+- LI-08 Field emissions are modelled for farm and forest products: No farming or forestry is modelled and no farm crop is a main input.
+- RC-05 A stated critical review can be traced: The study claims no critical review and no ILCD compliance.
+- SB-04 Offsets and outside carbon credits are kept out of the results: No offsets, bought carbon credits or carbon-neutral claim.
 
 ## Limits of this check
 
-- Ruleset 0.1.0, DRAFT: 29 rules, 27 of them checked by the maintainer.
+- Ruleset 0.1.0, DRAFT: 32 rules, 16 of them checked by the maintainer.
 - Reporting and internal consistency only. No data were verified against databases, nothing in the inventory or impacts was recalculated, and ISO 14040 and 14044 requirements were not checked.
 - Table S1 and Figure 1 were not provided.
 - The study does not name its modelling approach. It was treated as attributional, going by its average grid mix.

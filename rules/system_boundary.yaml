@@ -45,14 +45,17 @@
   instructions:
     - List what is left out (processes, flows, capital goods, infrastructure, services, packaging, transport, business travel).
     - Check for a cut-off rule, a reason for each exclusion and the coverage reached.
-    - Check that the reasons relate to environmental relevance, not only to mass or to missing data.
+    - Check that missing data alone is not the reason for an exclusion. For an ILCD study, check the cut-off relates to overall environmental impact, not only to mass.
     - Compare the process description with the inventory for inputs that silently disappear.
+    - Check that waste and waste water are followed through treatment to disposal, or that the study says where it stops and why.
+    - For an ILCD comparison, check the cut-off is also met for mass and energy.
   required_evidence:
     - Quotes of exclusions and the cut-off rule, or where you looked.
   example_issues:
     - Capital goods are excluded as negligible with no estimate.
     - A 1% mass cut-off drops a small input with a potentially high impact, such as a catalyst with precious metals.
     - An input named in the process description is not in the inventory.
+    - Process waste water leaves the factory and its treatment is neither modelled nor mentioned.
   legitimate_exceptions:
     - Excluding capital goods or infrastructure can be justified for the goal.
     - A screening estimate showing that an input is minor is a valid reason.
@@ -60,12 +63,14 @@
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 V", page: 35, strength: shall, ilcd_marker: "ISO+", anchor: "foreseen to be excluded from the analysed system"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 VIII", page: 36, strength: shall, ilcd_marker: "ISO!", anchor: "shall generally relate to the quantitative degree of coverage"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.2.3 I", page: 56, strength: shall, ilcd_marker: "ISO+", anchor: "Justify and document exclusions"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 IV", page: 49, strength: shall, ilcd_marker: "none", anchor: "shall also be met for mass and energy"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.4.2 I", page: 89, strength: shall, ilcd_marker: "ISO!", anchor: "modelled consistently to the boundary between technosphere and ecosphere"}
   iso_pointer: ""
   default_severity: moderate
   human_judgement: partial
   judgement_note: Whether an excluded item could matter needs knowledge of the product system.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: SB-03
@@ -98,4 +103,33 @@
   judgement_note: Whether old or foreign data are representative is a judgement.
   automation: partial
   status: maintainer_checked
+  last_reviewed: "2026-12-29"
+
+- id: SB-04
+  title: Offsets and outside carbon credits are kept out of the results
+  category: system_boundary
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: The study mentions offsets, carbon credits, compensation, or carbon neutral or net zero results.
+  requirement_for: [ILCD]
+  instructions:
+    - Find offsets, bought carbon credits and similar measures outside the system, including behind claims such as carbon neutral.
+    - Check they are not inside the system boundary, not subtracted in the inventory or results, and not used to support a conclusion.
+  required_evidence:
+    - Quotes about the offsets or credits, and the results or claims they affect.
+  example_issues:
+    - Bought carbon credits are subtracted from the footprint.
+    - A product is called carbon neutral because its maker buys offsets.
+  legitimate_exceptions:
+    - Credits for co-products or recovered energy modelled inside the system are not offsets (LI-04, LI-05).
+    - A note that offsets were bought is not a problem if no result or conclusion uses them.
+    - Green electricity certificates are an electricity modelling choice (LI-06), not offsets.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 VII", page: 36, strength: shall, ilcd_marker: "ISO+", anchor: "shall not be integrated into the inventory"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: Whether a measure lies outside the system can need judgement.
+  automation: high
+  status: source_checked
   last_reviewed: "2026-12-29"

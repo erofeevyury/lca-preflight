@@ -2,6 +2,10 @@
 
 Versions follow [semantic versioning](https://semver.org). A version is a **release** only when at least 15 rules have been checked by the maintainer. Until then it is a draft, and every report says so.
 
+## Unreleased
+
+- Source register: publication details, licences and current ISO editions added, and ISO 14071:2024 listed. An author's name in NOTICE.md corrected.
+
 ## 0.1.0 draft (29 December 2026)
 
 First public draft. Not a release.

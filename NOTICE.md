@@ -14,7 +14,7 @@ The document allows reproduction provided the source is acknowledged. The quoted
 
 Some benchmark reviews and grades (case F01) quote short passages of:
 
-> J.-V. Oliver-Villanueva, B. Armengot-Carbó, E. Lorenzo-Saéz, V. Lerma-Arce (2025). *Sustainable Environmental Analysis of Wooden Boxes for Fruit and Vegetable Packaging and Transport in Comparison with Corrugated Cardboard Boxes.* Sustainability 17(2), 557. <https://doi.org/10.3390/su17020557>. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+> J.-V. Oliver-Villanueva, B. Armengot-Carbó, E. Lorenzo-Sáez, V. Lerma-Arce (2025). *Sustainable Environmental Analysis of Wooden Boxes for Fruit and Vegetable Packaging and Transport in Comparison with Corrugated Cardboard Boxes.* Sustainability 17(2), 557. <https://doi.org/10.3390/su17020557>. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The article itself is not redistributed here. The reviews are AI output and say nothing reliable about the article or its authors.
 

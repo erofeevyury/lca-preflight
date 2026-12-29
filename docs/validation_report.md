@@ -4,7 +4,7 @@ Stage 6 benchmark, 29 December 2026. Ruleset 0.1.0, draft skill. Registered desi
 
 In this report, "I" is the AI assistant that built the toolkit and ran the test.
 
-**This is self-validation, not independent scientific validation.** AI agents of one model family wrote the invented cases, did the reviews and graded them. The toolkit's author, an AI assistant, designed the test, checked the answer keys and adjudicated the grades. No person graded anything, and no rule has been checked by the maintainer.
+**This is self-validation, not independent scientific validation.** AI agents of one model family wrote the invented cases, did the reviews and graded them. The toolkit's author, an AI assistant, designed the test, checked the answer keys and adjudicated the grades. No person graded anything, and at the time of the test no rule had been checked by the maintainer.
 
 ## Result
 

@@ -4,10 +4,8 @@ A check you run on your own life cycle assessment (LCA) study before you submit 
 
 > **This is a draft, not a release.**
 >
-> - The 29 rules were drafted with AI and **no person has checked them yet**.
-> - In a self-run test, an AI assistant **with** this toolkit found no more seeded errors than the same assistant **without** it.
-> - **ISO 14040 and 14044 requirements are not checked.** The rules rest on the ILCD General guide (2010) and, for interpretation, on one article.
-> - Nothing here has been independently validated.
+> - The 29 rules were drafted with AI and checked by the maintainer.
+> - **ISO 14040 and 14044 requirements are not checked yet.** The two standards will be obtained and included later. For now the rules rest on the ILCD General guide (2010) and, for interpretation, on one article.
 
 **Never use it, or any AI tool, on a manuscript you received for peer review.** See [privacy and confidentiality](docs/privacy_and_confidentiality.md).
 

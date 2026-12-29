@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## RC-01 Enough is disclosed to repeat the study
 
-Default severity: moderate · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -31,7 +31,7 @@ Applies when: Always
 
 ## RC-02 Numbers, units and bases agree across the study
 
-Default severity: major · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -57,7 +57,7 @@ Applies when: Always
 
 ## RC-03 Abstract and conclusions match the reported results
 
-Default severity: major · judgement: partial (Deciding whether a summary is fair can need judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Deciding whether a summary is fair can need judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -79,7 +79,7 @@ Applies when: Always
 
 ## RC-04 Data and supplements are available as the study says
 
-Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · draft, not yet checked by the maintainer
+Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · checked by the maintainer
 
 Applies when: Always
 

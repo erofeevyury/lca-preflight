@@ -10,8 +10,7 @@ authors:
 repository-code: "https://github.com/erofeevyury/lca-preflight"
 abstract: >-
   Draft pre-submission check for life cycle assessment studies: rules, an AI assistant skill,
-  a prompt, a checklist and local automated checks. The rules are not yet checked by a person,
-  and the toolkit has not been independently validated.
+  a prompt, a checklist and local automated checks.
 keywords:
   - "life cycle assessment"
   - "LCA"

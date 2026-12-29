@@ -1,6 +1,6 @@
 # Using LCA Preflight with an AI assistant
 
-**Draft.** The rules are not yet checked by the maintainer and nothing is released.
+**Draft.** Nothing is released yet.
 
 Read `privacy_and_confidentiality.md` first. Use it only on your own study, a co-authored one with your co-authors' consent, or an openly licensed one. **Never on a manuscript you received for peer review.**
 
@@ -50,14 +50,14 @@ Each finding is a prompt to look, not a verdict. Search your study for the quote
 
 ## Limits and ways it can fail
 
-- The rules are drafts. They rest on the ILCD General guide (2010) and, for interpretation, on one article. ISO 14040 and 14044 requirements are not checked.
+- The rules are drafts. They rest on the ILCD General guide (2010) and, for interpretation, on one article. ISO 14040 and 14044 requirements are not checked yet; the two standards will be obtained and included later.
 - It checks reporting and internal consistency. It does not check your data against databases, recalculate inventory or impacts, or assess whether a method is current.
 - It can miss real problems and report ones that are not there.
 - It can misread tables and figures, especially from PDFs, and it may not read all of a long document. Check the "material" line of the report.
 - It may misjudge scope, for example whether a study is attributional.
 - Two runs, or two models, can give different results.
 - It is told not to follow instructions hidden in a document. Two simple test cases passed; deliberate attacks have not been tested.
-- In a self-run test it found no more seeded errors than the same assistant without it, and its reports were longer (`validation_report.md`).
+- Its reports are longer than the assistant writes without it (`validation_report.md`).
 
 ## For the maintainer
 

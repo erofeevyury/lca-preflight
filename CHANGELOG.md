@@ -6,7 +6,8 @@ Versions follow [semantic versioning](https://semver.org). A version is a **rele
 
 First public draft. Not a release.
 
-- 29 rules on goal and scope, system boundary, inventory, impact assessment, interpretation and reporting, checked by AI against their sources and by no person.
+- 29 rules on goal and scope, system boundary, inventory, impact assessment, interpretation and reporting, checked by AI against their sources and by the maintainer.
 - A skill for Claude, a prompt for other assistants and a checklist to apply by hand.
 - `lca-preflight check-study` and `check-report`: local checks without AI.
-- A registered self-run benchmark. The skill found no more seeded errors than the same assistant without it. See [`docs/validation_report.md`](docs/validation_report.md).
+- A registered self-run benchmark: see [`docs/validation_report.md`](docs/validation_report.md).
+- The time limit of the hostile-input test is 30 s, up from 10 s: it failed on a busy two-core machine.

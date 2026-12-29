@@ -120,7 +120,7 @@ Use the report format: Markdown by default, JSON on request. Say that findings a
 
 # Rule index
 
-**Status:** Ruleset 0.1.0, DRAFT: 29 rules, 0 of them checked by the maintainer. Not validated. Put this line in every report.
+**Status:** Ruleset 0.1.0, DRAFT: 29 rules, 29 of them checked by the maintainer. Put this line in every report.
 
 A rule applies if its study type fits and its condition is met. When unsure, apply it.
 
@@ -166,7 +166,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ### GS-01 The goal of the study is stated
 
-Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -190,7 +190,7 @@ Applies when: Always
 
 ### GS-02 Functional unit and reference flow are stated and used throughout
 
-Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -216,7 +216,7 @@ Applies when: Always
 
 ### GS-03 Compared alternatives deliver the same function
 
-Default severity: major · judgement: required (Whether two products are equivalent for their users needs knowledge of the product) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (Whether two products are equivalent for their users needs knowledge of the product) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -241,7 +241,7 @@ Applies when: The study compares two or more products or systems.
 
 ### GS-04 Compared systems are modelled on the same basis
 
-Default severity: major · judgement: partial (Whether a difference favours one side can need expert knowledge) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Whether a difference favours one side can need expert knowledge) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -266,7 +266,7 @@ Applies when: The study compares two or more products or systems.
 
 ### GS-05 Public comparative claims carry the required safeguards
 
-Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study states that one product is better than or equal to another, in a text meant for the public.
 
@@ -293,7 +293,7 @@ Applies when: The study states that one product is better than or equal to anoth
 
 ### GS-06 The modelling approach is stated and applied consistently
 
-Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -320,7 +320,7 @@ Applies when: Always
 
 ### SB-01 The system boundary is stated and consistent across the study
 
-Default severity: major · judgement: partial (A diagram may need the author to read it) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (A diagram may need the author to read it) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -347,7 +347,7 @@ Applies when: Always
 
 ### SB-02 Exclusions and cut-off rules are stated and justified
 
-Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -373,7 +373,7 @@ Applies when: Always
 
 ### SB-03 Time, place and technology coverage are stated and matched by the data
 
-Default severity: moderate · judgement: required (Whether old or foreign data are representative is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: required (Whether old or foreign data are representative is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -400,7 +400,7 @@ Applies when: Always
 
 ### LI-01 Data sources are traceable
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -425,7 +425,7 @@ Applies when: Always
 
 ### LI-02 Data quality is assessed and the data are plausible
 
-Default severity: moderate · judgement: required (Judging plausibility needs knowledge of the process) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: required (Judging plausibility needs knowledge of the process) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -450,7 +450,7 @@ Applies when: Always
 
 ### LI-03 Missing data, proxies and estimates are disclosed
 
-Default severity: moderate · judgement: partial (Whether a proxy is adequate is a judgement (see LI-02)) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a proxy is adequate is a judgement (see LI-02)) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -475,7 +475,7 @@ Applies when: Always
 
 ### LI-04 Multifunctional processes are handled openly and consistently
 
-Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: A process or the system delivers more than one useful product or function (co-products, by-products, waste treatment with recovery).
 
@@ -501,7 +501,7 @@ Applies when: A process or the system delivers more than one useful product or f
 
 ### LI-05 Recycling and end-of-life modelling is stated and counts no benefit twice
 
-Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The system uses recycled or recovered inputs, or recovers materials or energy.
 
@@ -527,7 +527,7 @@ Applies when: The system uses recycled or recovered inputs, or recovers material
 
 ### LI-06 Electricity modelling is stated and consistent
 
-Default severity: moderate · judgement: partial (Whether a contract-based supply may be used depends on the framework the study follows) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a contract-based supply may be used depends on the framework the study follows) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Electricity is used in the foreground system or is a relevant contributor.
 
@@ -552,7 +552,7 @@ Applies when: Electricity is used in the foreground system or is a relevant cont
 
 ### LI-07 Biogenic carbon, storage and long-term emissions are handled openly
 
-Default severity: major · judgement: partial (How to treat biogenic carbon depends on the product and the guidance followed) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (How to treat biogenic carbon depends on the product and the guidance followed) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The system includes biomass, land use or land use change, carbon stored in products or landfill, or emissions after 100 years.
 
@@ -579,7 +579,7 @@ Applies when: The system includes biomass, land use or land use change, carbon s
 
 ### IA-01 Impact categories and methods are named, versioned and fit the goal
 
-Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -604,7 +604,7 @@ Applies when: Always
 
 ### IA-02 Characterisation factors and the climate metric are stated
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -629,7 +629,7 @@ Applies when: Always
 
 ### IA-03 Normalisation and weighting are disclosed and kept separate
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study reports normalised, weighted or single-score results.
 
@@ -653,7 +653,7 @@ Applies when: The study reports normalised, weighted or single-score results.
 
 ### IA-04 Indicator results are not over-read
 
-Default severity: moderate · judgement: partial (Some statements across categories are defensible if their basis is clear) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Some statements across categories are defensible if their basis is clear) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -681,7 +681,7 @@ Applies when: Always
 
 ### IN-01 The main contributors and choices are identified
 
-Default severity: moderate · judgement: partial (Finding which choices matter can need scenario work that the check cannot do) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Finding which choices matter can need scenario work that the check cannot do) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -703,7 +703,7 @@ Applies when: Always
 
 ### IN-02 Sensitivity and uncertainty are addressed for what drives the results
 
-Default severity: moderate · judgement: required (Whether the tested items are the right ones is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: required (Whether the tested items are the right ones is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -728,7 +728,7 @@ Applies when: Always
 
 ### IN-03 Differences between alternatives are supported
 
-Default severity: major · judgement: required (Whether a difference is meaningful depends on uncertainty that the study can and cannot quantify) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (Whether a difference is meaningful depends on uncertainty that the study can and cannot quantify) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -753,7 +753,7 @@ Applies when: The study compares two or more products or systems.
 
 ### IN-04 Completeness and consistency are checked and reported
 
-Default severity: minor · judgement: partial (Whether an implicit check counts is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: minor · judgement: partial (Whether an implicit check counts is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -776,7 +776,7 @@ Applies when: Always
 
 ### IN-05 Conclusions stay within the goal, scope and limitations
 
-Default severity: major · judgement: required (How far results generalise is a scientific judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (How far results generalise is a scientific judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -802,7 +802,7 @@ Applies when: Always
 
 ### RC-01 Enough is disclosed to repeat the study
 
-Default severity: moderate · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -828,7 +828,7 @@ Applies when: Always
 
 ### RC-02 Numbers, units and bases agree across the study
 
-Default severity: major · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -854,7 +854,7 @@ Applies when: Always
 
 ### RC-03 Abstract and conclusions match the reported results
 
-Default severity: major · judgement: partial (Deciding whether a summary is fair can need judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Deciding whether a summary is fair can need judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -876,7 +876,7 @@ Applies when: Always
 
 ### RC-04 Data and supplements are available as the study says
 
-Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · draft, not yet checked by the maintainer
+Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · checked by the maintainer
 
 Applies when: Always
 

@@ -1,8 +1,8 @@
-# LCA Preflight checklist (draft, not yet checked by the maintainer)
+# LCA Preflight checklist (draft)
 
 Draft of 29 December 2026. Generated from `rules/*.yaml`; do not edit by hand. 29 checks for attributional, process-based product LCA, including comparisons.
 
-**Status: none of these checks is released yet.** They were drafted with AI help, and each cited ILCD passage was located in the guide. No person has checked them, and nobody has validated them independently.
+**Status: draft, not a release.** The checks were drafted with AI help, each cited ILCD passage was located in the guide, and the maintainer has checked them.
 
 How to use it: for each check that applies, tick it when the study passes, or note the problem and where it is. A choice of method is not an error: check that it is stated, justified and applied consistently. There is no score.
 

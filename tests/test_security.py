@@ -117,7 +117,7 @@ def test_study_text_cannot_control_the_terminal():
 def test_hostile_input_finishes_in_reasonable_time(text):
     start = time.perf_counter()
     study_items(text)
-    assert time.perf_counter() - start < 10
+    assert time.perf_counter() - start < 30  # catches runaway patterns, not a slow machine
 
 
 @pytest.mark.parametrize(

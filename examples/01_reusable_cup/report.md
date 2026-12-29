@@ -1,6 +1,6 @@
 # LCA Preflight report
 
-**Ruleset 0.1.0, DRAFT: 29 rules, 0 of them checked by the maintainer. Not validated.**
+**Ruleset 0.1.0, DRAFT: 29 rules, 29 of them checked by the maintainer.**
 
 | Run record | |
 |---|---|
@@ -243,7 +243,7 @@ Nothing found does not mean correct.
 
 ## Limits of this check
 
-- Ruleset 0.1.0, DRAFT: 29 rules, 0 of them checked by the maintainer. Not validated.
+- Ruleset 0.1.0, DRAFT: 29 rules, 29 of them checked by the maintainer.
 - Reporting and internal consistency only. No data were verified against databases, nothing in the inventory or impacts was recalculated, and ISO 14040 and 14044 requirements were not checked.
 - Table S1 and Figure 1 were not provided.
 - The study does not name its modelling approach. It was treated as attributional, going by its average grid mix.

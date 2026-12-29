@@ -40,7 +40,10 @@ def test_invalid_rule_metadata_stops_the_build(copy, changes, message):
         build.load_rules()
 
 
-def test_release_needs_checked_rules():
+def test_release_needs_checked_rules(copy):
+    for path in (copy / "rules").glob("*.yaml"):
+        text = path.read_text(encoding="utf-8")
+        path.write_text(text.replace("status: maintainer_checked", "status: source_checked"), encoding="utf-8")
     with pytest.raises(SystemExit, match="maintainer_checked"):
         build.build(True)
 

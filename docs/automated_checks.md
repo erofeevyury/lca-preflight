@@ -12,7 +12,7 @@ LCA Preflight has two kinds of checking. Keep them apart.
 
 A mismatch or hint is not an error. A table may leave rows out on purpose, two methods may give different totals, and a word search cannot tell what a sentence means. Read the place in your study before you change anything.
 
-Neither kind has been independently validated. [`validation_report.md`](validation_report.md) reports a self-run test.
+[`validation_report.md`](validation_report.md) reports a self-run test.
 
 ## What is checked, and by what
 

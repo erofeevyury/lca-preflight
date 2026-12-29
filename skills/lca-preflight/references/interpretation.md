@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## IN-01 The main contributors and choices are identified
 
-Default severity: moderate · judgement: partial (Finding which choices matter can need scenario work that the check cannot do) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Finding which choices matter can need scenario work that the check cannot do) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -27,7 +27,7 @@ Applies when: Always
 
 ## IN-02 Sensitivity and uncertainty are addressed for what drives the results
 
-Default severity: moderate · judgement: required (Whether the tested items are the right ones is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: required (Whether the tested items are the right ones is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -52,7 +52,7 @@ Applies when: Always
 
 ## IN-03 Differences between alternatives are supported
 
-Default severity: major · judgement: required (Whether a difference is meaningful depends on uncertainty that the study can and cannot quantify) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (Whether a difference is meaningful depends on uncertainty that the study can and cannot quantify) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -77,7 +77,7 @@ Applies when: The study compares two or more products or systems.
 
 ## IN-04 Completeness and consistency are checked and reported
 
-Default severity: minor · judgement: partial (Whether an implicit check counts is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: minor · judgement: partial (Whether an implicit check counts is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -100,7 +100,7 @@ Applies when: Always
 
 ## IN-05 Conclusions stay within the goal, scope and limitations
 
-Default severity: major · judgement: required (How far results generalise is a scientific judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (How far results generalise is a scientific judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 

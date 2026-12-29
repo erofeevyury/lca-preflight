@@ -32,7 +32,7 @@
   human_judgement: partial
   judgement_note: A diagram may need the author to read it.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: SB-02
@@ -65,7 +65,7 @@
   human_judgement: partial
   judgement_note: Whether an excluded item could matter needs knowledge of the product system.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: SB-03
@@ -97,5 +97,5 @@
   human_judgement: required
   judgement_note: Whether old or foreign data are representative is a judgement.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"

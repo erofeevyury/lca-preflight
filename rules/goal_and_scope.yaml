@@ -32,7 +32,7 @@
   human_judgement: partial
   judgement_note: Whether a short statement of purpose is specific enough is a judgement.
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-02
@@ -66,7 +66,7 @@
   human_judgement: partial
   judgement_note: Whether the unit captures the function that users care about is a judgement.
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-03
@@ -97,7 +97,7 @@
   human_judgement: required
   judgement_note: Whether two products are equivalent for their users needs knowledge of the product.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-04
@@ -129,7 +129,7 @@
   human_judgement: partial
   judgement_note: Whether a difference favours one side can need expert knowledge.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-05
@@ -164,7 +164,7 @@
   human_judgement: required
   judgement_note: Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-06
@@ -195,5 +195,5 @@
   human_judgement: partial
   judgement_note: Reading the approach from the choices alone needs care.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"

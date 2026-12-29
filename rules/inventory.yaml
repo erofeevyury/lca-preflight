@@ -30,7 +30,7 @@
   human_judgement: none
   judgement_note: ""
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-02
@@ -63,7 +63,7 @@
   human_judgement: required
   judgement_note: Judging plausibility needs knowledge of the process.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-03
@@ -96,7 +96,7 @@
   human_judgement: partial
   judgement_note: Whether a proxy is adequate is a judgement (see LI-02).
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-04
@@ -130,7 +130,7 @@
   human_judgement: partial
   judgement_note: Whether an allocation key reflects a real relationship between co-products is a judgement.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-05
@@ -163,7 +163,7 @@
   human_judgement: partial
   judgement_note: Spotting double counting across life cycles can need expert knowledge.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-06
@@ -195,7 +195,7 @@
   human_judgement: partial
   judgement_note: Whether a contract-based supply may be used depends on the framework the study follows.
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-07
@@ -230,5 +230,5 @@
   human_judgement: partial
   judgement_note: How to treat biogenic carbon depends on the product and the guidance followed.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"

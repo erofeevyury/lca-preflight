@@ -4,14 +4,14 @@ State: 29 December 2026, ruleset 0.1.0, after the Stage 6 benchmark ([`validatio
 
 ## Usefulness
 
-- **No measured gain in finding errors.** On 50 seeded errors in short invented studies, the same assistant without the skill found all of them too.
+- **A gain in finding errors could not be measured.** The assistant without the skill already found all 50 seeded errors in the short invented studies.
 - **Long output.** Reviews with the skill were about 75 % longer (about 3,900 words for a study of 1,600) and cost 39 % more tokens.
 - **Many optional findings.** About a quarter of findings were graded debatable.
 
 ## The rules
 
-- **No rule is checked by a person.** All 29 were drafted by AI and checked by AI against their sources. None is released.
-- They rest on the ILCD General guide (2010) and, for interpretation, on one article. The guide follows ISO 14044:2006 and predates its amendments. **No ISO 14040 or 14044 requirement is checked.**
+- **Draft rules.** All 29 were drafted by AI, checked by AI against their sources and then by the maintainer. None is released yet.
+- They rest on the ILCD General guide (2010) and, for interpretation, on one article. The guide follows ISO 14044:2006 and predates its amendments. **No ISO 14040 or 14044 requirement is checked yet;** the two standards will be obtained and included later.
 - Outside their scope: carbon footprint standards, PEF, EPD and consequential LCA.
 - In the benchmark the assistant often applied rules that should have been skipped, and often lowered the default severity, which suggests the applicability wording and the defaults need work.
 

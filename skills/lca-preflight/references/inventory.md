@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## LI-01 Data sources are traceable
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -30,7 +30,7 @@ Applies when: Always
 
 ## LI-02 Data quality is assessed and the data are plausible
 
-Default severity: moderate · judgement: required (Judging plausibility needs knowledge of the process) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: required (Judging plausibility needs knowledge of the process) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -55,7 +55,7 @@ Applies when: Always
 
 ## LI-03 Missing data, proxies and estimates are disclosed
 
-Default severity: moderate · judgement: partial (Whether a proxy is adequate is a judgement (see LI-02)) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a proxy is adequate is a judgement (see LI-02)) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -80,7 +80,7 @@ Applies when: Always
 
 ## LI-04 Multifunctional processes are handled openly and consistently
 
-Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: A process or the system delivers more than one useful product or function (co-products, by-products, waste treatment with recovery).
 
@@ -106,7 +106,7 @@ Applies when: A process or the system delivers more than one useful product or f
 
 ## LI-05 Recycling and end-of-life modelling is stated and counts no benefit twice
 
-Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The system uses recycled or recovered inputs, or recovers materials or energy.
 
@@ -132,7 +132,7 @@ Applies when: The system uses recycled or recovered inputs, or recovers material
 
 ## LI-06 Electricity modelling is stated and consistent
 
-Default severity: moderate · judgement: partial (Whether a contract-based supply may be used depends on the framework the study follows) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a contract-based supply may be used depends on the framework the study follows) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Electricity is used in the foreground system or is a relevant contributor.
 
@@ -157,7 +157,7 @@ Applies when: Electricity is used in the foreground system or is a relevant cont
 
 ## LI-07 Biogenic carbon, storage and long-term emissions are handled openly
 
-Default severity: major · judgement: partial (How to treat biogenic carbon depends on the product and the guidance followed) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (How to treat biogenic carbon depends on the product and the guidance followed) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The system includes biomass, land use or land use change, carbon stored in products or landfill, or emissions after 100 years.
 

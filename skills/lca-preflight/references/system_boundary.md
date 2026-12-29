@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## SB-01 The system boundary is stated and consistent across the study
 
-Default severity: major · judgement: partial (A diagram may need the author to read it) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (A diagram may need the author to read it) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -32,7 +32,7 @@ Applies when: Always
 
 ## SB-02 Exclusions and cut-off rules are stated and justified
 
-Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -58,7 +58,7 @@ Applies when: Always
 
 ## SB-03 Time, place and technology coverage are stated and matched by the data
 
-Default severity: moderate · judgement: required (Whether old or foreign data are representative is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: required (Whether old or foreign data are representative is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 

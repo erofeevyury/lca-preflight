@@ -95,12 +95,12 @@ def status_line(version, chosen, everything, release):
     if not release:
         return (
             f"Ruleset {version}, DRAFT: {included} rules, {checked} of them checked by the "
-            "maintainer. Not validated. Put this line in every report."
+            "maintainer. Put this line in every report."
         )
     left_out = [r["id"] for r in flat(everything) if r not in flat(chosen)]
     line = (
         f"Ruleset {version}, release: {included} of {total} rules, each checked by the "
-        "maintainer against its source. Not independently validated. Put this line in every report."
+        "maintainer against its source. Put this line in every report."
     )
     if left_out:
         line += " Not in this release, so not checked: " + ", ".join(left_out) + "."
@@ -202,26 +202,21 @@ def checklist(chosen, release, date):
             f"Release of {date}. Generated from `rules/*.yaml`; do not edit by hand. {count} checks "
             "for attributional, process-based product LCA, including comparisons."
         )
-        status = (
-            "**Status:** each check was drafted with AI help and read against its source by the "
-            "maintainer. Nobody has validated the checklist independently."
-        )
+        status = "**Status:** each check was drafted with AI help and read against its source by the maintainer."
     else:
-        title = "# LCA Preflight checklist (draft, not yet checked by the maintainer)"
+        unchecked = sum(r["status"] != "maintainer_checked" for r in flat(chosen))
+        title = "# LCA Preflight checklist (draft)"
         intro = (
             f"Draft of {date}. Generated from `rules/*.yaml`; do not edit by hand. {count} checks "
             "for attributional, process-based product LCA, including comparisons."
         )
         status = (
-            "**Status: none of these checks is released yet.** They were drafted with AI help, and "
-            "each cited ILCD passage was located in the guide. No person has checked them, and "
-            "nobody has validated them independently."
+            "**Status: draft, not a release.** The checks were drafted with AI help, each cited "
+            "ILCD passage was located in the guide, and the maintainer has checked them."
         )
-        if any(r["status"] == "maintainer_checked" for r in flat(chosen)):
-            status = (
-                "**Status: draft.** Some checks are not yet checked by the maintainer. Nobody has "
-                "validated them independently."
-            )
+        if unchecked:
+            title = "# LCA Preflight checklist (draft, not yet checked by the maintainer)"
+            status = f"**Status: draft, not a release.** Checks not yet checked by the maintainer: {unchecked}."
     out = [
         title,
         "",

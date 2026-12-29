@@ -1,6 +1,6 @@
 # Methodological framework
 
-Draft, 29 December 2026. Not validated, and no rule is released.
+Draft, 29 December 2026. No rule is released.
 
 ## What it checks
 
@@ -59,8 +59,8 @@ Added by the design: `class`, `default_severity`, `iso_pointer`. The format is d
 | Status | Meaning | Rules now |
 |---|---|---|
 | `draft` | Written, sources not checked | 0 |
-| `source_checked` | AI located every cited ILCD passage by page and anchor words, and read it | 29 |
-| `maintainer_checked` | The maintainer read the cited text and agrees | 0 |
+| `source_checked` | AI located every cited ILCD passage by page and anchor words, and read it | 0 |
+| `maintainer_checked` | The maintainer read the cited text and agrees | 29 |
 
 Only `maintainer_checked` rules are released. [Rule authoring guidelines](rule_authoring_guidelines.md) say how to check one.
 
@@ -85,7 +85,7 @@ Positions where the ILCD guide differs from other practice are listed in `method
 
 ## Limits
 
-- Drafted by AI and, so far, checked by no person. A maintainer check is one person's check, not an independent validation.
+- Drafted by AI. A maintainer check is one person's check, not an independent validation.
 - The ILCD guide dates from 2010. It predates later amendments to ISO 14044 and newer impact methods. The toolkit does not check whether a method or factor set is current.
 - Parts of the guide refer to companion documents that were not read, such as its review schemes.
 - Page numbers and anchor words show that a passage exists, not that the rule reads it correctly. That is what your check is for.

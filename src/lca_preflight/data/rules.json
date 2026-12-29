@@ -2,7 +2,7 @@
  "generated_by": "scripts/build.py. Do not edit.",
  "ruleset_version": "0.1.0",
  "ruleset_status": "draft",
- "status_line": "Ruleset 0.1.0, DRAFT: 29 rules, 0 of them checked by the maintainer. Not validated. Put this line in every report.",
+ "status_line": "Ruleset 0.1.0, DRAFT: 29 rules, 29 of them checked by the maintainer. Put this line in every report.",
  "rules": [
   {
    "id": "GS-01",

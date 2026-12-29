@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## GS-01 The goal of the study is stated
 
-Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -29,7 +29,7 @@ Applies when: Always
 
 ## GS-02 Functional unit and reference flow are stated and used throughout
 
-Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -55,7 +55,7 @@ Applies when: Always
 
 ## GS-03 Compared alternatives deliver the same function
 
-Default severity: major · judgement: required (Whether two products are equivalent for their users needs knowledge of the product) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (Whether two products are equivalent for their users needs knowledge of the product) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -80,7 +80,7 @@ Applies when: The study compares two or more products or systems.
 
 ## GS-04 Compared systems are modelled on the same basis
 
-Default severity: major · judgement: partial (Whether a difference favours one side can need expert knowledge) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Whether a difference favours one side can need expert knowledge) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study compares two or more products or systems.
 
@@ -105,7 +105,7 @@ Applies when: The study compares two or more products or systems.
 
 ## GS-05 Public comparative claims carry the required safeguards
 
-Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study states that one product is better than or equal to another, in a text meant for the public.
 
@@ -132,7 +132,7 @@ Applies when: The study states that one product is better than or equal to anoth
 
 ## GS-06 The modelling approach is stated and applied consistently
 
-Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 

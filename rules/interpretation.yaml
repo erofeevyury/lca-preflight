@@ -26,7 +26,7 @@
   human_judgement: partial
   judgement_note: Finding which choices matter can need scenario work that the check cannot do.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IN-02
@@ -57,7 +57,7 @@
   human_judgement: required
   judgement_note: Whether the tested items are the right ones is a judgement.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IN-03
@@ -90,7 +90,7 @@
   human_judgement: required
   judgement_note: Whether a difference is meaningful depends on uncertainty that the study can and cannot quantify.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IN-04
@@ -123,7 +123,7 @@
   human_judgement: partial
   judgement_note: Whether an implicit check counts is a judgement.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IN-05
@@ -154,5 +154,5 @@
   human_judgement: required
   judgement_note: How far results generalise is a scientific judgement.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"

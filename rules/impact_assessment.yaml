@@ -33,7 +33,7 @@
   human_judgement: partial
   judgement_note: Which categories matter for a product needs domain knowledge.
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IA-02
@@ -66,7 +66,7 @@
   human_judgement: none
   judgement_note: ""
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IA-03
@@ -98,7 +98,7 @@
   human_judgement: none
   judgement_note: ""
   automation: high
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"
 
 - id: IA-04
@@ -131,5 +131,5 @@
   human_judgement: partial
   judgement_note: Some statements across categories are defensible if their basis is clear.
   automation: partial
-  status: source_checked
+  status: maintainer_checked
   last_reviewed: "2026-12-29"

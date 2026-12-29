@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## IA-01 Impact categories and methods are named, versioned and fit the goal
 
-Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -30,7 +30,7 @@ Applies when: Always
 
 ## IA-02 Characterisation factors and the climate metric are stated
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 
@@ -55,7 +55,7 @@ Applies when: Always
 
 ## IA-03 Normalisation and weighting are disclosed and kept separate
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: The study reports normalised, weighted or single-score results.
 
@@ -79,7 +79,7 @@ Applies when: The study reports normalised, weighted or single-score results.
 
 ## IA-04 Indicator results are not over-read
 
-Default severity: moderate · judgement: partial (Some statements across categories are defensible if their basis is clear) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+Default severity: moderate · judgement: partial (Some statements across categories are defensible if their basis is clear) · study type: all studies · ILCD requirement: yes · checked by the maintainer
 
 Applies when: Always
 

@@ -50,7 +50,7 @@ def test_release_needs_checked_rules(copy):
 
 def test_generated_files_are_up_to_date():
     outputs, count, _ = build.build(False)
-    assert count == 29
+    assert count == 32
     assert [path for path, data in outputs.items() if not build.unchanged(path, data)] == []
 
 

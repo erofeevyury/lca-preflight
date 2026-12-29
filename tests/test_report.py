@@ -22,7 +22,7 @@ def test_both_forms_of_the_example_read_the_same(example_report_md, example_repo
 def test_counts_skipped_and_nothing_found(example_report_md):
     parsed = report.parse("r.md", example_report_md)
     assert parsed.counts == {"major": 11, "moderate": 7, "minor": 3, "note": 1, "cannot_assess": 2}
-    assert parsed.skipped == ["IA-03"]
+    assert parsed.skipped == ["IA-03", "LI-08", "RC-05", "SB-04"]
     assert parsed.nothing_found == ["IA-04", "IN-01", "LI-03"]
     assert parsed.ruleset_version == "0.1.0"
     assert parsed.has_limits and parsed.has_ai_statement and not parsed.problems

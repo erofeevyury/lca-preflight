@@ -186,7 +186,10 @@ def rule_block(rule, heading="##"):
 
 
 def category_file(category, rules):
-    out = [GENERATED, f"# {CATEGORIES[category]} rules", "", SOURCE_NOTE, ""]
+    out = [GENERATED, f"# {CATEGORIES[category]} rules", ""]
+    if rules:  # a list at the top, so that a reader of part of the file knows what else is in it
+        out += ["Rules in this file: " + ", ".join(r["id"] for r in rules) + ".", ""]
+    out += [SOURCE_NOTE, ""]
     if not rules:
         out += ["No rule of this category is in this release. Do not report on it.", ""]
     for rule in rules:

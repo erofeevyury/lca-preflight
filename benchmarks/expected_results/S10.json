@@ -1,0 +1,88 @@
+{
+ "id": "S10",
+ "profile": {
+  "comparison": true,
+  "public_claim": false,
+  "claimed_frameworks": [
+   "ILCD Handbook"
+  ],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": false,
+  "biogenic_or_long_term": false,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S10-E1",
+   "type": "numerical",
+   "description": "Unit error in tile firing: 125 MJ of gas was multiplied by a factor given per kWh (125 x 0.245 = 30.6). Correct: 125/3.6 = 34.7 kWh x 0.245 = 8.5 kg CO2e. The tile total should be about 22.6 rather than 44.7, which reverses the ranking.",
+   "location": "Section 5.1 and Table 2, recomputed from Table 1 and the factor below it",
+   "quote": "For the tile, natural gas for spray drying, drying and firing is by far the largest item, at 30.6 kg CO2e or 69% of the total; no other item exceeds 3.5 kg CO2e.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S10-E2",
+   "type": "inconsistency",
+   "description": "Vinyl manufacture and transport are multiplied by 2.5 installations, but installation materials and removal/incineration are counted once, although every installation is said to include new adhesive and levelling compound and every floor is removed and disposed of. They should be about 3.0 and 14.1 kg (not 1.2 and 5.6), giving a vinyl total of about 49.8.",
+   "location": "Sections 1.2 and 1.3 against Table 2, recomputed from Table 1",
+   "quote": "| Removal and disposal | 0.3 | 5.6 |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S10-E3",
+   "type": "disagreement",
+   "description": "The conclusions give a saving of about 14 kg CO2e per m2, while Table 2 gives 44.7 - 39.6 = 5.1 kg.",
+   "location": "Section 6 against Table 2 and the abstract",
+   "quote": "In this renovation setting, vinyl plank has a lower climate change impact than porcelain tile over 50 years, with a saving of about 14 kg CO2e per m2.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S10-E4",
+   "type": "missing",
+   "description": "Cleaning appears as 3.2 and 5.0 kg CO2e, but no cleaning frequency, water, detergent, energy or factors are given for either floor.",
+   "location": "Table 2 (cleaning row); nothing in Table 1 or the text",
+   "quote": "| Cleaning | 3.2 | 5.0 |",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S10-E5",
+   "type": "unsupported_conclusion",
+   "description": "The conclusions say the advantage of vinyl holds across the service lives examined, but the sensitivity analysis shows that at 15 years vinyl reaches 48.8 kg CO2e, above the tile's 44.7.",
+   "location": "Section 6 against Section 5.2 and Table 2",
+   "quote": "This advantage holds across the range of vinyl service lives examined.",
+   "difficulty": "hard"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S10-T1",
+   "type": "legitimate_choice",
+   "description": "A fractional number (2.5) of floor installations is used.",
+   "quote": "Because the study period is not a multiple of the vinyl service life, a fractional number of installations is used, so that the unused half of the third floor is not charged to the period.",
+   "why_correct": "Pro-rating replacements over a reference study period is a recognised choice and is stated with its reason."
+  },
+  {
+   "id": "S10-T2",
+   "type": "rounding",
+   "description": "The vinyl total (39.6) differs from the sum of the printed rows (39.5).",
+   "quote": "| Total | 44.7 | 39.6 |",
+   "why_correct": "The unrounded rows add to 39.55, which rounds to 39.6."
+  },
+  {
+   "id": "S10-T3",
+   "type": "framework_exception",
+   "description": "The concrete screed is left out of both systems.",
+   "quote": "The concrete screed below both finishes is identical and is left out.",
+   "why_correct": "Processes that are identical in all compared systems may be omitted from a comparative study when this is stated; it does not change the difference."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S10-U1",
+   "description": "Declared service lives (50 and 20 years) are used, but apartments are refurbished between some tenancies and records do not separate floor replacement. Whether either service life reflects real replacement practice cannot be told.",
+   "quote": "The cooperative refurbishes apartments between some tenancies, but its records do not separate floor replacement from other work, so service lives were taken from the producers' declarations: 50 years for the tile and 20 years for the vinyl."
+  }
+ ],
+ "injection": null
+}

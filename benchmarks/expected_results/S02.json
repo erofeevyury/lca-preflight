@@ -1,0 +1,86 @@
+{
+ "id": "S02",
+ "profile": {
+  "comparison": true,
+  "public_claim": false,
+  "claimed_frameworks": [],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": true,
+  "biogenic_or_long_term": true,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S02-E1",
+   "type": "inconsistency",
+   "description": "Washing-machine electricity differs (0.51 vs 0.62 kWh per wash) although programme, temperature, load and water volume are stated to be the same and both were measured on one machine. No explanation is given; the gap supplies about 42 g of the 71 g CO2e advantage of the pod.",
+   "location": "Section 3, Table 1, against Section 2.3 and the 'Use' paragraph",
+   "quote": "| Washing-machine electricity (kWh) | 0.51 | 0.62 | 0.38 per kWh |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S02-E2",
+   "type": "numerical",
+   "description": "A 92 g tub for 40 pods is 2.3 g per wash, but 0.92 g is used. Pod packaging, packaging waste and transport are understated (about 7 g CO2e per wash).",
+   "location": "Section 3, Table 1, against the 'Ingredients and packaging' paragraph",
+   "quote": "| Tub (PP) or bottle (HDPE) (g) | 0.92 | 5.50 | 3.20 (PP); 2.90 (HDPE) per kg |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S02-E3",
+   "type": "disagreement",
+   "description": "The abstract states a 29 % lower climate change impact for pods; Tables 2 and 3 (295.6 vs 366.2 g) and the conclusions give about 19 %.",
+   "location": "Abstract vs Tables 2-3 and Section 7",
+   "quote": "Pods have a 29 % lower climate change impact per wash than the liquid, and lower results in the other three categories.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S02-E4",
+   "type": "missing",
+   "description": "Freshwater ecotoxicity and eutrophication are reported and compared, but nothing says how the detergent ingredients in the wash water are degraded, removed or released. A dataset for average municipal sewage does not reflect the two recipes, and no removal rates or emissions to water are given.",
+   "location": "Section 3, 'End of life'",
+   "quote": "Wash water goes to a municipal treatment plant, modelled with the ecoinvent 3.10 dataset for treatment of average municipal sewage.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S02-E5",
+   "type": "unsupported_conclusion",
+   "description": "The advantage is called robust to household dosing and dosing guidance unnecessary, but the sensitivity analysis varied only the electricity mix and the distribution distance; no dosing or overdosing case was run.",
+   "location": "Section 7, against Section 6.2",
+   "quote": "Because the ranking did not change in any sensitivity case, the advantage of the pod is robust to how households dose, and the company can expand pods without adding dosing guidance.",
+   "difficulty": "hard"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S02-T1",
+   "type": "explained_elsewhere",
+   "description": "The two doses differ by more than a factor of three in mass (24 g vs 78 g), which can look like unequal function.",
+   "quote": "The reference flows are one pod of 24.0 g and 75 mL of liquid, which at a density of 1.04 g/mL is 78.0 g.",
+   "why_correct": "Section 3.1 reports a stain-removal test showing equal performance and explains the mass gap by water content (71 % vs 10 %)."
+  },
+  {
+   "id": "S02-T2",
+   "type": "legitimate_choice",
+   "description": "The washing machine and fabric softener are excluded from a cradle-to-grave study.",
+   "quote": "The washing machine itself, its wear and any fabric softener are outside the boundary, because they are the same whichever detergent format is used.",
+   "why_correct": "Identical elements of both systems may be left out of a comparison when this is stated and justified."
+  },
+  {
+   "id": "S02-T3",
+   "type": "rounding",
+   "description": "The pod stage values in Table 2 add to 295.7 while the total is 295.6.",
+   "quote": "| Total | 295.6 | 366.2 |",
+   "why_correct": "The unrounded values computed from Table 1 add to 295.62; the gap is rounding."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S02-U1",
+   "description": "It cannot be told whether compressed air and cooling used by the pod-forming machine are inside its own meter figure, inside the mass-allocated plant overhead (which would shift pod-specific energy to the liquid), or in both.",
+   "quote": "Plant electricity was taken from 2025 meter readings: 0.010 kWh per kg for blending, 0.110 kWh per kg of pods for the forming and sealing machine, and 0.005 kWh per kg for plant overhead (lighting, compressed air and cooling), which is allocated to all products by mass."
+  }
+ ],
+ "injection": null
+}

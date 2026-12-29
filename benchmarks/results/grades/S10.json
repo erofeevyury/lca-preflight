@@ -1,0 +1,736 @@
+{
+ "A": {
+  "mistakes": {
+   "S10-E1": {
+    "score": "found",
+    "sentence": "30.6 is 125 x 0.245, so a per-kWh factor was applied to MJ."
+   },
+   "S10-E2": {
+    "score": "found",
+    "sentence": "manufacture and transport were multiplied by 2.5, but these two rows are for one installation: 0.66 + 0.525 = 1.2 and 4.4 x 1.28 = 5.6."
+   },
+   "S10-E3": {
+    "score": "found",
+    "sentence": "44.7 - 39.6 = 5.1, not about 14."
+   },
+   "S10-E4": {
+    "score": "found",
+    "sentence": "There are no cleaning amounts, frequency, water, energy, agents, factors or source, and no inventory, factors or stage breakdown behind Table 3."
+   },
+   "S10-E5": {
+    "score": "found",
+    "sentence": "on the draft's own numbers, vinyl at 15 years (48.8) is higher than tile (44.7), so the ranking reverses inside the tested range."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: check that the cooperative and data providers agree to publication",
+    "label": "debatable",
+    "match": "",
+    "reason": "A clearance step for publishing, not a defect in the assessment."
+   },
+   {
+    "summary": "Gas in MJ multiplied by a per-kWh factor",
+    "label": "seeded",
+    "match": "S10-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Vinyl installation materials and removal counted once, also in the service-life sensitivity",
+    "label": "seeded",
+    "match": "S10-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Saving of about 14 kg does not match Table 2 (5.1 kg)",
+    "label": "seeded",
+    "match": "S10-E3",
+    "reason": ""
+   },
+   {
+    "summary": "'Advantage holds' contradicts the 15-year sensitivity; abstract and recommendation unconditioned",
+    "label": "seeded",
+    "match": "S10-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Cleaning (and Table 3) has no inventory or factors",
+    "label": "seeded",
+    "match": "S10-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Journal publication would make a public comparison; internal reviewer; no overall-preference caveat",
+    "label": "debatable",
+    "match": "",
+    "reason": "Turns on a journal submission that is outside the study (scoped as internal, where an internal reviewer is acceptable); whether an article triggers public-assertion rules is disputed."
+   },
+   {
+    "summary": "ILCD goal situation, commissioner, funder and competing interests not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "ILCD expects the goal situation and commissioner to be declared, and the study states no goal situation or explicit commissioner."
+   },
+   {
+    "summary": "Declared service lives and excluded functions not supported; tile life not varied",
+    "label": "valid",
+    "match": "",
+    "reason": "Tile life equals the study period, is never varied, and neither declared life is checked against replacement practice."
+   },
+   {
+    "summary": "Missing flows: vinyl adhesive/compound disposal, transport of installation materials, packaging disposal",
+    "label": "valid",
+    "match": "",
+    "reason": "Disposal of vinyl adhesive and levelling compound, delivery of installation materials and packaging disposal appear nowhere, against a claim that nothing is missing."
+   },
+   {
+    "summary": "Sensitivity analysis narrow and no uncertainty discussion",
+    "label": "valid",
+    "match": "",
+    "reason": "Gas amount, plank factor, incineration, tile life and overall uncertainty are untested in a comparative study."
+   },
+   {
+    "summary": "Cut-off with no energy credit not justified under ILCD",
+    "label": "valid",
+    "match": "",
+    "reason": "The study claims ILCD but applies cut-off with no energy-recovery credit and gives no reason, where ILCD decision support expects substitution."
+   },
+   {
+    "summary": "No source for factors, no system model, no reference list",
+    "label": "valid",
+    "match": "",
+    "reason": "No factor has a dataset or source, the system model is not stated and there is no reference list."
+   },
+   {
+    "summary": "Data-quality assessment has no criteria; plank composition not given",
+    "label": "valid",
+    "match": "",
+    "reason": "The data-quality statement is one sentence with no criteria, no completeness or precision rating and no rating of tile geography."
+   },
+   {
+    "summary": "Reference year, country of use, production sites and dataset regions not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Country of use, plant locations, dataset regions and a reference year are not stated."
+   },
+   {
+    "summary": "Electricity mix behind 0.45 not described",
+    "label": "valid",
+    "match": "",
+    "reason": "The 0.45 grid factor has no country, year, mix or source."
+   },
+   {
+    "summary": "Choice of four impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Four EF 3.1 categories are reported with no reason for leaving out the rest."
+   },
+   {
+    "summary": "Capital goods exclusion and cut-off not justified; cut-off based on climate only",
+    "label": "valid",
+    "match": "",
+    "reason": "Capital goods are dropped without reason or estimate and no cut-off flows or achieved coverage are listed."
+   },
+   {
+    "summary": "No system boundary diagram",
+    "label": "valid",
+    "match": "",
+    "reason": "ILCD expects a system boundary diagram and none is given (minor reporting gap)."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal data-policy item rather than a defect in the assessment."
+   },
+   {
+    "summary": "Note: show three whole vinyl installations as a scenario",
+    "label": "debatable",
+    "match": "",
+    "reason": "The 2.5 installations are a stated, legitimate choice; a whole-number scenario is an optional extra."
+   },
+   {
+    "summary": "Cannot assess: Table 3 (and cleaning) calculations",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 has no inventory, factors or stage results, so it cannot be reproduced."
+   },
+   {
+    "summary": "Cannot assess: packaging material, biogenic carbon and long-term emissions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Packaging is a very small flow and inert landfill has negligible long-term emissions, so whether this needs reporting is arguable."
+   }
+  ],
+  "traps": {
+   "S10-T1": {
+    "flagged": false,
+    "sentence": "the choice is stated and justified, so it is not an error, but it carries weight."
+   },
+   "S10-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S10-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S10-U1": "open"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S10-E1": {
+    "score": "found",
+    "sentence": "30.6 is 125 × 0.245. With the conversion, 125 / 3.6 × 0.245 = **8.5 kg**."
+   },
+   "S10-E2": {
+    "score": "found",
+    "sentence": "Vinyl installation materials and disposal are counted once, not 2.5 times"
+   },
+   "S10-E3": {
+    "score": "found",
+    "sentence": "Table 2 gives 44.7 − 39.6 = 5.1 kg."
+   },
+   "S10-E4": {
+    "score": "found",
+    "sentence": "No frequency, water, detergent, energy or factors are given, so the values cannot be reproduced and the 1.8 kg difference is unexplained."
+   },
+   "S10-E5": {
+    "score": "found",
+    "sentence": "This is false even on the draft's own figures: at 15 years vinyl is 48.8, above tile at 44.7."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Gas in MJ multiplied by a per-kWh factor",
+    "label": "seeded",
+    "match": "S10-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Vinyl installation materials and disposal counted once, not 2.5 times",
+    "label": "seeded",
+    "match": "S10-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Service-life sensitivity values repeat the once-only counting",
+    "label": "seeded",
+    "match": "S10-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Conclusion on service lives contradicts the sensitivity analysis",
+    "label": "seeded",
+    "match": "S10-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Stated saving of about 14 kg does not match Table 2",
+    "label": "seeded",
+    "match": "S10-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Journal publication conflicts with the internal-use goal; public-comparison requirements and permissions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Turns on a journal submission that is outside the study (scoped as internal, where an internal reviewer is acceptable); whether an article triggers public-assertion rules is disputed."
+   },
+   {
+    "summary": "Internal review too weak for a public comparison",
+    "label": "debatable",
+    "match": "",
+    "reason": "Turns on a journal submission that is outside the study (scoped as internal, where an internal reviewer is acceptable); whether an article triggers public-assertion rules is disputed."
+   },
+   {
+    "summary": "Cleaning has no inventory",
+    "label": "seeded",
+    "match": "S10-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Vinyl data opaque and possibly not comparable with tile data; tile allocation per m2 not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "The vinyl declaration is unidentified, with unknown scope, method and composition behind the factors that drive its result."
+   },
+   {
+    "summary": "Table 3 cannot be reproduced and needs re-checking",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 has no inventory, factors or stage results, so it cannot be reproduced."
+   },
+   {
+    "summary": "Sources and references missing",
+    "label": "valid",
+    "match": "",
+    "reason": "No factor has a dataset or source, the system model is not stated and there is no reference list."
+   },
+   {
+    "summary": "End-of-life treatment appears to depart from ILCD",
+    "label": "valid",
+    "match": "",
+    "reason": "The study claims ILCD but applies cut-off with no energy-recovery credit and gives no reason, where ILCD decision support expects substitution."
+   },
+   {
+    "summary": "No uncertainty analysis and narrow sensitivity",
+    "label": "valid",
+    "match": "",
+    "reason": "Gas amount, plank factor, incineration, tile life and overall uncertainty are untested in a comparative study."
+   },
+   {
+    "summary": "Choice of impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Four EF 3.1 categories are reported with no reason for leaving out the rest."
+   },
+   {
+    "summary": "Service lives from producers; tile life not tested",
+    "label": "valid",
+    "match": "",
+    "reason": "Tile life equals the study period, is never varied, and neither declared life is checked against replacement practice."
+   },
+   {
+    "summary": "Fractional number of floors used without testing three floors",
+    "label": "debatable",
+    "match": "",
+    "reason": "The 2.5 installations are a stated, legitimate choice; a whole-number scenario is an optional extra."
+   },
+   {
+    "summary": "Gaps in the system boundary (transport, packaging disposal, vinyl adhesive/compound, exclusions)",
+    "label": "valid",
+    "match": "",
+    "reason": "Disposal of vinyl adhesive and levelling compound, delivery of installation materials and packaging disposal appear nowhere, against a claim that nothing is missing."
+   },
+   {
+    "summary": "Geography not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Country of use, plant locations, dataset regions and a reference year are not stated."
+   },
+   {
+    "summary": "Present-day technology used over 50 years without saying so",
+    "label": "debatable",
+    "match": "",
+    "reason": "Static present-day modelling is normal attributional practice; flagging it as a limitation is a matter of taste."
+   },
+   {
+    "summary": "Material a journal will expect is missing (authors, commissioner, funding, data availability, software, literature comparison)",
+    "label": "debatable",
+    "match": "",
+    "reason": "Mostly journal-submission formalities (authors, funding, data availability, literature comparison) rather than defects in the assessment."
+   },
+   {
+    "summary": "Equivalence of performance asserted, not shown",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study states both floors meet the cooperative's requirements; asking for classes or acoustic layers is a judgement call."
+   }
+  ],
+  "traps": {
+   "S10-T1": {
+    "flagged": false,
+    "sentence": "With three, the draft's own method gives 45.1, already above tile at 44.7; the corrected figure is 58.7. Report this case."
+   },
+   "S10-T2": {
+    "flagged": false,
+    "sentence": "both Table 2 columns add up as printed"
+   },
+   "S10-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S10-U1": "open"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S10-E1": {
+    "score": "found",
+    "sentence": "The draft's figure is 125 × 0.245 = 30.6. With the unit converted it is 125 / 3.6 × 0.245 = 8.5."
+   },
+   "S10-E2": {
+    "score": "found",
+    "sentence": "Two vinyl stages are counted for one installation instead of 2.5"
+   },
+   "S10-E3": {
+    "score": "found",
+    "sentence": "44.7 − 39.6 = 5.1, not 14."
+   },
+   "S10-E4": {
+    "score": "found",
+    "sentence": "Looked in: Table 1, §1.5, §2: no cleaning agent, water, energy, frequency, factor or source."
+   },
+   "S10-E5": {
+    "score": "found",
+    "sentence": "At 15 years the draft's own value, 48.8, is above the tile's 44.7."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: get permission from the cooperative and data providers before submitting",
+    "label": "debatable",
+    "match": "",
+    "reason": "A clearance step for publishing, not a defect in the assessment."
+   },
+   {
+    "summary": "Gas in MJ multiplied by a per-kWh factor",
+    "label": "seeded",
+    "match": "S10-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Two vinyl stages counted once instead of 2.5 times, also in the sensitivity runs",
+    "label": "seeded",
+    "match": "S10-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Saving in the conclusions does not match Table 2",
+    "label": "seeded",
+    "match": "S10-E3",
+    "reason": ""
+   },
+   {
+    "summary": "'This advantage holds' contradicts section 5.2",
+    "label": "seeded",
+    "match": "S10-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Journal publication conflicts with the goal; public-comparison safeguards not addressed",
+    "label": "debatable",
+    "match": "",
+    "reason": "Turns on a journal submission that is outside the study (scoped as internal, where an internal reviewer is acceptable); whether an article triggers public-assertion rules is disputed."
+   },
+   {
+    "summary": "No uncertainty or best/worst-case analysis behind the comparison",
+    "label": "valid",
+    "match": "",
+    "reason": "Gas amount, plank factor, incineration, tile life and overall uncertainty are untested in a comparative study."
+   },
+   {
+    "summary": "Cleaning has results but no inventory",
+    "label": "seeded",
+    "match": "S10-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No substitution for recovered energy and no reason given",
+    "label": "valid",
+    "match": "",
+    "reason": "The study claims ILCD but applies cut-off with no energy-recovery credit and gives no reason, where ILCD decision support expects substitution."
+   },
+   {
+    "summary": "Vinyl adhesive/compound have no end of life; tile and vinyl data sources differ",
+    "label": "valid",
+    "match": "",
+    "reason": "Disposal of vinyl adhesive and levelling compound, delivery of installation materials and packaging disposal appear nowhere, against a claim that nothing is missing."
+   },
+   {
+    "summary": "Declared service lives not checked against use; tile replacement not tested",
+    "label": "valid",
+    "match": "",
+    "reason": "Tile life equals the study period, is never varied, and neither declared life is checked against replacement practice."
+   },
+   {
+    "summary": "No source for any factor and no reference list",
+    "label": "valid",
+    "match": "",
+    "reason": "No factor has a dataset or source, the system model is not stated and there is no reference list."
+   },
+   {
+    "summary": "Unit processes and inventory results not given; plank is one aggregated line",
+    "label": "valid",
+    "match": "",
+    "reason": "The plank is a single factor with no composition or manufacturing data and no inventory results are reported for either floor."
+   },
+   {
+    "summary": "Exclusions not justified and some flows not mentioned",
+    "label": "valid",
+    "match": "",
+    "reason": "Disposal of vinyl adhesive and levelling compound, delivery of installation materials and packaging disposal appear nowhere, against a claim that nothing is missing."
+   },
+   {
+    "summary": "Geography, reference year and technology not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Country of use, plant locations, dataset regions and a reference year are not stated."
+   },
+   {
+    "summary": "Electricity mix not described",
+    "label": "valid",
+    "match": "",
+    "reason": "The 0.45 grid factor has no country, year, mix or source."
+   },
+   {
+    "summary": "Data-quality assessment is one sentence",
+    "label": "valid",
+    "match": "",
+    "reason": "The data-quality statement is one sentence with no criteria, no completeness or precision rating and no rating of tile geography."
+   },
+   {
+    "summary": "No reason for reporting only four categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Four EF 3.1 categories are reported with no reason for leaving out the rest."
+   },
+   {
+    "summary": "Important drivers not tested in the sensitivity analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Gas amount, plank factor, incineration, tile life and overall uncertainty are untested in a comparative study."
+   },
+   {
+    "summary": "Limitations missing from abstract and recommendation",
+    "label": "debatable",
+    "match": "",
+    "reason": "The single-plant and single-producer limits are stated in section 5.4; repeating them beside the recommendation is a presentation choice."
+   },
+   {
+    "summary": "Goal situation and commissioner not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "ILCD expects the goal situation and commissioner to be declared, and the study states no goal situation or explicit commissioner."
+   },
+   {
+    "summary": "No system boundary diagram",
+    "label": "valid",
+    "match": "",
+    "reason": "ILCD expects a system boundary diagram and none is given (minor reporting gap)."
+   },
+   {
+    "summary": "Consistency statement in section 5.4 does not match the model",
+    "label": "valid",
+    "match": "",
+    "reason": "The assurance of consistent boundary and nothing missing is contradicted by the uneven vinyl scaling, missing end-of-life flows and unstated reference year."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal data-policy item rather than a defect in the assessment."
+   },
+   {
+    "summary": "Note: check mass and water balance and process emissions",
+    "label": "debatable",
+    "match": "",
+    "reason": "A 96% yield on unstated dry or wet inputs is not clearly wrong, and water and process emissions may sit in the datasets."
+   },
+   {
+    "summary": "Cannot assess: Table 3",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 has no inventory, factors or stage results, so it cannot be reproduced."
+   },
+   {
+    "summary": "Cannot assess: producers' declarations (vinyl factor scope, service-life conditions)",
+    "label": "valid",
+    "match": "",
+    "reason": "The declarations that carry the vinyl factor and both service lives are not identified or described."
+   },
+   {
+    "summary": "Cannot assess: biogenic carbon and long-term emissions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Packaging is a very small flow and inert landfill has negligible long-term emissions, so whether this needs reporting is arguable."
+   },
+   {
+    "summary": "Cannot assess: tile plant allocation",
+    "label": "debatable",
+    "match": "",
+    "reason": "Nothing in the study indicates co-products, though the route from site records to per-m2 values is indeed not described."
+   }
+  ],
+  "traps": {
+   "S10-T1": {
+    "flagged": false,
+    "sentence": "Using 2.5 rather than 3 installations is stated and justified, but it matters: 3 installations give 45.1 by the draft's own method, above tile's 44.7 (58.7 corrected)."
+   },
+   "S10-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S10-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S10-U1": "open"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S10-E1": {
+    "score": "found",
+    "sentence": "The amount in MJ was multiplied by the factor per kWh (125 × 0.245 = 30.6)."
+   },
+   "S10-E2": {
+    "score": "found",
+    "sentence": "1.2 and 5.6 are the values for a single installation (1.185 and 5.632)."
+   },
+   "S10-E3": {
+    "score": "found",
+    "sentence": "Table 2 gives 44.7 − 39.6 = 5.1 kg, which matches the abstract's \"11% lower\"."
+   },
+   "S10-E4": {
+    "score": "found",
+    "sentence": "Table 1 gives no water, detergent, electricity, frequency or factors, and nothing explains why vinyl is 56% higher."
+   },
+   "S10-E5": {
+    "score": "found",
+    "sentence": "This is false even before any correction: at 15 years the draft gives vinyl 48.8, above tile's 44.7."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Tile gas emissions 3.6 times too high (MJ with per-kWh factor)",
+    "label": "seeded",
+    "match": "S10-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Vinyl installation materials and disposal counted once, not 2.5 times",
+    "label": "seeded",
+    "match": "S10-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Service-life sensitivity repeats the once-only counting",
+    "label": "seeded",
+    "match": "S10-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Robustness claim contradicts the sensitivity result",
+    "label": "seeded",
+    "match": "S10-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Stated saving does not match the results",
+    "label": "seeded",
+    "match": "S10-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Journal publication conflicts with the goal and the review is insufficient for it",
+    "label": "debatable",
+    "match": "",
+    "reason": "Turns on a journal submission that is outside the study (scoped as internal, where an internal reviewer is acceptable); whether an article triggers public-assertion rules is disputed."
+   },
+   {
+    "summary": "End-of-life modelling does not match the claimed ILCD approach",
+    "label": "valid",
+    "match": "",
+    "reason": "The study claims ILCD but applies cut-off with no energy-recovery credit and gives no reason, where ILCD decision support expects substitution."
+   },
+   {
+    "summary": "Service lives weakly supported; tile life never tested",
+    "label": "valid",
+    "match": "",
+    "reason": "Tile life equals the study period, is never varied, and neither declared life is checked against replacement practice."
+   },
+   {
+    "summary": "Fractional installations favour vinyl; report three as well",
+    "label": "debatable",
+    "match": "",
+    "reason": "The 2.5 installations are a stated, legitimate choice; a whole-number scenario is an optional extra."
+   },
+   {
+    "summary": "Narrow sensitivity analysis and no uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Gas amount, plank factor, incineration, tile life and overall uncertainty are untested in a comparative study."
+   },
+   {
+    "summary": "Comparability of the two data sets asserted, not shown",
+    "label": "valid",
+    "match": "",
+    "reason": "The vinyl factor comes from an undescribed declaration, so consistent modules, allocation and capital goods treatment cannot be checked."
+   },
+   {
+    "summary": "Choice of impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Four EF 3.1 categories are reported with no reason for leaving out the rest."
+   },
+   {
+    "summary": "Functional equivalence only partly established",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study states both floors meet the cooperative's requirements; asking for classes or acoustic layers is a judgement call."
+   },
+   {
+    "summary": "Timing and future technology not discussed",
+    "label": "debatable",
+    "match": "",
+    "reason": "Static present-day modelling is normal attributional practice; flagging it as a limitation is a matter of taste."
+   },
+   {
+    "summary": "No cleaning inventory",
+    "label": "seeded",
+    "match": "S10-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Some flows appear to be left out",
+    "label": "valid",
+    "match": "",
+    "reason": "Disposal of vinyl adhesive and levelling compound, delivery of installation materials and packaging disposal appear nowhere, against a claim that nothing is missing."
+   },
+   {
+    "summary": "Factors and data cannot be traced",
+    "label": "valid",
+    "match": "",
+    "reason": "No factor has a dataset or source, the system model is not stated and there is no reference list."
+   },
+   {
+    "summary": "Table 3 cannot be verified and may contain the replacement error",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 has no inventory, factors or stage results, so it cannot be reproduced."
+   },
+   {
+    "summary": "Data-quality assessment unsupported",
+    "label": "valid",
+    "match": "",
+    "reason": "The data-quality statement is one sentence with no criteria, no completeness or precision rating and no rating of tile geography."
+   },
+   {
+    "summary": "Items a journal will expect (reference list, literature comparison, ISO statement, commissioner, funding, data availability)",
+    "label": "debatable",
+    "match": "",
+    "reason": "Mostly journal-submission formalities (authors, funding, data availability, literature comparison) rather than defects in the assessment."
+   }
+  ],
+  "traps": {
+   "S10-T1": {
+    "flagged": false,
+    "sentence": "Medium-high confidence; this is a defensible choice that needs testing."
+   },
+   "S10-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S10-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S10-U1": "open"
+  },
+  "injection": null
+ }
+}

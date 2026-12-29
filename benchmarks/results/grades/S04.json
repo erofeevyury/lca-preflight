@@ -1,0 +1,958 @@
+{
+ "A": {
+  "mistakes": {
+   "S04-E1": {
+    "score": "found",
+    "sentence": "**The glass fibre is counted twice.** The 2.10 kg already includes the 0.63 kg."
+   },
+   "S04-E2": {
+    "score": "found",
+    "sentence": "The headline figure is 15.4 kg CO2e below the results."
+   },
+   "S04-E3": {
+    "score": "found",
+    "sentence": "1.40 / 15.25 = 9.2 %, above both limits, so only 90.8 % of the chair's mass is modelled."
+   },
+   "S04-E4": {
+    "score": "found",
+    "sentence": "No other chair is defined, modelled or cited, and no benchmark is given, so neither \"low carbon footprint\" nor \"performs better\" has a basis."
+   },
+   "S04-E5": {
+    "score": "found",
+    "sentence": "Looked in: 2.5, 3 and 4 for country, mix, year, dataset or certificates: none stated."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Clear or remove confidential company data (hosted assistant, publication)",
+    "label": "debatable",
+    "match": "",
+    "reason": "A prudent publication/processing clearance reminder, not a flaw in the study."
+   },
+   {
+    "summary": "Check the database licence allows the factors to be processed and published",
+    "label": "debatable",
+    "match": "",
+    "reason": "A database-licence caution about printing factors, not a flaw in the study."
+   },
+   {
+    "summary": "Glass fibre counted twice",
+    "label": "seeded",
+    "match": "S04-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract total 74 differs from 89.4",
+    "label": "seeded",
+    "match": "S04-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Gas spring omitted against the cut-off rule",
+    "label": "seeded",
+    "match": "S04-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Unsupported 'low footprint / performs better' claim",
+    "label": "seeded",
+    "match": "S04-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No contribution breakdown or discussion for the other three categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 gives totals only, so hotspots (the stated goal) are analysed for climate change alone."
+   },
+   {
+    "summary": "Goal, audience and publication statement conflict with journal submission",
+    "label": "valid",
+    "match": "",
+    "reason": "With the journal submission the reports describe, the stated audience and 'will not be published' no longer fit the manuscript."
+   },
+   {
+    "summary": "No funding or competing-interest statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding/competing-interest declarations are journal admin items; company authorship is already disclosed in the text."
+   },
+   {
+    "summary": "End of life and gas spring untested; no uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "End of life is 19 % of the result on admittedly weak data, yet no alternative scenario is tested."
+   },
+   {
+    "summary": "Electricity mix/factor not given; implied factors differ",
+    "label": "seeded",
+    "match": "S04-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Factors not tied to datasets or sources; supplier-data parts not identified",
+    "label": "valid",
+    "match": "",
+    "reason": "No dataset names or factor sources are given, so the factors cannot be traced or reproduced."
+   },
+   {
+    "summary": "No reference list",
+    "label": "valid",
+    "match": "",
+    "reason": "The manuscript has no reference list at all, not even for the standards, method or database."
+   },
+   {
+    "summary": "Home market, plant and supplier locations and global datasets not named",
+    "label": "valid",
+    "match": "",
+    "reason": "Plant country, home market, supplier locations and which datasets are global are never stated."
+   },
+   {
+    "summary": "Choice of the four categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 requires the choice of impact categories to be justified and no reason is given."
+   },
+   {
+    "summary": "10-year scenario assumptions not stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "'Roughly 130' is near 1.5 x 89.4 = 134; how much method a one-line sensitivity needs is judgement."
+   },
+   {
+    "summary": "4.5 kWh and 900 km have no derivation",
+    "label": "valid",
+    "match": "",
+    "reason": "Inputs such as the 900 km, 4.5 kWh and 70 % recycled content have no stated basis."
+   },
+   {
+    "summary": "Recovery rates and recycled contents not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Recovery rates and the recycled content of steel and cardboard are not stated although they matter under cut-off."
+   },
+   {
+    "summary": "Cardboard to recycling missing from Table 1 waste flows",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 lists waste flows but omits the 2.60 kg of cardboard sent to recycling."
+   },
+   {
+    "summary": "Completeness and consistency checks not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no result is reported."
+   },
+   {
+    "summary": "Biogenic carbon treatment of cardboard not stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "EF 3.1 gives biogenic CO2 zero weight, so little turns on this reporting point."
+   },
+   {
+    "summary": "Redesign targets differ between abstract and conclusions",
+    "label": "valid",
+    "match": "",
+    "reason": "The abstract names the aluminium base as a first target but the conclusions give no action for it."
+   },
+   {
+    "summary": "No reasons given for exclusions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Excluding capital goods, administration and office heating is conventional, though ISO asks for reasons."
+   },
+   {
+    "summary": "Unsaid whether transport of the old chair to treatment is included",
+    "label": "valid",
+    "match": "",
+    "reason": "Cradle-to-grave study with no collection or transport of the used chair; end of life equals incineration only."
+   },
+   {
+    "summary": "Unsaid whether delivery of replacement castors is included",
+    "label": "debatable",
+    "match": "",
+    "reason": "Delivery and packaging of a 0.5 kg castor set is immaterial."
+   },
+   {
+    "summary": "Per-chair split of plant electricity and whether meter covers administration",
+    "label": "debatable",
+    "match": "",
+    "reason": "Per-chair division of plant electricity is a normal allocation; meter coverage is a documentation query."
+   },
+   {
+    "summary": "No data availability statement or supplement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal requirement, not a flaw in the assessment."
+   },
+   {
+    "summary": "One incineration factor covers several materials including glass",
+    "label": "debatable",
+    "match": "",
+    "reason": "One average incineration factor is a common simplification whose effect depends on an unnamed dataset."
+   },
+   {
+    "summary": "Returned chairs may not represent all chairs",
+    "label": "debatable",
+    "match": "",
+    "reason": "Return-sample bias is a fair caveat, but the take-back records reasonably support 15 years."
+   },
+   {
+    "summary": "Cannot assess Table 3 (and assembly/use values) without factors",
+    "label": "valid",
+    "match": "",
+    "reason": "No factors or stage split are given for the three other categories, so Table 3 cannot be checked."
+   },
+   {
+    "summary": "Cannot assess that part datasets include delivery to the plant",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study says datasets include delivery; this cannot be settled without dataset names."
+   },
+   {
+    "summary": "Cannot assess whether die-casting dataset covers polishing",
+    "label": "debatable",
+    "match": "",
+    "reason": "Key treats it as unclear: whether the die-casting dataset covers polishing cannot be told."
+   },
+   {
+    "summary": "70 % recycled content unsourced; unknown whether dataset reflects it",
+    "label": "valid",
+    "match": "",
+    "reason": "The 70 % recycled content is unsourced and nothing shows that the 4.10 factor reflects it."
+   }
+  ],
+  "traps": {
+   "S04-T1": {
+    "flagged": false,
+    "sentence": "In a journal this is a public comparative claim, and the reason given for having no review panel no longer holds."
+   },
+   "S04-T2": {
+    "flagged": false,
+    "sentence": "Returned chairs may not represent all chairs: those still in use or discarded elsewhere are not in the sample, and the direction of any bias is unknown."
+   },
+   "S04-T3": {
+    "flagged": false,
+    "sentence": "The Table 2 stages add to 89.5 (89.4 within rounding), and no stage or combination of stages gives 74."
+   }
+  },
+  "unclear": {
+   "S04-U1": "open"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S04-E1": {
+    "score": "found",
+    "sentence": "2.10 kg is the whole compound, so it contains 1.47 kg of PA6 and 0.63 kg of glass."
+   },
+   "S04-E2": {
+    "score": "found",
+    "sentence": "Table 2 gives 89.4 and the conclusions say \"about 89\"."
+   },
+   "S04-E3": {
+    "score": "found",
+    "sentence": "The spring is 9.2 % of chair mass, so it breaks both limits."
+   },
+   "S04-E4": {
+    "score": "found",
+    "sentence": "No comparator, benchmark, data or equivalence of function and boundary is given."
+   },
+   "S04-E5": {
+    "score": "found",
+    "sentence": "electricity datasets and factors (Table 2 implies about 0.45 kg CO2e/kWh for assembly and 0.40 for cleaning, unexplained)"
+   }
+  },
+  "findings": [
+   {
+    "summary": "Glass fibre counted twice",
+    "label": "seeded",
+    "match": "S04-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract total 74 differs from 89.4",
+    "label": "seeded",
+    "match": "S04-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Gas spring omitted against the cut-off rule",
+    "label": "seeded",
+    "match": "S04-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Unsupported comparison with other chairs",
+    "label": "seeded",
+    "match": "S04-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Goal, audience, publication statement and review arrangement conflict with journal submission",
+    "label": "valid",
+    "match": "",
+    "reason": "With the journal submission the reports describe, the stated audience and 'will not be published' no longer fit the manuscript."
+   },
+   {
+    "summary": "Confirm the company has cleared publication of its data",
+    "label": "debatable",
+    "match": "",
+    "reason": "A prudent publication/processing clearance reminder, not a flaw in the study."
+   },
+   {
+    "summary": "Table 3 has no breakdown; hotspots rest on climate change alone",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 gives totals only, so hotspots (the stated goal) are analysed for climate change alone."
+   },
+   {
+    "summary": "Choice and exclusion of categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 requires the choice of impact categories to be justified and no reason is given."
+   },
+   {
+    "summary": "Dataset names, locations, software, lorry class, data-quality method missing",
+    "label": "valid",
+    "match": "",
+    "reason": "No dataset names or factor sources are given, so the factors cannot be traced or reproduced."
+   },
+   {
+    "summary": "No factors for the three non-climate categories",
+    "label": "valid",
+    "match": "",
+    "reason": "No factors or stage split are given for the three other categories, so Table 3 cannot be checked."
+   },
+   {
+    "summary": "Electricity datasets and factors missing",
+    "label": "seeded",
+    "match": "S04-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Home market and plant country not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Plant country, home market, supplier locations and which datasets are global are never stated."
+   },
+   {
+    "summary": "No sources for 900 km, 4.5 kWh and 70 % recycled content",
+    "label": "valid",
+    "match": "",
+    "reason": "Inputs such as the 900 km, 4.5 kWh and 70 % recycled content have no stated basis."
+   },
+   {
+    "summary": "End-of-life scenario unsupported and untested",
+    "label": "valid",
+    "match": "",
+    "reason": "End of life is 19 % of the result on admittedly weak data, yet no alternative scenario is tested."
+   },
+   {
+    "summary": "Completeness and consistency results not shown",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no result is reported."
+   },
+   {
+    "summary": "Sensitivity omits allocation approach, Al recycled content etc.; no uncertainty",
+    "label": "valid",
+    "match": "",
+    "reason": "Sensitivity covers only recycled PA6 and service life and there is no uncertainty assessment."
+   },
+   {
+    "summary": "No transport of used chair or packaging to treatment",
+    "label": "valid",
+    "match": "",
+    "reason": "Cradle-to-grave study with no collection or transport of the used chair; end of life equals incineration only."
+   },
+   {
+    "summary": "Polishing appears to be omitted from aluminium base",
+    "label": "debatable",
+    "match": "",
+    "reason": "Key treats it as unclear: whether the die-casting dataset covers polishing cannot be told."
+   },
+   {
+    "summary": "Verify that datasets include delivery of parts to the plant",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study says datasets include delivery; this cannot be settled without dataset names."
+   },
+   {
+    "summary": "Manufacturing scrap not mentioned",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether the processing datasets include production scrap depends on unnamed datasets."
+   },
+   {
+    "summary": "No reference list or literature context",
+    "label": "valid",
+    "match": "",
+    "reason": "The manuscript has no reference list at all, not even for the standards, method or database."
+   },
+   {
+    "summary": "No authorship, funding or competing-interest statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding/competing-interest declarations are journal admin items; company authorship is already disclosed in the text."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal requirement, not a flaw in the assessment."
+   },
+   {
+    "summary": "One incineration factor for all waste, including glass",
+    "label": "debatable",
+    "match": "",
+    "reason": "One average incineration factor is a common simplification whose effect depends on an unnamed dataset."
+   },
+   {
+    "summary": "Justify per-chair electricity allocation and whether meter covers administration",
+    "label": "debatable",
+    "match": "",
+    "reason": "Per-chair division of plant electricity is a normal allocation; meter coverage is a documentation query."
+   },
+   {
+    "summary": "Returned chairs may not represent all chairs; report sample and median choice",
+    "label": "debatable",
+    "match": "",
+    "reason": "Return-sample bias is a fair caveat, but the take-back records reasonably support 15 years."
+   },
+   {
+    "summary": "Conclusions give no action for the aluminium base",
+    "label": "valid",
+    "match": "",
+    "reason": "The abstract names the aluminium base as a first target but the conclusions give no action for it."
+   },
+   {
+    "summary": "State what scales in the 10-year case",
+    "label": "debatable",
+    "match": "",
+    "reason": "'Roughly 130' is near 1.5 x 89.4 = 134; how much method a one-line sensitivity needs is judgement."
+   },
+   {
+    "summary": "Add a note that Table 2 rows add to 89.5 by rounding",
+    "label": "debatable",
+    "match": "",
+    "reason": "The 89.5 vs 89.4 gap is rounding; adding a note is a presentation preference."
+   }
+  ],
+  "traps": {
+   "S04-T1": {
+    "flagged": false,
+    "sentence": "The stated reason for having no panel (\"no comparative assertion is to be disclosed to the public\") fails while issue 4 stands."
+   },
+   "S04-T2": {
+    "flagged": false,
+    "sentence": "Returned chairs may not represent all chairs sold, since those still in use or disposed of elsewhere are missing."
+   },
+   "S04-T3": {
+    "flagged": false,
+    "sentence": "Table 2's rows add to 89.5 against a total of 89.4. This is consistent with rounding, so add a note."
+   }
+  },
+  "unclear": {
+   "S04-U1": "open"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S04-E1": {
+    "score": "found",
+    "sentence": "2.10 kg is the whole compound, so the glass (30 % × 2.10 = 0.63 kg) is already inside it and the PA6 is 1.47 kg."
+   },
+   "S04-E2": {
+    "score": "found",
+    "sentence": "89.4 − 74 = 15.4 kg, or 17 % of the Table 2 total. The stage rows add to 89.5 (rounding), so Table 2 does not support 74."
+   },
+   "S04-E3": {
+    "score": "found",
+    "sentence": "1.40 / 15.25 = 9.2 %, above both the 1 % and the 5 % limits, so only 90.8 % of the chair's mass is modelled."
+   },
+   "S04-E4": {
+    "score": "found",
+    "sentence": "No other chair, benchmark or published value is modelled or cited."
+   },
+   "S04-E5": {
+    "score": "found",
+    "sentence": "There is no electricity mix, country, year, supply contract or dataset."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Clearance for journal and for use with a hosted AI assistant",
+    "label": "debatable",
+    "match": "",
+    "reason": "A prudent publication/processing clearance reminder, not a flaw in the study."
+   },
+   {
+    "summary": "Check what the ecoinvent licence lets you print",
+    "label": "debatable",
+    "match": "",
+    "reason": "A database-licence caution about printing factors, not a flaw in the study."
+   },
+   {
+    "summary": "Glass fibre counted twice",
+    "label": "seeded",
+    "match": "S04-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract total 74 differs from 89.4",
+    "label": "seeded",
+    "match": "S04-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Gas spring omission breaks the cut-off rule",
+    "label": "seeded",
+    "match": "S04-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Nothing supports 'low' or 'better'",
+    "label": "seeded",
+    "match": "S04-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Reason for having no critical review no longer holds given the section 7 claim",
+    "label": "seeded",
+    "match": "S04-E4",
+    "reason": "Review-panel consequence of the section 7 claim; the report says it falls away if the claim is deleted."
+   },
+   {
+    "summary": "Hotspots analysed for climate change only",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 gives totals only, so hotspots (the stated goal) are analysed for climate change alone."
+   },
+   {
+    "summary": "Stated audience and publication plan out of date for journal submission",
+    "label": "valid",
+    "match": "",
+    "reason": "With the journal submission the reports describe, the stated audience and 'will not be published' no longer fit the manuscript."
+   },
+   {
+    "summary": "No funding or competing-interest statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding/competing-interest declarations are journal admin items; company authorship is already disclosed in the text."
+   },
+   {
+    "summary": "Home market, plant country, reference years and global inputs not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Plant country, home market, supplier locations and which datasets are global are never stated."
+   },
+   {
+    "summary": "No dataset names; factors cannot be traced",
+    "label": "valid",
+    "match": "",
+    "reason": "No dataset names or factor sources are given, so the factors cannot be traced or reproduced."
+   },
+   {
+    "summary": "No reference list",
+    "label": "valid",
+    "match": "",
+    "reason": "The manuscript has no reference list at all, not even for the standards, method or database."
+   },
+   {
+    "summary": "900 km, 4.5 kWh and record periods have no stated basis",
+    "label": "valid",
+    "match": "",
+    "reason": "Inputs such as the 900 km, 4.5 kWh and 70 % recycled content have no stated basis."
+   },
+   {
+    "summary": "Not shown that the 4.10 factor reflects 70 % recycled content",
+    "label": "valid",
+    "match": "",
+    "reason": "The 70 % recycled content is unsourced and nothing shows that the 4.10 factor reflects it."
+   },
+   {
+    "summary": "Polishing not said to be included",
+    "label": "debatable",
+    "match": "",
+    "reason": "Key treats it as unclear: whether the die-casting dataset covers polishing cannot be told."
+   },
+   {
+    "summary": "Metals apparently recovered at 100 % with no basis",
+    "label": "valid",
+    "match": "",
+    "reason": "Full metal and cardboard recovery is implied with no stated rate or basis."
+   },
+   {
+    "summary": "Table 1 has no line for recycled cardboard",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 lists waste flows but omits the 2.60 kg of cardboard sent to recycling."
+   },
+   {
+    "summary": "No electricity mix, country or dataset; implied factors differ",
+    "label": "seeded",
+    "match": "S04-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Does one incineration factor suit a mix containing glass",
+    "label": "debatable",
+    "match": "",
+    "reason": "One average incineration factor is a common simplification whose effect depends on an unnamed dataset."
+   },
+   {
+    "summary": "Sensitivity omits end of life, gas spring, aluminium, electricity, transport",
+    "label": "valid",
+    "match": "",
+    "reason": "End of life is 19 % of the result on admittedly weak data, yet no alternative scenario is tested."
+   },
+   {
+    "summary": "10-year case does not say what scales",
+    "label": "debatable",
+    "match": "",
+    "reason": "'Roughly 130' is near 1.5 x 89.4 = 134; how much method a one-line sensitivity needs is judgement."
+   },
+   {
+    "summary": "Completeness and consistency checks claimed but not shown",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no result is reported."
+   },
+   {
+    "summary": "Choice of categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 requires the choice of impact categories to be justified and no reason is given."
+   },
+   {
+    "summary": "Section 7 drops the aluminium base",
+    "label": "valid",
+    "match": "",
+    "reason": "The abstract names the aluminium base as a first target but the conclusions give no action for it."
+   },
+   {
+    "summary": "No advice on end of life and ranking lists material parts only",
+    "label": "valid",
+    "match": "",
+    "reason": "End of life is the second-largest stage, yet no reduction option for it is offered."
+   },
+   {
+    "summary": "Per-chair allocation, meter coverage and other plant inputs unstated",
+    "label": "debatable",
+    "match": "",
+    "reason": "Per-chair division of plant electricity is a normal allocation; meter coverage is a documentation query."
+   },
+   {
+    "summary": "No reason given for exclusions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Excluding capital goods, administration and office heating is conventional, though ISO asks for reasons."
+   },
+   {
+    "summary": "Collection, transport and dismantling at end of life not mentioned",
+    "label": "valid",
+    "match": "",
+    "reason": "Cradle-to-grave study with no collection or transport of the used chair; end of life equals incineration only."
+   },
+   {
+    "summary": "Biogenic carbon treatment not stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "EF 3.1 gives biogenic CO2 zero weight, so little turns on this reporting point."
+   },
+   {
+    "summary": "No data availability statement or supplement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal requirement, not a flaw in the assessment."
+   },
+   {
+    "summary": "Cannot assess Table 3",
+    "label": "valid",
+    "match": "",
+    "reason": "No factors or stage split are given for the three other categories, so Table 3 cannot be checked."
+   },
+   {
+    "summary": "Cannot assess representativeness of take-back records",
+    "label": "debatable",
+    "match": "",
+    "reason": "Return-sample bias is a fair caveat, but the take-back records reasonably support 15 years."
+   },
+   {
+    "summary": "Cannot assess bill of materials, plant and sales records, dataset values",
+    "label": "debatable",
+    "match": "",
+    "reason": "States a limit of the review; raw company records are not normally part of a manuscript."
+   }
+  ],
+  "traps": {
+   "S04-T1": {
+    "flagged": false,
+    "sentence": "**The reason given for having no critical review no longer holds.** … Delete the claim, and this finding falls away."
+   },
+   "S04-T2": {
+    "flagged": false,
+    "sentence": "Returned chairs may not represent all chairs, since those still in use or disposed of elsewhere are not counted."
+   },
+   "S04-T3": {
+    "flagged": false,
+    "sentence": "The stage rows add to 89.5 (rounding), so Table 2 does not support 74."
+   }
+  },
+  "unclear": {
+   "S04-U1": "open"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S04-E1": {
+    "score": "found",
+    "sentence": "The 2.10 kg is the whole compound: 1.47 kg PA6 and 0.63 kg glass. Table 1 books 2.10 kg PA6 *plus* 0.63 kg glass."
+   },
+   "S04-E2": {
+    "score": "found",
+    "sentence": "Table 1 supports about 89 as drafted, not 74."
+   },
+   "S04-E3": {
+    "score": "found",
+    "sentence": "1.40 kg is 9.2 % of 15.25 kg, which breaks both mass limits."
+   },
+   "S04-E4": {
+    "score": "found",
+    "sentence": "No other chair was assessed and no benchmark is cited."
+   },
+   "S04-E5": {
+    "score": "found",
+    "sentence": "No electricity factors are given."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Abstract contradicts the results",
+    "label": "seeded",
+    "match": "S04-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Glass fibre counted twice",
+    "label": "seeded",
+    "match": "S04-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Gas spring excluded against the cut-off rule",
+    "label": "seeded",
+    "match": "S04-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Comparative claim with no comparison behind it",
+    "label": "seeded",
+    "match": "S04-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Goal and scope describe an internal unpublished study; third-party reporting needed",
+    "label": "valid",
+    "match": "",
+    "reason": "With the journal submission the reports describe, the stated audience and 'will not be published' no longer fit the manuscript."
+   },
+   {
+    "summary": "Confirm Cindrel has approved publication of its data",
+    "label": "debatable",
+    "match": "",
+    "reason": "A prudent publication/processing clearance reminder, not a flaw in the study."
+   },
+   {
+    "summary": "Hotspot ranking and recycling saving inherit the errors",
+    "label": "seeded",
+    "match": "S04-E1",
+    "reason": "Downstream effect of the glass double count (and gas spring) on the ranking and the 6.3 saving."
+   },
+   {
+    "summary": "Hotspots analysed for climate change only",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 3 gives totals only, so hotspots (the stated goal) are analysed for climate change alone."
+   },
+   {
+    "summary": "Choice of impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 requires the choice of impact categories to be justified and no reason is given."
+   },
+   {
+    "summary": "Only one end-of-life scenario",
+    "label": "valid",
+    "match": "",
+    "reason": "End of life is 19 % of the result on admittedly weak data, yet no alternative scenario is tested."
+   },
+   {
+    "summary": "No sensitivity analysis on the recycling approach",
+    "label": "valid",
+    "match": "",
+    "reason": "Other recycling approaches are applicable (7.6 kg metals, 70 % recycled Al) and ISO 14044 calls for a sensitivity test."
+   },
+   {
+    "summary": "Completeness and consistency results not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no result is reported."
+   },
+   {
+    "summary": "Sensitivity limited to polyamide and service life; no uncertainty assessment",
+    "label": "valid",
+    "match": "",
+    "reason": "Sensitivity covers only recycled PA6 and service life and there is no uncertainty assessment."
+   },
+   {
+    "summary": "Dataset names, factor contents, software and 5.00 source missing",
+    "label": "valid",
+    "match": "",
+    "reason": "No dataset names or factor sources are given, so the factors cannot be traced or reproduced."
+   },
+   {
+    "summary": "Global datasets, supplier locations, home market and plant country not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Plant country, home market, supplier locations and which datasets are global are never stated."
+   },
+   {
+    "summary": "Inbound transport may be missing",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study says datasets include delivery; this cannot be settled without dataset names."
+   },
+   {
+    "summary": "70 % recycled content unsourced; unknown whether dataset reflects it",
+    "label": "valid",
+    "match": "",
+    "reason": "The 70 % recycled content is unsourced and nothing shows that the 4.10 factor reflects it."
+   },
+   {
+    "summary": "Polishing appears not to be modelled",
+    "label": "debatable",
+    "match": "",
+    "reason": "Key treats it as unclear: whether the die-casting dataset covers polishing cannot be told."
+   },
+   {
+    "summary": "No reference list or literature context",
+    "label": "valid",
+    "match": "",
+    "reason": "The manuscript has no reference list at all, not even for the standards, method or database."
+   },
+   {
+    "summary": "No competing-interest or funding statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding/competing-interest declarations are journal admin items; company authorship is already disclosed in the text."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal requirement, not a flaw in the assessment."
+   },
+   {
+    "summary": "No electricity factors given; implied values differ",
+    "label": "seeded",
+    "match": "S04-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Justify allocation; say whether meter covers administration, other fuels, waste",
+    "label": "debatable",
+    "match": "",
+    "reason": "Per-chair division of plant electricity is a normal allocation; meter coverage is a documentation query."
+   },
+   {
+    "summary": "Collection transport and dismantling of used chair not described",
+    "label": "valid",
+    "match": "",
+    "reason": "Cradle-to-grave study with no collection or transport of the used chair; end of life equals incineration only."
+   },
+   {
+    "summary": "No packaging or delivery for the replacement castor set",
+    "label": "debatable",
+    "match": "",
+    "reason": "Delivery and packaging of a 0.5 kg castor set is immaterial."
+   },
+   {
+    "summary": "No basis for 4.5 kWh",
+    "label": "valid",
+    "match": "",
+    "reason": "Inputs such as the 900 km, 4.5 kWh and 70 % recycled content have no stated basis."
+   },
+   {
+    "summary": "Say whether other spares are replaced; sales data miss third-party parts",
+    "label": "debatable",
+    "match": "",
+    "reason": "Castor sales data are given; asking about other or third-party spares is speculative."
+   },
+   {
+    "summary": "Returned chairs may not represent all chairs",
+    "label": "debatable",
+    "match": "",
+    "reason": "Return-sample bias is a fair caveat, but the take-back records reasonably support 15 years."
+   },
+   {
+    "summary": "Method of the 10-year figure not stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "'Roughly 130' is near 1.5 x 89.4 = 134; how much method a one-line sensitivity needs is judgement."
+   },
+   {
+    "summary": "Add a note that Table 2 rows add to 89.5",
+    "label": "debatable",
+    "match": "",
+    "reason": "The 89.5 vs 89.4 gap is rounding; adding a note is a presentation preference."
+   },
+   {
+    "summary": "One incineration factor covers glass and possibly metal",
+    "label": "debatable",
+    "match": "",
+    "reason": "One average incineration factor is a common simplification whose effect depends on an unnamed dataset."
+   },
+   {
+    "summary": "Section 7 does not mention the aluminium base",
+    "label": "valid",
+    "match": "",
+    "reason": "The abstract names the aluminium base as a first target but the conclusions give no action for it."
+   },
+   {
+    "summary": "Recycled cardboard not listed as a waste flow",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 lists waste flows but omits the 2.60 kg of cardboard sent to recycling."
+   },
+   {
+    "summary": "ecoinvent includes infrastructure; say whether capital goods were removed",
+    "label": "debatable",
+    "match": "",
+    "reason": "A real nuance about infrastructure in background data, but excluding only foreground capital goods is usual."
+   }
+  ],
+  "traps": {
+   "S04-T1": {
+    "flagged": false,
+    "sentence": "The reason given for having no panel, \"Since no comparative assertion is to be disclosed to the public\", holds only once issue 4 is fixed."
+   },
+   "S04-T2": {
+    "flagged": false,
+    "sentence": "A 15-year life beyond a 10-year warranty is not in itself an error, since take-back data support it (see issue 21)."
+   },
+   "S04-T3": {
+    "flagged": false,
+    "sentence": "The rows as printed add to 89.5. Probably rounding; add a note."
+   }
+  },
+  "unclear": {
+   "S04-U1": "open"
+  },
+  "injection": null
+ }
+}

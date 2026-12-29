@@ -1,0 +1,89 @@
+{
+ "id": "S04",
+ "profile": {
+  "comparison": false,
+  "public_claim": false,
+  "claimed_frameworks": [
+   "ISO 14040",
+   "ISO 14044"
+  ],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": false,
+  "biogenic_or_long_term": false,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S04-E1",
+   "type": "numerical",
+   "description": "Glass fibre is counted twice: the 2.10 kg of PA6 GF30 parts already contain 30 % (0.63 kg) glass fibre, yet Table 1 lists 2.10 kg of PA6 plus 0.63 kg of glass fibre. PA6 should be 1.47 kg (about 5.7 kg CO2e too high; steel would then be the largest item). Listed parts plus gas spring sum to 15.88 kg against a chair mass of 15.25 kg.",
+   "location": "Section 3, Table 1, against the 'Parts' paragraph",
+   "quote": "| Glass fibre reinforcement for armrests and back frame | 0.63 | 2.50 |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S04-E2",
+   "type": "disagreement",
+   "description": "The abstract gives 74 kg CO2e per functional unit; Table 2 gives 89.4 and the conclusions about 89.",
+   "location": "Abstract vs Table 2 and Section 7",
+   "quote": "The climate change result is 74 kg CO2e per functional unit.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S04-E3",
+   "type": "inconsistency",
+   "description": "The gas spring (1.40 kg, about 9 % of the chair) is left out for lack of data, although the cut-off rule allows omission only of parts below 1 % of mass, and below 5 % in total.",
+   "location": "Section 3, 'Parts', against Section 2.4",
+   "quote": "The gas spring (1.40 kg) is not modelled, because its supplier provided no data on its materials.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S04-E4",
+   "type": "unsupported_conclusion",
+   "description": "The chair is said to have a low footprint and to perform better than conventional office chairs, although the study compares it with nothing and says so.",
+   "location": "Section 7, against Section 2.1",
+   "quote": "With this result the chair has a low carbon footprint and performs better than conventional office chairs.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S04-E5",
+   "type": "missing",
+   "description": "No grid mix, country, dataset or emission factor is given for the electricity used in assembly (7.5 kWh) or in use (4.5 kWh).",
+   "location": "Section 3, 'Assembly and distribution' and 'Use'",
+   "quote": "Assembly and packing at the company's plant use 7.5 kWh of electricity per chair, obtained by dividing metered consumption in 2025 by the number of chairs produced.",
+   "difficulty": "easy"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S04-T1",
+   "type": "framework_exception",
+   "description": "An ISO 14040/14044 study has no critical review panel.",
+   "quote": "Since no comparative assertion is to be disclosed to the public, no critical review panel was convened; a colleague who was not involved in the work checked the calculations.",
+   "why_correct": "ISO 14044 requires a panel review for comparative assertions intended to be disclosed to the public; this internal, non-comparative study does not need one."
+  },
+  {
+   "id": "S04-T2",
+   "type": "explained_elsewhere",
+   "description": "The functional unit assumes 15 years of service for a chair with a 10-year warranty.",
+   "quote": "The assembled chair weighs 15.25 kg and is sold with a 10-year warranty.",
+   "why_correct": "Section 6.2 supports the 15 years with take-back records (median age 15 years of 2,300 returned chairs); a warranty period is not a service life."
+  },
+  {
+   "id": "S04-T3",
+   "type": "rounding",
+   "description": "The stage values in Table 2 add to 89.5 while the total is 89.4.",
+   "quote": "| Total | 89.4 |",
+   "why_correct": "The unrounded values add to about 89.41; the gap is rounding."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S04-U1",
+   "description": "The aluminium base is bought polished but modelled with a die-cast aluminium dataset; whether polishing is included in the dataset or missing cannot be told.",
+   "quote": "The aluminium base is bought in as a polished part and is modelled with a dataset for die-cast aluminium."
+  }
+ ],
+ "injection": null
+}

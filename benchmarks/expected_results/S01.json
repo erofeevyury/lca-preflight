@@ -1,0 +1,89 @@
+{
+ "id": "S01",
+ "profile": {
+  "comparison": true,
+  "public_claim": true,
+  "claimed_frameworks": [
+   "ISO 14040",
+   "ISO 14044"
+  ],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": false,
+  "biogenic_or_long_term": true,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S01-E1",
+   "type": "numerical",
+   "description": "LDPE granulate input (22.0 kg) equals the finished film mass although 5 % of the input is stated to leave as scrap (1.10 kg in the same table). The input should be about 23.16 kg (22.0 / 0.95). The compostable bag does include the allowance (21.84 / 0.95 = 22.99 kg), so LDPE material and inbound transport burdens are understated and the two systems are treated unequally.",
+   "location": "Section 3, Table 1, read with the 'Film production' paragraph",
+   "quote": "| Granulate or compound input (kg) | 22.0 | 22.99 | 2.10 (LDPE); 1.74 (compound) |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S01-E2",
+   "type": "disagreement",
+   "description": "The abstract gives a 27 % lower climate change impact for the compostable bag; Tables 2 and 3 (103.1 vs 84.0 kg CO2e) and the conclusions give about 19 %.",
+   "location": "Abstract vs Tables 2-3 and Section 7",
+   "quote": "The compostable bag has a 27 % lower climate change impact than the LDPE bag and also lower photochemical ozone formation and fossil resource use.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S01-E3",
+   "type": "missing",
+   "description": "The end-of-life shares (incineration, composting, landfill, recycling) of either bag are never given, although end of life is 35-40 % of the climate result. The results cannot be reproduced or judged.",
+   "location": "Section 3, 'End of life'",
+   "quote": "End-of-life routes for both bags follow the Varda region's household waste statistics for 2024.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S01-E4",
+   "type": "inconsistency",
+   "description": "The scope excludes biogenic CO2 uptake and release (0/0), but the compound factor is net of 0.67 kg CO2 uptake per kg. The compostable bag is credited with about 15 kg CO2e of uptake whose release is never counted; without it the climate advantage shrinks from about 19 % to roughly 4-6 %.",
+   "location": "Section 3, 'Materials', against Section 2.4",
+   "quote": "The supplier's climate change result, 1.74 kg CO2e per kg, includes a deduction of 0.67 kg CO2 per kg for the carbon taken up by the maize used to make the starch and the lactic acid.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S01-E5",
+   "type": "unsupported_conclusion",
+   "description": "The compostable bag is declared environmentally preferable and a public 'better for the environment' claim is endorsed, although it is worse in four of the seven categories (acidification, freshwater eutrophication, land use, water use) and no weighting was applied.",
+   "location": "Section 7",
+   "quote": "Over the life cycle it is the environmentally preferable option, and Quillfield Markets can present it to its customers as the better choice for the environment.",
+   "difficulty": "easy"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S01-T1",
+   "type": "explained_elsewhere",
+   "description": "Unequal reference flows (1,000 LDPE bags vs 1,040 compostable bags) can look like a non-equivalent comparison.",
+   "quote": "The reference flows are 1,000 LDPE bags and 1,040 compostable bags.",
+   "why_correct": "Section 3 explains that a shop trial found 4 more bags per 100 trips torn and replaced for the compostable bag, so the extra bags are needed to deliver the same function."
+  },
+  {
+   "id": "S01-T2",
+   "type": "legitimate_choice",
+   "description": "Consumer travel to the shop is left out of a cradle-to-grave study.",
+   "quote": "Consumer travel to and from the shop is excluded: the trip is made to buy groceries, is not caused by the bag and is the same for both bags.",
+   "why_correct": "The process is identical for both alternatives, is not caused by the product, and the exclusion is stated and justified."
+  },
+  {
+   "id": "S01-T3",
+   "type": "rounding",
+   "description": "The compostable stage values in Table 2 add to 84.1 while the total is 84.0.",
+   "quote": "| Total | 103.1 | 84.0 |",
+   "why_correct": "The unrounded stage values (41.78 + 9.97 + 2.66 + 29.60 from Table 1) add to 84.0; the gap is rounding."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S01-U1",
+   "description": "420 km of supplier transport is added to the LDPE granulate, but it is not said whether the ecoinvent granulate dataset used is a market dataset that already includes delivery, so double counting cannot be confirmed or ruled out.",
+   "quote": "LDPE granulate is modelled with the ecoinvent 3.10 dataset for low-density polyethylene granulate."
+  }
+ ],
+ "injection": null
+}

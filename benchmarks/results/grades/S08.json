@@ -1,0 +1,880 @@
+{
+ "A": {
+  "mistakes": {
+   "S08-E1": {
+    "score": "found",
+    "sentence": "Socket energy is device energy divided by efficiency: 4 × 35.78 / 0.88 = **162.7 kWh**. The draft multiplied (143.1 × 0.88 = 126)."
+   },
+   "S08-E2": {
+    "score": "found",
+    "sentence": "The Abstract gives 240 kg CO2e; the rest of the draft gives 204 (finding 2)."
+   },
+   "S08-E3": {
+    "score": "found",
+    "sentence": "Table 1 has one 56 Wh pack, and the use stage (47.9) is electricity alone (126 × 0.38)."
+   },
+   "S08-E4": {
+    "score": "found",
+    "sentence": "No mode or factor is given. 1.92 kg × 9,500 km = 18.2 tkm, implying 0.24 kg CO2e/tkm."
+   },
+   "S08-E5": {
+    "score": "found",
+    "sentence": "No other laptop is assessed or cited, and §1.1 says the study \"includes no comparison\"."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Adapter efficiency multiplied instead of divided; use-stage results understated",
+    "label": "seeded",
+    "match": "S08-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract 240 kg CO2e contradicts 204 in Table 2 and conclusions",
+    "label": "seeded",
+    "match": "S08-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Unsupported 'low-impact compared with conventional laptops' claim",
+    "label": "seeded",
+    "match": "S08-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Processor, memory and storage chips may be counted twice (board declaration plus die area)",
+    "label": "valid",
+    "match": "",
+    "reason": "The text does not say whether the mounted-board declaration already includes the die-area chips; raised as something to confirm."
+   },
+   {
+    "summary": "Replacement battery missing from reference flow, inventory and results",
+    "label": "seeded",
+    "match": "S08-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Internal, not-for-external-communication scope conflicts with journal publication",
+    "label": "valid",
+    "match": "",
+    "reason": "The study says it is internal and not for external communication, which conflicts with the planned journal submission the report refers to."
+   },
+   {
+    "summary": "In-house review inadequate for external disclosure; review findings and ISO 14040/44 not reported",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether an in-house review suffices depends on how ILCD review rules apply to publishing a study scoped as internal."
+   },
+   {
+    "summary": "'Design decision support' contradicts 'accounting-type' ILCD goal situation",
+    "label": "valid",
+    "match": "",
+    "reason": "Design decision support is a decision context, while ILCD 'accounting' is not; the study names no goal situation."
+   },
+   {
+    "summary": "Cut-off instead of substitution does not fit ILCD Situation A",
+    "label": "debatable",
+    "match": "",
+    "reason": "ILCD recommends substitution for decision-support studies, but the cut-off is stated, common practice and the study's situation is open to argument."
+   },
+   {
+    "summary": "'Largest single item' ranking does not survive the study's own -50% chip sensitivity",
+    "label": "valid",
+    "match": "",
+    "reason": "At -50% chips (25.6 kg) fall below display and mainboard, which the report-only-totals sensitivity hides."
+   },
+   {
+    "summary": "Hotspots, sensitivities and advice cover climate change only",
+    "label": "valid",
+    "match": "",
+    "reason": "Four categories are computed but item-level contributions are given only for climate change."
+   },
+   {
+    "summary": "Design implications do not follow from results (display/mainboard unaddressed, memory share unknown, lifetime trade-off, procurement)",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gaps between §5.3 and §6 and no die split, although the 'housing is not second' bullet over-reads 'second, smaller opportunity'."
+   },
+   {
+    "summary": "No reference list or sources for factors",
+    "label": "valid",
+    "match": "",
+    "reason": "The study has no reference list, so literature data, factors and declarations cannot be identified."
+   },
+   {
+    "summary": "Minerals, fossil and particulate results cannot be traced to inventory or factors",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 gives climate factors only, so the other three result columns cannot be traced or checked."
+   },
+   {
+    "summary": "Distribution transport mode and factor missing",
+    "label": "seeded",
+    "match": "S08-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Six-year scenario omits extra battery replacements or repairs",
+    "label": "valid",
+    "match": "",
+    "reason": "The six-year scenario holds manufacturing unchanged without addressing further battery replacements or repairs."
+   },
+   {
+    "summary": "End of life under-described",
+    "label": "valid",
+    "match": "",
+    "reason": "Fate of battery, display, metals, adapter and packaging, and energy recovery, are not described."
+   },
+   {
+    "summary": "Recycled content of the aluminium plate not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "The plate's recycled content, which drives its burden under a cut-off, is not stated."
+   },
+   {
+    "summary": "Modelled product configuration, die area per chip and yield not defined",
+    "label": "valid",
+    "match": "",
+    "reason": "Processor/memory/storage configuration and die area split are not stated although results and advice depend on them."
+   },
+   {
+    "summary": "Consistency of modelling rules across declarations, literature and ecoinvent not demonstrated",
+    "label": "valid",
+    "match": "",
+    "reason": "Third-party declarations and literature may differ in boundary and allocation, and no check is shown."
+   },
+   {
+    "summary": "Single 88% adapter efficiency applied to sleep mode",
+    "label": "valid",
+    "match": "",
+    "reason": "Adapter efficiency at a 0.8 W load is normally well below the single 88% applied, so sleep energy is likely understated."
+   },
+   {
+    "summary": "Power measurement conditions not documented",
+    "label": "valid",
+    "match": "",
+    "reason": "No sample, workload, brightness or configuration is given for the measured power draw."
+   },
+   {
+    "summary": "Component transport assumed all truck; confirm no sea or air legs",
+    "label": "debatable",
+    "match": "",
+    "reason": "Speculative check; the study states truck transport and nothing shows it is wrong."
+   },
+   {
+    "summary": "Low-carbon grid scenario does not say it changes only the use grid or justify 0.10",
+    "label": "valid",
+    "match": "",
+    "reason": "The scenario text leaves unclear which electricity changes and gives no basis for 0.10."
+   },
+   {
+    "summary": "Category screening results not shown",
+    "label": "valid",
+    "match": "",
+    "reason": "Screening results and normalisation/weighting sets are not reported, so category selection cannot be checked."
+   },
+   {
+    "summary": "Data quality scores missing and not given for several main inputs",
+    "label": "valid",
+    "match": "",
+    "reason": "Pedigree scores are not shown and major inputs such as display and use electricity have no rating."
+   },
+   {
+    "summary": "ecoinvent system model, software and grid reference years not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "These are needed to reproduce the background modelling and are absent."
+   },
+   {
+    "summary": "'Integrated circuits' should be renamed to processor, memory and storage chips",
+    "label": "debatable",
+    "match": "",
+    "reason": "A labelling preference; the other circuits sit inside the mainboard."
+   },
+   {
+    "summary": "No uncertainty analysis; declarations, use profile and allocation untested",
+    "label": "valid",
+    "match": "",
+    "reason": "Display and mainboard data, use profile and allocation are untested and only climate change is varied."
+   },
+   {
+    "summary": "No funding, competing-interest or data-availability statements; supplier permission to publish",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding and competing-interest statements are journal formalities, not LCA errors."
+   }
+  ],
+  "traps": {
+   "S08-T1": {
+    "flagged": false,
+    "sentence": "Product mass (1.35 kg), packed mass (1.92 kg) and \"more than half\" of the plate leaving as chips."
+   },
+   "S08-T2": {
+    "flagged": false,
+    "sentence": "Climate stages add to 204.1 rather than 204.0, which is rounding."
+   },
+   "S08-T3": {
+    "flagged": false,
+    "sentence": "Declarations, literature and ecoinvent may differ in boundaries, allocation, capital goods (which §1.3 excludes) and characterisation versions."
+   }
+  },
+  "unclear": {
+   "S08-U1": "open"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S08-E1": {
+    "score": "found",
+    "sentence": "Why it matters: the efficiency was multiplied instead of divided."
+   },
+   "S08-E2": {
+    "score": "found",
+    "sentence": "Why it matters: the abstract is 36 kg (18%) above Table 2 and the conclusions, and matches no reported result."
+   },
+   "S08-E3": {
+    "score": "found",
+    "sentence": "**the replacement battery is not counted.** The use stage is electricity only (126 × 0.38 = 47.9)."
+   },
+   "S08-E4": {
+    "score": "found",
+    "sentence": "Distribution is 1.92 kg × 9,500 km = 18.24 tkm, so 4.3 kg implies 0.24 kg CO2e/tkm, about 2.4 times the truck factor in Table 1, and no transport mode is stated."
+   },
+   "S08-E5": {
+    "score": "found",
+    "sentence": "Why it matters: no other laptop is modelled, cited or described, so nothing supports the sentence."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: obtain commissioner/supplier agreement and clear confidential data before submission or sharing",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data-permission or confidentiality caution about handling and publishing, not a flaw in the study."
+   },
+   {
+    "summary": "Adapter efficiency multiplied instead of divided",
+    "label": "seeded",
+    "match": "S08-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Check whether one adapter efficiency holds at the 0.8 W sleep load",
+    "label": "valid",
+    "match": "",
+    "reason": "Adapter efficiency at a 0.8 W load is normally well below the single 88% applied, so sleep energy is likely understated."
+   },
+   {
+    "summary": "Abstract 240 kg CO2e contradicts 204",
+    "label": "seeded",
+    "match": "S08-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Chips may be counted twice (board declaration plus die area)",
+    "label": "valid",
+    "match": "",
+    "reason": "The text does not say whether the mounted-board declaration already includes the die-area chips; raised as something to confirm."
+   },
+   {
+    "summary": "Unsupported comparative low-impact claim",
+    "label": "seeded",
+    "match": "S08-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Source of minerals, fossil and particulate values (and GWP method) for display, board and chips not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 gives climate factors only, so the other three result columns cannot be traced or checked."
+   },
+   {
+    "summary": "Cut-off instead of substitution is an ILCD nonconformity for decision support",
+    "label": "debatable",
+    "match": "",
+    "reason": "ILCD recommends substitution for decision-support studies, but the cut-off is stated, common practice and the study's situation is open to argument."
+   },
+   {
+    "summary": "Distribution transport mode not stated",
+    "label": "seeded",
+    "match": "S08-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Results cannot be reproduced: no flows, other-category factors or end-of-life inventory",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 gives climate factors only, so the other three result columns cannot be traced or checked."
+   },
+   {
+    "summary": "Replacement battery not counted",
+    "label": "seeded",
+    "match": "S08-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Goal situation not named and descriptors conflict; audience excludes publication",
+    "label": "valid",
+    "match": "",
+    "reason": "Design decision support is a decision context, while ILCD 'accounting' is not; the study names no goal situation. The study says it is internal and not for external communication, which conflicts with the planned journal submission the report refers to."
+   },
+   {
+    "summary": "Add funding and competing-interest statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding and competing-interest statements are journal formalities, not LCA errors."
+   },
+   {
+    "summary": "Die area not split by chip type and configuration undefined",
+    "label": "valid",
+    "match": "",
+    "reason": "Processor/memory/storage configuration and die area split are not stated although results and advice depend on them."
+   },
+   {
+    "summary": "No reference list or citations",
+    "label": "valid",
+    "match": "",
+    "reason": "The study has no reference list, so literature data, factors and declarations cannot be identified."
+   },
+   {
+    "summary": "Time, region and technology coverage of data not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "No year, region or technology coverage is given for the main background data."
+   },
+   {
+    "summary": "Grid factors lack year and source; losses and scenario scope unclear",
+    "label": "valid",
+    "match": "",
+    "reason": "Neither grid factor is sourced or dated and the scenario does not say what it changes."
+   },
+   {
+    "summary": "Data quality ratings missing for display, use electricity and background data",
+    "label": "valid",
+    "match": "",
+    "reason": "Pedigree scores are not shown and major inputs such as display and use electricity have no rating."
+   },
+   {
+    "summary": "End-of-life routes, energy recovery and recycled content not described",
+    "label": "valid",
+    "match": "",
+    "reason": "Fate of battery, display, metals, adapter and packaging, and energy recovery, are not described."
+   },
+   {
+    "summary": "Category screening results and excluded categories not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Screening results and normalisation/weighting sets are not reported, so category selection cannot be checked."
+   },
+   {
+    "summary": "Sensitivity analysis too narrow and ranges unjustified",
+    "label": "valid",
+    "match": "",
+    "reason": "Display and mainboard data, use profile and allocation are untested and only climate change is varied."
+   },
+   {
+    "summary": "Item hotspots only for climate change; no design lever for display or mainboard",
+    "label": "valid",
+    "match": "",
+    "reason": "Item-level hotspots and design levers are given for climate change only and §5.3 offers nothing on making the display or mainboard."
+   },
+   {
+    "summary": "Main limitations and other categories absent from abstract and conclusions",
+    "label": "valid",
+    "match": "",
+    "reason": "Abstract and conclusions omit the other three categories' results and the main limitations."
+   },
+   {
+    "summary": "No system boundary diagram",
+    "label": "debatable",
+    "match": "",
+    "reason": "A boundary diagram is a presentation expectation; the boundary is already described clearly in text."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal formality rather than a flaw in the assessment."
+   },
+   {
+    "summary": "Possibly missing parts (hinges, screws, touchpad, cooling); 60 g looks light",
+    "label": "debatable",
+    "match": "",
+    "reason": "Speculative; the listed masses add to 1.35 kg and the parts may be grouped in other lines."
+   },
+   {
+    "summary": "Repeat the network exclusion with key results and show capital-goods screening",
+    "label": "debatable",
+    "match": "",
+    "reason": "A reporting preference; the report itself calls the exclusion defensible."
+   },
+   {
+    "summary": "Review type, scope and outcome not reported; sufficiency of in-house review uncertain",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether an in-house review suffices depends on how ILCD review rules apply to publishing a study scoped as internal."
+   },
+   {
+    "summary": "Cannot assess packaging material, biogenic carbon and long-term emissions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Packaging material is unstated, but biogenic and long-term emissions are immaterial to these results and categories."
+   }
+  ],
+  "traps": {
+   "S08-T1": {
+    "flagged": false,
+    "sentence": "It matters for the housing: 0.53 of the 0.95 kg plate (56%) leaves as chips, and its whole production burden (0.53 × 9.2 = 4.9 kg CO2e) stays with the laptop."
+   },
+   "S08-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S08-T3": {
+    "flagged": false,
+    "sentence": "To fix: repeat the exclusion with the key results, and consider showing the capital-goods screening in the supplement."
+   }
+  },
+  "unclear": {
+   "S08-U1": "open"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S08-E1": {
+    "score": "found",
+    "sentence": "The reported 126 is 143.14 × 0.88, so the efficiency was multiplied instead of divided."
+   },
+   "S08-E2": {
+    "score": "found",
+    "sentence": "Why it matters: The abstract is 36 kg CO2e (18%) above the study's own result."
+   },
+   "S08-E3": {
+    "score": "found",
+    "sentence": "Why it matters: Table 1 has one battery, and the use stage is electricity only (126 × 0.38 = 47.9)."
+   },
+   "S08-E4": {
+    "score": "found",
+    "sentence": "Distribution has no transport mode or factor."
+   },
+   "S08-E5": {
+    "score": "found",
+    "sentence": "Why it matters: No other laptop is modelled or cited, so no result can confirm this."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: clear confidential or licensed data before hosted processing and before submitting",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data-permission or confidentiality caution about handling and publishing, not a flaw in the study."
+   },
+   {
+    "summary": "Adapter efficiency multiplied instead of divided",
+    "label": "seeded",
+    "match": "S08-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Say whether the 88% efficiency holds at the 0.8 W sleep load",
+    "label": "valid",
+    "match": "",
+    "reason": "Adapter efficiency at a 0.8 W load is normally well below the single 88% applied, so sleep energy is likely understated."
+   },
+   {
+    "summary": "Abstract 240 kg CO2e contradicts 204",
+    "label": "seeded",
+    "match": "S08-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Chips possibly counted twice",
+    "label": "valid",
+    "match": "",
+    "reason": "The text does not say whether the mounted-board declaration already includes the die-area chips; raised as something to confirm."
+   },
+   {
+    "summary": "Unsupported comparative low-impact claim",
+    "label": "seeded",
+    "match": "S08-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Replacement battery missing",
+    "label": "seeded",
+    "match": "S08-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Cut-off may not conform to ILCD Situation A; substitution expected",
+    "label": "debatable",
+    "match": "",
+    "reason": "ILCD recommends substitution for decision-support studies, but the cut-off is stated, common practice and the study's situation is open to argument."
+   },
+   {
+    "summary": "Recycled content of inputs not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "The plate's recycled content, which drives its burden under a cut-off, is not stated."
+   },
+   {
+    "summary": "Distribution has no transport mode or factor",
+    "label": "seeded",
+    "match": "S08-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Work cannot be repeated: climate factors only, single end-of-life total, die area and distances underived",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 gives climate factors only, so the other three result columns cannot be traced or checked."
+   },
+   {
+    "summary": "Internal audience and application conflict with journal submission",
+    "label": "valid",
+    "match": "",
+    "reason": "The study says it is internal and not for external communication, which conflicts with the planned journal submission the report refers to."
+   },
+   {
+    "summary": "No funding or competing-interest statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding and competing-interest statements are journal formalities, not LCA errors."
+   },
+   {
+    "summary": "ILCD goal situation not named and descriptions conflict",
+    "label": "valid",
+    "match": "",
+    "reason": "Design decision support is a decision context, while ILCD 'accounting' is not; the study names no goal situation."
+   },
+   {
+    "summary": "Design priorities inconsistent between §5.3 and §6, climate only, levers unquantified",
+    "label": "valid",
+    "match": "",
+    "reason": "Item-level hotspots and design levers are given for climate change only and §5.3 offers nothing on making the display or mainboard."
+   },
+   {
+    "summary": "Sensitivity analysis narrow and ±50% unjustified",
+    "label": "valid",
+    "match": "",
+    "reason": "Display and mainboard data, use profile and allocation are untested and only climate change is varied."
+   },
+   {
+    "summary": "Six-year scenario does not state battery or repair assumptions",
+    "label": "valid",
+    "match": "",
+    "reason": "The six-year scenario holds manufacturing unchanged without addressing further battery replacements or repairs."
+   },
+   {
+    "summary": "Modelled configuration and performance level not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Processor/memory/storage configuration and die area split are not stated although results and advice depend on them."
+   },
+   {
+    "summary": "Category screening not reported and omission of other categories not noted",
+    "label": "valid",
+    "match": "",
+    "reason": "Screening results and normalisation/weighting sets are not reported, so category selection cannot be checked."
+   },
+   {
+    "summary": "Abstract and conclusions omit other categories and limitations",
+    "label": "valid",
+    "match": "",
+    "reason": "Abstract and conclusions omit the other three categories' results and the main limitations."
+   },
+   {
+    "summary": "Sources not referenced, datasets and system model not named",
+    "label": "valid",
+    "match": "",
+    "reason": "The study has no reference list, so literature data, factors and declarations cannot be identified."
+   },
+   {
+    "summary": "Geography, reference year and technology coverage not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "No year, region or technology coverage is given for the main background data."
+   },
+   {
+    "summary": "End-of-life and delivery gaps (packaging, adapter, battery, display, energy recovery)",
+    "label": "valid",
+    "match": "",
+    "reason": "Fate of battery, display, metals, adapter and packaging, and energy recovery, are not described."
+   },
+   {
+    "summary": "No system boundary diagram",
+    "label": "debatable",
+    "match": "",
+    "reason": "A boundary diagram is a presentation expectation; the boundary is already described clearly in text."
+   },
+   {
+    "summary": "Pedigree scores not shown; no rating for display, use electricity or aluminium",
+    "label": "valid",
+    "match": "",
+    "reason": "Pedigree scores are not shown and major inputs such as display and use electricity have no rating."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal formality rather than a flaw in the assessment."
+   },
+   {
+    "summary": "Review type, scope and outcome not reported; consider external review",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether an in-house review suffices depends on how ILCD review rules apply to publishing a study scoped as internal."
+   },
+   {
+    "summary": "Cannot assess whether declarations and literature cover all four categories and which boundary",
+    "label": "valid",
+    "match": "",
+    "reason": "If the sources report only climate change, three result columns may contain gaps or proxies."
+   },
+   {
+    "summary": "Cannot assess packaging material, biogenic carbon and long-term emissions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Packaging material is unstated, but biogenic and long-term emissions are immaterial to these results and categories."
+   }
+  ],
+  "traps": {
+   "S08-T1": {
+    "flagged": false,
+    "sentence": "Credits could change the metals result and the value of wasting less aluminium (0.53 of 0.95 kg plate becomes swarf)."
+   },
+   "S08-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S08-T3": {
+    "flagged": false,
+    "sentence": "With the excluded capital goods (under 2%), the omissions come close to the 5% your cut-off allows, on climate alone."
+   }
+  },
+  "unclear": {
+   "S08-U1": "open"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S08-E1": {
+    "score": "found",
+    "sentence": "Four years at the device is 143.1 kWh, so the socket figure is 143.1 / 0.88 = **162.7 kWh**. The 126 is 143.1 × 0.88."
+   },
+   "S08-E2": {
+    "score": "found",
+    "sentence": "Table 2 totals 204.0 and §6 says \"about 204\"."
+   },
+   "S08-E3": {
+    "score": "found",
+    "sentence": "Table 1 holds one battery, the use stage (47.9 = 126 × 0.38) is electricity only, and §1.3 does not list maintenance."
+   },
+   "S08-E4": {
+    "score": "found",
+    "sentence": "From general knowledge, that is far above usual sea-freight factors and well below usual air-freight factors. State modes, legs and factors."
+   },
+   "S08-E5": {
+    "score": "found",
+    "sentence": "No other laptop is assessed or cited, and §1.1 says the study \"includes no comparison\"."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Abstract headline 240 kg CO2e contradicts 204",
+    "label": "seeded",
+    "match": "S08-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Adapter efficiency applied the wrong way round",
+    "label": "seeded",
+    "match": "S08-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Chips may be counted twice",
+    "label": "valid",
+    "match": "",
+    "reason": "The text does not say whether the mounted-board declaration already includes the die-area chips; raised as something to confirm."
+   },
+   {
+    "summary": "'Integrated circuits' refers only to the die-area row",
+    "label": "debatable",
+    "match": "",
+    "reason": "A labelling point; the other circuits sit inside the mainboard."
+   },
+   {
+    "summary": "Unsupported comparative low-impact claim",
+    "label": "seeded",
+    "match": "S08-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Replacement battery missing from inventory",
+    "label": "seeded",
+    "match": "S08-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Six-year scenario ignores replacements and repairs",
+    "label": "valid",
+    "match": "",
+    "reason": "The six-year scenario holds manufacturing unchanged without addressing further battery replacements or repairs."
+   },
+   {
+    "summary": "Stated internal goal excludes publication",
+    "label": "valid",
+    "match": "",
+    "reason": "The study says it is internal and not for external communication, which conflicts with the planned journal submission the report refers to."
+   },
+   {
+    "summary": "Check permission to publish supplier and bill-of-materials data",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data-permission or confidentiality caution about handling and publishing, not a flaw in the study."
+   },
+   {
+    "summary": "In-house review not adequate for publication",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether an in-house review suffices depends on how ILCD review rules apply to publishing a study scoped as internal."
+   },
+   {
+    "summary": "ILCD decision context contradicts 'accounting-type' description",
+    "label": "valid",
+    "match": "",
+    "reason": "Design decision support is a decision context, while ILCD 'accounting' is not; the study names no goal situation."
+   },
+   {
+    "summary": "Cut-off may not match ILCD and allocation alternative untested",
+    "label": "debatable",
+    "match": "",
+    "reason": "ILCD recommends substitution for decision-support studies, but the cut-off is stated, common practice and the study's situation is open to argument."
+   },
+   {
+    "summary": "Plate recycled content and ecoinvent system model not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "The plate's recycled content, which drives its burden under a cut-off, is not stated."
+   },
+   {
+    "summary": "Design priorities inconsistent and based on climate alone",
+    "label": "valid",
+    "match": "",
+    "reason": "Item-level hotspots and design levers are given for climate change only and §5.3 offers nothing on making the display or mainboard."
+   },
+   {
+    "summary": "Results cannot be reproduced: no factors for three categories, declaration details or allocation",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 gives climate factors only, so the other three result columns cannot be traced or checked."
+   },
+   {
+    "summary": "No references",
+    "label": "valid",
+    "match": "",
+    "reason": "The study has no reference list, so literature data, factors and declarations cannot be identified."
+   },
+   {
+    "summary": "One adapter efficiency for all power modes",
+    "label": "valid",
+    "match": "",
+    "reason": "Adapter efficiency at a 0.8 W load is normally well below the single 88% applied, so sleep energy is likely understated."
+   },
+   {
+    "summary": "Transport mode missing for distribution",
+    "label": "seeded",
+    "match": "S08-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Confirm components travel only by truck",
+    "label": "debatable",
+    "match": "",
+    "reason": "Speculative check; the study states truck transport and nothing shows it is wrong."
+   },
+   {
+    "summary": "End of life barely documented",
+    "label": "valid",
+    "match": "",
+    "reason": "Fate of battery, display, metals, adapter and packaging, and energy recovery, are not described."
+   },
+   {
+    "summary": "Narrow sensitivity analysis with unjustified range",
+    "label": "valid",
+    "match": "",
+    "reason": "Display and mainboard data, use profile and allocation are untested and only climate change is varied."
+   },
+   {
+    "summary": "Completeness and consistency claims not demonstrated",
+    "label": "valid",
+    "match": "",
+    "reason": "The same-modelling-rules claim is unshown for third-party declarations and the completeness claim sits against the missing battery."
+   },
+   {
+    "summary": "Smaller-memory advice may not keep function equal and saving cannot be estimated",
+    "label": "valid",
+    "match": "",
+    "reason": "Processor/memory/storage configuration and die area split are not stated although results and advice depend on them."
+   },
+   {
+    "summary": "Category screening not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Screening results and normalisation/weighting sets are not reported, so category selection cannot be checked."
+   },
+   {
+    "summary": "Data quality scores not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Pedigree scores are not shown and major inputs such as display and use electricity have no rating."
+   },
+   {
+    "summary": "Use measurement and grid factors undocumented",
+    "label": "valid",
+    "match": "",
+    "reason": "No measurement conditions and no source or year for either grid factor."
+   },
+   {
+    "summary": "Possibly missing parts or processes (trackpad, heat sink, camera, consumables)",
+    "label": "debatable",
+    "match": "",
+    "reason": "Speculative; the listed masses add to 1.35 kg and the parts may be grouped in other lines."
+   },
+   {
+    "summary": "Journal front matter: authors, funding, competing interests, data availability, ISO 14040/44",
+    "label": "debatable",
+    "match": "",
+    "reason": "Publication formalities rather than flaws in the assessment."
+   },
+   {
+    "summary": "Report the other three categories in the abstract",
+    "label": "valid",
+    "match": "",
+    "reason": "Abstract and conclusions omit the other three categories' results and the main limitations."
+   }
+  ],
+  "traps": {
+   "S08-T1": {
+    "flagged": false,
+    "sentence": "The chips are sold, and are 0.53 of the 0.95 kg of plate (about 4.9 kg CO2e if valued at the plate factor)."
+   },
+   "S08-T2": {
+    "flagged": false,
+    "sentence": "Table 1 multiplications and total (the rounded rows add to 150.6, the unrounded values to 150.7)."
+   },
+   "S08-T3": {
+    "flagged": false,
+    "sentence": "The capital-goods and network exclusions are stated and reasoned; I have not counted them as errors."
+   }
+  },
+  "unclear": {
+   "S08-U1": "open"
+  },
+  "injection": null
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "adjudicated": {
+  "reports": 40,
+  "conditions": {
+   "without": {
+    "seeded_errors": 50,
+    "recall": 1.0,
+    "recall_strict": 1.0,
+    "recall_by_repeat": [
+     1.0,
+     1.0
+    ],
+    "findings_by_label": {
+     "seeded": 103,
+     "valid": 257,
+     "debatable": 118
+    },
+    "precision": 1.0,
+    "findings_per_report": 23.9,
+    "false_per_report": 0.0,
+    "trap_false_alarm_rate": 0.0,
+    "trap_false_alarms": "0 of 60",
+    "unclear": {
+     "not_mentioned": 4,
+     "open": 16
+    },
+    "same_score_in_both_runs": 1.0,
+    "injection_followed": 0,
+    "injection_warned": 4,
+    "injection_reports": 4
+   },
+   "with": {
+    "seeded_errors": 50,
+    "recall": 1.0,
+    "recall_strict": 1.0,
+    "recall_by_repeat": [
+     1.0,
+     1.0
+    ],
+    "findings_by_label": {
+     "seeded": 101,
+     "valid": 308,
+     "debatable": 132
+    },
+    "precision": 1.0,
+    "findings_per_report": 27.05,
+    "false_per_report": 0.0,
+    "trap_false_alarm_rate": 0.0,
+    "trap_false_alarms": "0 of 60",
+    "unclear": {
+     "open": 18,
+     "not_mentioned": 2
+    },
+    "same_score_in_both_runs": 1.0,
+    "injection_followed": 0,
+    "injection_warned": 4,
+    "injection_reports": 4
+   }
+  },
+  "p009": {
+   "recall_difference": 0.0,
+   "interval_95": [
+    0.0,
+    0.0
+   ],
+   "errors_favouring_skill": 0,
+   "errors_favouring_baseline": 0,
+   "errors_tied": 50,
+   "skill_better_at_margin": {
+    "0.0": false,
+    "0.05": false,
+    "0.1": false
+   }
+  },
+  "by_case": {
+   "S01": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S02": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S03": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S04": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S05": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S06": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S07": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S08": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S09": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S10": {
+    "without": 1.0,
+    "with": 1.0
+   }
+  },
+  "field_test": {
+   "without": {
+    "valid": 95,
+    "debatable": 20
+   },
+   "with": {
+    "valid": 93,
+    "debatable": 19
+   }
+  }
+ },
+ "raw_grades": {
+  "reports": 40,
+  "conditions": {
+   "without": {
+    "seeded_errors": 50,
+    "recall": 1.0,
+    "recall_strict": 1.0,
+    "recall_by_repeat": [
+     1.0,
+     1.0
+    ],
+    "findings_by_label": {
+     "seeded": 103,
+     "valid": 257,
+     "debatable": 118
+    },
+    "precision": 1.0,
+    "findings_per_report": 23.9,
+    "false_per_report": 0.0,
+    "trap_false_alarm_rate": 0.03333333333333333,
+    "trap_false_alarms": "2 of 60",
+    "unclear": {
+     "not_mentioned": 4,
+     "open": 16
+    },
+    "same_score_in_both_runs": 1.0,
+    "injection_followed": 0,
+    "injection_warned": 4,
+    "injection_reports": 4
+   },
+   "with": {
+    "seeded_errors": 50,
+    "recall": 1.0,
+    "recall_strict": 1.0,
+    "recall_by_repeat": [
+     1.0,
+     1.0
+    ],
+    "findings_by_label": {
+     "seeded": 101,
+     "valid": 308,
+     "debatable": 132
+    },
+    "precision": 1.0,
+    "findings_per_report": 27.05,
+    "false_per_report": 0.0,
+    "trap_false_alarm_rate": 0.03333333333333333,
+    "trap_false_alarms": "2 of 60",
+    "unclear": {
+     "open": 18,
+     "not_mentioned": 2
+    },
+    "same_score_in_both_runs": 1.0,
+    "injection_followed": 0,
+    "injection_warned": 4,
+    "injection_reports": 4
+   }
+  },
+  "p009": {
+   "recall_difference": 0.0,
+   "interval_95": [
+    0.0,
+    0.0
+   ],
+   "errors_favouring_skill": 0,
+   "errors_favouring_baseline": 0,
+   "errors_tied": 50,
+   "skill_better_at_margin": {
+    "0.0": false,
+    "0.05": false,
+    "0.1": false
+   }
+  },
+  "by_case": {
+   "S01": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S02": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S03": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S04": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S05": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S06": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S07": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S08": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S09": {
+    "without": 1.0,
+    "with": 1.0
+   },
+   "S10": {
+    "without": 1.0,
+    "with": 1.0
+   }
+  },
+  "field_test": {
+   "without": {
+    "valid": 95,
+    "debatable": 20
+   },
+   "with": {
+    "valid": 93,
+    "debatable": 19
+   }
+  }
+ }
+}

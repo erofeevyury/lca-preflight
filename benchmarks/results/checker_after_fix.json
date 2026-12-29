@@ -1,0 +1,42 @@
+{
+ "reports": 22,
+ "not_checked_for_lack_of_study_text": [],
+ "as_tested": {
+  "count-differs (problem)": 86,
+  "incomplete-finding (note)": 197,
+  "iso-requirement (problem)": 1,
+  "no-evidence (problem)": 25,
+  "no-source (note)": 41,
+  "nonconformity-without-ilcd (problem)": 11,
+  "quote-not-found (problem)": 59,
+  "rule-listed-twice (problem)": 1,
+  "rule-not-accounted (problem)": 4,
+  "severity-differs (note)": 21,
+  "severity-not-note (problem)": 6,
+  "source-not-listed (problem)": 4
+ },
+ "after_fix": {
+  "iso-requirement (problem)": 1,
+  "no-source (note)": 58,
+  "severity-differs (note)": 182
+ },
+ "problems": {
+  "as_tested": 197,
+  "after_fix": 1
+ },
+ "problems_left": [
+  {
+   "run": "r-6cd5b8d3",
+   "case": "S07",
+   "check": "iso-requirement",
+   "message": "The report states what ISO requires. No ISO text was checked."
+  }
+ ],
+ "planted_faults_caught": {
+  "altered-quote": "66 of 66",
+  "dropped-rule": "21 of 21",
+  "finding-without-evidence": "22 of 22",
+  "invented-source": "21 of 21",
+  "wrong-count": "22 of 22"
+ }
+}

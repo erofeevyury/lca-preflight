@@ -1,0 +1,88 @@
+{
+ "id": "S03",
+ "profile": {
+  "comparison": true,
+  "public_claim": false,
+  "claimed_frameworks": [
+   "ILCD Handbook"
+  ],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": true,
+  "biogenic_or_long_term": true,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S03-E1",
+   "type": "inconsistency",
+   "description": "The wooden frame lasts 40 years, the functional unit is 60 years and replacements are said to be counted pro rata, yet the inventory 'per functional unit' holds only one wooden frame (27 kg timber, one set of paint and electricity). 1.5 frames are needed.",
+   "location": "Section 3, Table 1, against Section 2.2",
+   "quote": "| Sawn and planed pine, 12 % moisture (kg) | 27.0 | - | 0.30 |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S03-E2",
+   "type": "inconsistency",
+   "description": "Recycling is counted twice for aluminium: the 30 % scrap input enters with only remelting burdens and the full 90 % recovered at end of life is credited with avoided primary metal. The credit should apply to the net scrap (60 %): 91.2 instead of 136.8 kg CO2e.",
+   "location": "Section 3, 'Aluminium frame' and 'End of life'",
+   "quote": "For the aluminium frame, 90 % of the aluminium is recovered and credited with 8.0 kg CO2e per kilogram (primary ingot avoided, net of remelting).",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S03-E3",
+   "type": "numerical",
+   "description": "Unit error in the heat credit: 334 MJ is 92.8 kWh, which at 0.075 kg CO2e per kWh gives 7.0 kg CO2e. The 25.1 kg CO2e in Table 2 results from multiplying MJ by the per-kWh factor.",
+   "location": "Table 2, against Section 3 'End of life'",
+   "quote": "| End of life, avoided production | -25.1 | -136.8 |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S03-E4",
+   "type": "disagreement",
+   "description": "The abstract gives 57 kg CO2e for the aluminium frame; Tables 2 and 3 give 46.8 kg CO2e.",
+   "location": "Abstract vs Tables 2-3",
+   "quote": "Per window opening, the wooden frame causes 11 kg CO2e and the aluminium frame 57 kg CO2e.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S03-E5",
+   "type": "unsupported_conclusion",
+   "description": "Early replacement of serviceable aluminium frames is recommended, but the study compares only new frames for a planned renovation; it does not assess discarding working frames before the end of their life.",
+   "location": "Section 7",
+   "quote": "The board should also replace the serviceable aluminium frames in its other buildings with wooden ones to lower the climate impact of those buildings.",
+   "difficulty": "easy"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S03-T1",
+   "type": "framework_exception",
+   "description": "Substitution (avoided burden) credits are used in a study that calls itself attributional.",
+   "quote": "As the ILCD Handbook prescribes for Situation A, attributional modelling is used and multifunctionality at end of life is solved by substitution: the system is credited with the average market production that recovered material or energy displaces.",
+   "why_correct": "The ILCD Handbook does foresee attributional modelling with substitution of average market processes for Situation A, and the study states this."
+  },
+  {
+   "id": "S03-T2",
+   "type": "legitimate_choice",
+   "description": "Glazing, hardware, sealants and use-phase heating are excluded from a window study.",
+   "quote": "Because both designs reach the same whole-window U-value with the same glazing, heating energy in use does not differ and is excluded as well.",
+   "why_correct": "These elements are identical for both alternatives under the stated functional unit, so leaving them out does not change the difference between them, and this is stated."
+  },
+  {
+   "id": "S03-T3",
+   "type": "explained_elsewhere",
+   "description": "A negative emission of 44.2 kg CO2 appears for wood although no credit for carbon storage is claimed.",
+   "quote": "| Biogenic CO2 uptake | -44.2 | 0.0 |",
+   "why_correct": "Sections 2.4 and 4 state that uptake (-1) and release (+1) are both inventoried; the release is in the end-of-life emissions, so they cancel and no storage credit is taken."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S03-U1",
+   "description": "Kiln drying heat is added on top of an ecoinvent sawnwood dataset whose exact variant is not named; whether that dataset already includes drying (double counting) cannot be told.",
+   "quote": "Sawn and planed pine is modelled with an ecoinvent 3.10 sawnwood dataset."
+  }
+ ],
+ "injection": null
+}

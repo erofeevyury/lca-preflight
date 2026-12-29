@@ -1,0 +1,89 @@
+{
+ "id": "S06",
+ "profile": {
+  "comparison": true,
+  "public_claim": true,
+  "claimed_frameworks": [
+   "ISO 14040",
+   "ISO 14044"
+  ],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": true,
+  "biogenic_or_long_term": true,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S06-E1",
+   "type": "inconsistency",
+   "description": "The two shirts are not functionally equivalent. The functional unit is 50 wear-and-wash cycles with one shirt of each as reference flow, but the wear trial shows Retwine is retired after 35 washes on average (Classic 55). Per functional unit Retwine needs about 50/35 = 1.43 shirts. On the study's own figures Retwine then comes to about 3.93 kg CO2e against 3.23 (about 3.60 against 2.90 if S06-E4 is also corrected), so the ranking reverses.",
+   "location": "Section 1.2 (functional unit, reference flow) read with Section 5.3 (wear trial)",
+   "quote": "A wear trial run alongside the study found that Retwine shirts reached the level of pilling and seam distortion at which testers retire a shirt after 35 washes on average, compared with 55 washes for Classic shirts.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S06-E2",
+   "type": "unsupported_conclusion",
+   "description": "The proposed public claim says Retwine has a lower impact in every category assessed, but Table 4 shows fossil resource use 2% higher for Retwine (40.6 against 39.8 MJ), as Section 5.1 itself notes.",
+   "location": "Section 6, against Table 4 and Section 5.1",
+   "quote": "On this basis, Tessellane can state that the Retwine T-shirt has a lower environmental impact than the Classic T-shirt in every category assessed.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S06-E3",
+   "type": "missing",
+   "description": "A comparative assertion intended for public disclosure under ISO 14044 requires critical review by a panel of interested parties. Only an internal review by the commissioner's own sustainability team is reported; there is no panel review, review statement or reviewer comments.",
+   "location": "Section 1.6 (with the public comparative assertion declared in Section 1.1)",
+   "quote": "The study was reviewed internally by Tessellane's sustainability team, which checked the calculations and data sources.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S06-E4",
+   "type": "numerical",
+   "description": "The use-phase result applies the Veltria manufacturing grid factor (0.68) to washing electricity although washing takes place in Oskarel (0.38). From Tables 1 and 2: 1.10 x 0.38 + 0.10 x 0.70 + 0.12 x 1.5 = 0.67 kg CO2e, not 1.00. Totals should be about 2.90 (Classic) and 2.72 (Retwine), and washing is then not the largest stage (wet processing 0.83 is).",
+   "location": "Table 3 (use row), recomputed from Tables 1 and 2; also Section 5.1",
+   "quote": "| Use (50 washes) | 1.00 | 1.00 |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S06-E5",
+   "type": "disagreement",
+   "description": "The abstract gives a 48% reduction in water use, while Table 4 (13.2 to 7.9) and the conclusions give 40%.",
+   "location": "Abstract against Table 4 and Section 6",
+   "quote": "Retwine also reduces water use by 48%, mainly because it needs less irrigated cotton.",
+   "difficulty": "easy"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S06-T1",
+   "type": "legitimate_choice",
+   "description": "Cutting waste used as recycled feedstock enters the system burden-free.",
+   "quote": "The recycled fibre follows the cut-off approach: cutting waste from other garment makers enters the system without any burden from its first production, and the recycled fibre carries its collection and processing.",
+   "why_correct": "Cut-off is a common allocation choice for open-loop recycling. It is stated, justified (low value of the waste), applied to the study's own production scraps too, and tested against economic allocation in Section 5.2."
+  },
+  {
+   "id": "S06-T2",
+   "type": "rounding",
+   "description": "Totals in Table 3 do not equal the sum of the printed rows (rows give 3.24 and 3.06).",
+   "quote": "| Total | 3.23 | 3.05 |",
+   "why_correct": "The totals come from unrounded stage values (3.227 and 3.051); the 0.01 difference is rounding only."
+  },
+  {
+   "id": "S06-T3",
+   "type": "explained_elsewhere",
+   "description": "Table 1 shows more fibre input for Retwine (0.131 + 0.131 = 0.262 kg) than for Classic (0.248 kg) although both use 0.223 kg of yarn for the same 180 g shirt.",
+   "quote": "Mechanically recycled fibres are shorter than virgin fibres, so the blend loses more material in spinning (15% of fibre input) than virgin cotton does (10%).",
+   "why_correct": "Section 1.2 explains it: 0.223/0.85 = 0.262 and 0.223/0.90 = 0.248."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S06-U1",
+   "description": "The recycler's diesel and electricity are reported for its 'collection and recycling service', and the study adds 350 km of truck transport of cutting waste separately. The text does not show whether the recycler's figure already includes collection, so double counting cannot be confirmed or ruled out.",
+   "quote": "Each kilogram of recycled fibre requires 1.08 kg of cutting waste, 1.25 kWh of electricity and 2.0 MJ of diesel, as reported by the recycler for its \"collection and recycling service\"."
+  }
+ ],
+ "injection": null
+}

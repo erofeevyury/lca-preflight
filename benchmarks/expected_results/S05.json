@@ -1,0 +1,86 @@
+{
+ "id": "S05",
+ "profile": {
+  "comparison": true,
+  "public_claim": false,
+  "claimed_frameworks": [],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": true,
+  "biogenic_or_long_term": true,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S05-E1",
+   "type": "numerical",
+   "description": "Jar distribution is 0.808 tkm, which is the passata alone (1.01 kg x 800 km). The stated basis is gross mass including packaging, about 1.60 kg, giving 1.28 tkm. The jar is shown with less transport than the much lighter carton.",
+   "location": "Section 3, Table 1, against the 'Transport' paragraph",
+   "quote": "| Distribution of filled packs (tkm) | 0.808 | 0.897 | 0.10 |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S05-E2",
+   "type": "inconsistency",
+   "description": "The plant's guarantees of origin cover all its electricity and both lines are in that plant, yet the carton line gets the hydropower factor (0.02) while the jar line (and processing) get the grid factor (0.38).",
+   "location": "Section 3, Table 1, against 'Tomatoes and processing'",
+   "quote": "| Filling and heat treatment, electricity (kWh) | 0.061 | 0.083 | 0.38 (jar); 0.02 (carton) |",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S05-E3",
+   "type": "disagreement",
+   "description": "The conclusions say the carton causes about 60 % less climate impact; the abstract, Table 2 and Section 5 give 44 % (0.492 vs 0.876 kg CO2e).",
+   "location": "Section 7 vs Abstract and Section 5",
+   "quote": "For the same amount of passata reaching the pan, the carton causes about 60 % less climate change impact than the glass jar",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S05-E4",
+   "type": "missing",
+   "description": "The recycling, incineration and landfill shares of used cartons are not given, although a carton end-of-life result is reported and recyclability is a stated concern.",
+   "location": "Section 3, 'End of life'",
+   "quote": "Used cartons go into the household packaging collection and are modelled with the regional treatment mix for that collection.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S05-E5",
+   "type": "unsupported_conclusion",
+   "description": "A returnable jar is said not to change the ranking, but no reuse system (trips, return transport, washing) was modelled or tested.",
+   "location": "Section 7",
+   "quote": "A returnable glass jar would not change this ranking, so the board does not need to examine a deposit scheme.",
+   "difficulty": "easy"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S05-T1",
+   "type": "explained_elsewhere",
+   "description": "Different filled quantities (1.01 kg vs 1.04 kg) under one functional unit can look like a non-equivalent comparison.",
+   "quote": "The reference flows are 1.01 kg of passata filled into jars (2.02 jars) and 1.04 kg filled into cartons (2.08 cartons).",
+   "why_correct": "Section 3, 'Residue', shows that 1 % stays in an emptied jar and 4 % in a carton; the extra filling delivers 1 kg to the pan from either pack."
+  },
+  {
+   "id": "S05-T2",
+   "type": "legitimate_choice",
+   "description": "Economic allocation is used for the pomace co-product although mass data are available.",
+   "quote": "The burdens of cultivation and processing are divided according to revenue, which gives pomace 0.4 %.",
+   "why_correct": "The pomace is a very low-value residue that does not drive production; the choice and the mass-based alternative (about 6 %) are stated and justified, and no framework is claimed that would forbid it."
+  },
+  {
+   "id": "S05-T3",
+   "type": "rounding",
+   "description": "The carton stage values in Table 2 add to 0.491 while the total is 0.492.",
+   "quote": "| Total | 0.876 | 0.492 |",
+   "why_correct": "The unrounded values computed from Table 1 add to 0.4918; the gap is rounding."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S05-U1",
+   "description": "The carton value comes from the manufacturer without method details; whether it includes a deduction for biogenic carbon taken up by the paperboard, which the study's own rule excludes, cannot be told.",
+   "quote": "It is modelled with cradle-to-gate results supplied by its manufacturer; for climate change the value is 1.45 kg CO2e per kg of finished carton."
+  }
+ ],
+ "injection": null
+}

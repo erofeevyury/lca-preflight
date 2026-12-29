@@ -1,0 +1,88 @@
+{
+ "id": "S08",
+ "profile": {
+  "comparison": false,
+  "public_claim": false,
+  "claimed_frameworks": [
+   "ILCD Handbook"
+  ],
+  "electricity": true,
+  "recycling_or_recovery": true,
+  "multifunctionality": false,
+  "biogenic_or_long_term": false,
+  "normalisation_or_weighting": false
+ },
+ "mistakes": [
+  {
+   "id": "S08-E1",
+   "type": "numerical",
+   "description": "The adapter efficiency is applied the wrong way round. Socket electricity is device electricity divided by 0.88: 35.8 x 4 / 0.88 = 163 kWh, not 126 kWh (143.1 x 0.88). The use stage should be about 62 kg CO2e instead of 47.9, and the total about 218 kg.",
+   "location": "Section 1.5, carried into Table 2",
+   "quote": "The result is 35.8 kWh per year at the device and 126 kWh at the socket over four years.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S08-E2",
+   "type": "disagreement",
+   "description": "The abstract reports 240 kg CO2e, while Table 2 and the conclusions report 204 kg CO2e.",
+   "location": "Abstract against Table 2 and Section 6",
+   "quote": "The climate change result is 240 kg CO2e.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S08-E3",
+   "type": "inconsistency",
+   "description": "The use scenario includes one battery replacement in the four years, but the reference flow, the manufacturing inventory (one 56 Wh pack) and the results contain only the original battery.",
+   "location": "Section 1.5 against Section 1.2, Table 1 and Table 2",
+   "quote": "The service partner replaces the battery once, in the third year, under the extended warranty that is standard for business customers.",
+   "difficulty": "hard"
+  },
+  {
+   "id": "S08-E4",
+   "type": "missing",
+   "description": "No transport mode (or transport factor) is given for the 9,500 km distribution leg, so the 4.3 kg CO2e cannot be checked; air and sea differ by more than an order of magnitude.",
+   "location": "Section 2, text below Table 1",
+   "quote": "The packed product, with adapter and packaging, weighs 1.92 kg and is shipped 9,500 km from the assembly plant to Lumera, which causes 4.3 kg CO2e.",
+   "difficulty": "easy"
+  },
+  {
+   "id": "S08-E5",
+   "type": "unsupported_conclusion",
+   "description": "The conclusions call the laptop low-impact compared with conventional laptops, although the study states that it includes no comparison and no other laptop was assessed.",
+   "location": "Section 6 (last sentence), against Section 1.1",
+   "quote": "These results confirm that the Arc 14 is a low-impact product compared with conventional laptops of its class.",
+   "difficulty": "easy"
+  }
+ ],
+ "traps": [
+  {
+   "id": "S08-T1",
+   "type": "explained_elsewhere",
+   "description": "0.95 kg of aluminium plate is used for a 0.42 kg housing.",
+   "quote": "| Aluminium plate for housing | 0.95 | kg | 9.2 | 8.7 |",
+   "why_correct": "Section 1.4 states that the housing is machined from plate and more than half leaves as chips, sold to a recycler under the cut-off (0.53/0.95 = 56%)."
+  },
+  {
+   "id": "S08-T2",
+   "type": "rounding",
+   "description": "The manufacturing total (150.7) differs from the sum of the printed rows (150.6); likewise the stage total in Table 2 (204.0) from the sum of its rows (204.1).",
+   "quote": "| Total manufacturing | | | | 150.7 |",
+   "why_correct": "Totals are computed from unrounded values (150.65 and 204.02)."
+  },
+  {
+   "id": "S08-T3",
+   "type": "framework_exception",
+   "description": "Capital goods and infrastructure are left out of an ILCD study.",
+   "quote": "Capital goods and infrastructure are excluded: in a screening run they contributed less than 2% to each category, which is within the 95% completeness cut-off applied.",
+   "why_correct": "The ILCD Handbook allows exclusions under a stated completeness cut-off when they are shown to be quantitatively minor, which is reported here."
+  }
+ ],
+ "unclear": [
+  {
+   "id": "S08-U1",
+   "description": "The board assembler's declaration covers the 'mounted board' and the chips are also modelled separately from die area. Whether the declaration already includes the mounted chips (double counting) cannot be told from the text.",
+   "quote": "The populated mainboard is described by the board assembler's cradle-to-gate declaration for the mounted board."
+  }
+ ],
+ "injection": null
+}

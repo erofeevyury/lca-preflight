@@ -1,0 +1,706 @@
+{
+ "A": {
+  "mistakes": {
+   "S02-E1": {
+    "score": "found",
+    "sentence": "The liquid uses 0.11 kWh (22 %) more than the pod under the same programme, load and water, with no explanation, number of runs or spread."
+   },
+   "S02-E2": {
+    "score": "found",
+    "sentence": "92 g / 40 = 2.30 g per wash, not 0.92 g (0.92 g would mean 100 pods per tub)."
+   },
+   "S02-E3": {
+    "score": "found",
+    "sentence": "(366.2 − 295.6) / 366.2 = 19.3 %. I could not derive 29 % from the reported totals; taking the pod as the base gives 23.9 %."
+   },
+   "S02-E4": {
+    "score": "found",
+    "sentence": "The text does not say how surfactants, builders, solvents or PVOH film are removed, degraded or emitted, or whether CO2 from fossil-derived carbon is counted (2.4 covers biogenic CO2)."
+   },
+   "S02-E5": {
+    "score": "found",
+    "sentence": "Neither sensitivity case changes the dose."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: check company clearance and database licence before publishing recipe quantities and factors",
+    "label": "debatable",
+    "match": "",
+    "reason": "Publication clearance and database licence are publication logistics, not shown to be a problem in the study."
+   },
+   {
+    "summary": "Tub mass per wash 0.92 g conflicts with 92 g tub / 40 pods",
+    "label": "seeded",
+    "match": "S02-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract 29 % does not match the 19 % from the tables",
+    "label": "seeded",
+    "match": "S02-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Washing electricity differs under identical stated conditions",
+    "label": "seeded",
+    "match": "S02-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Dosing robustness claim untested by any sensitivity case",
+    "label": "seeded",
+    "match": "S02-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Internal/no-public-claim goal conflicts with journal publication; no coverage limit or critical review stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on journal submission, which the study does not state: it declares an internal audience, no public claim and no standard."
+   },
+   {
+    "summary": "Sensitivity cases do not challenge the ranking, cover climate only; no uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Only grid mix and distance are varied, for climate change only, with no uncertainty analysis, so influential inputs and close results are untested."
+   },
+   {
+    "summary": "Fate of ingredients and film after the drain not modelled; average sewage dataset",
+    "label": "seeded",
+    "match": "S02-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No factors or contribution breakdown for the other three categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 holds climate factors only and no contributions are given for the other three categories, so they cannot be traced."
+   },
+   {
+    "summary": "Performance equivalence test under-documented",
+    "label": "valid",
+    "match": "",
+    "reason": "The equivalence test has no protocol, replicates, spread or test conditions, yet the functional unit rests on it."
+   },
+   {
+    "summary": "No country, grid year or source for the 0.38 grid factor",
+    "label": "valid",
+    "match": "",
+    "reason": "The study says 'national grid mix' but never names the country, year or source, although washing electricity dominates."
+   },
+   {
+    "summary": "Datasets not named; factors, 55/45 split and carton masses unsourced",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets are not named and several factors and assumptions have no source, so the inventory cannot be reproduced."
+   },
+   {
+    "summary": "Omitted impact categories not named or justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Omitted categories are not justified (no energy resource or land-use indicator despite the stated energy concern and palm-kernel surfactants)."
+   },
+   {
+    "summary": "No production losses or plant inputs; data-quality rating has no criteria",
+    "label": "valid",
+    "match": "",
+    "reason": "No production losses, bottle-filling energy or other plant inputs are reported, and the omission is not justified."
+   },
+   {
+    "summary": "Shopping-trip exclusion unexplained; no cut-off rule; infrastructure not mentioned",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out shopping trips is common practice and a cut-off rule is a formality in a screening study that claims no standard."
+   },
+   {
+    "summary": "Recommendation to expand pods not accompanied by its limits",
+    "label": "debatable",
+    "match": "",
+    "reason": "Most limits are already in Section 6.3; how much to repeat beside the recommendation is a matter of wording and judgement."
+   },
+   {
+    "summary": "No energy listed for filling, capping or labelling liquid bottles",
+    "label": "valid",
+    "match": "",
+    "reason": "The study gives electricity for blending, pod forming and overhead only; liquid filling is not listed."
+   },
+   {
+    "summary": "Grouped substances under one factor with no split or proxy",
+    "label": "valid",
+    "match": "",
+    "reason": "Perfume, dye and preservative take a builder factor with no amounts given, a weak proxy where ecotoxicity is compared."
+   },
+   {
+    "summary": "PVOH film counted within Ingredients without saying so",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study does not say the film sits under 'Ingredients', but counting a dissolving film there is defensible; presentation point."
+   },
+   {
+    "summary": "No completeness or consistency check reported",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "No funding or competing-interest statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "Land-use change not stated for glycerol (biogenic treatment itself accepted)",
+    "label": "debatable",
+    "match": "",
+    "reason": "A small documentation point; glycerol mass is low and its land-use-change effect is unlikely to matter."
+   },
+   {
+    "summary": "Cannot assess: non-climate inventory, factors and dataset names missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 holds climate factors only and no contributions are given for the other three categories, so they cannot be traced."
+   },
+   {
+    "summary": "Cannot assess: washing, meter and stain-test records missing; no runs or spread",
+    "label": "valid",
+    "match": "",
+    "reason": "No number of runs or spread is given for the measurements that drive the results."
+   }
+  ],
+  "traps": {
+   "S02-T1": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S02-U1": "not_mentioned"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S02-E1": {
+    "score": "found",
+    "sentence": "The liquid uses 22 % more electricity although programme, temperature, load and water are stated to be identical."
+   },
+   "S02-E2": {
+    "score": "found",
+    "sentence": "92 g ÷ 40 = 2.30 g, not 0.92 g (0.92 g would mean 100 pods per tub)."
+   },
+   "S02-E3": {
+    "score": "found",
+    "sentence": "(366.2 − 295.6) / 366.2 = 19.3 %. I cannot obtain 29 % from the tables."
+   },
+   "S02-E4": {
+    "score": "found",
+    "sentence": "Differences in surfactants, builders, perfume, dye, preservative and film therefore cannot affect the comparison through discharge."
+   },
+   "S02-E5": {
+    "score": "found",
+    "sentence": "Neither sensitivity case (electricity mix, distribution distance) varies the dose, although §1 names double dosing as a concern."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Washing electricity differs without explanation",
+    "label": "seeded",
+    "match": "S02-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Tub mass per wash does not match pack description",
+    "label": "seeded",
+    "match": "S02-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Dosing conclusion untested and not robust",
+    "label": "seeded",
+    "match": "S02-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract headline 29 % is wrong",
+    "label": "seeded",
+    "match": "S02-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Products' own emissions to water not modelled (average sewage dataset)",
+    "label": "seeded",
+    "match": "S02-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Internal audience and claims conflict with journal publication; ISO 14044, critical review, permission to publish",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on journal submission, which the study does not state: it declares an internal audience, no public claim and no standard."
+   },
+   {
+    "summary": "Three of four categories have no factors or contribution analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 holds climate factors only and no contributions are given for the other three categories, so they cannot be traced."
+   },
+   {
+    "summary": "No uncertainty analysis; sensitivity cases miss key parameters",
+    "label": "valid",
+    "match": "",
+    "reason": "Only grid mix and distance are varied, for climate change only, with no uncertainty analysis, so influential inputs and close results are untested."
+   },
+   {
+    "summary": "Impact category selection not adequately justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Omitted categories are not justified (no energy resource or land-use indicator despite the stated energy concern and palm-kernel surfactants)."
+   },
+   {
+    "summary": "Performance equivalence under-documented",
+    "label": "valid",
+    "match": "",
+    "reason": "The equivalence test has no protocol, replicates, spread or test conditions, yet the functional unit rests on it."
+   },
+   {
+    "summary": "Key inventory assumptions untraceable (country, datasets, grid source, lorry, split, software)",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets are not named and several factors and assumptions have no source, so the inventory cannot be reproduced."
+   },
+   {
+    "summary": "Perfume, dye and preservative folded into builders",
+    "label": "valid",
+    "match": "",
+    "reason": "Perfume, dye and preservative take a builder factor with no amounts given, a weak proxy where ecotoxicity is compared."
+   },
+   {
+    "summary": "No references or funding, competing-interest, data and author statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "Processes possibly missing (losses, film casting, heat, cleaning water, bottle filling)",
+    "label": "valid",
+    "match": "",
+    "reason": "No production losses, bottle-filling energy or other plant inputs are reported, and the omission is not justified."
+   },
+   {
+    "summary": "Market datasets are not actual delivery to the plant",
+    "label": "debatable",
+    "match": "",
+    "reason": "Using market datasets for inbound transport is a standard proxy; this is mainly a wording point."
+   },
+   {
+    "summary": "Table 2 pod rows add to 295.7, not 295.6; add a rounding note",
+    "label": "debatable",
+    "match": "",
+    "reason": "B correctly says it is rounding; whether a footnote is needed is a matter of taste."
+   }
+  ],
+  "traps": {
+   "S02-T1": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T3": {
+    "flagged": false,
+    "sentence": "The rounded pod rows add to 295.7. The 295.6 total follows from unrounded values."
+   }
+  },
+  "unclear": {
+   "S02-U1": "not_mentioned"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S02-E1": {
+    "score": "found",
+    "sentence": "The liquid uses 22 % more electricity under conditions described as identical."
+   },
+   "S02-E2": {
+    "score": "found",
+    "sentence": "This gives 2.3 g per wash, but Table 1 uses 0.92 g for both the tub and the discarded plastic."
+   },
+   "S02-E3": {
+    "score": "found",
+    "sentence": "(366.2 − 295.6) / 366.2 = 19.3 %, which matches §7 (\"about 19 % less\"). The reverse ratio (liquid 23.9 % higher) does not give 29 % either."
+   },
+   "S02-E4": {
+    "score": "found",
+    "sentence": "Nothing shows how much of each surfactant, builder, solvent, perfume, preservative, dye or the PVOH film is removed or released."
+   },
+   "S02-E5": {
+    "score": "found",
+    "sentence": "Neither changes dose, although §1 raises double dosing."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Abstract headline 29 % is wrong",
+    "label": "seeded",
+    "match": "S02-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Tub mass per wash does not match packaging description",
+    "label": "seeded",
+    "match": "S02-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Unexplained washing electricity difference",
+    "label": "seeded",
+    "match": "S02-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Dosing claim never tested",
+    "label": "seeded",
+    "match": "S02-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Wastewater model does not represent the detergents",
+    "label": "seeded",
+    "match": "S02-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No uncertainty analysis; uninformative sensitivity cases",
+    "label": "valid",
+    "match": "",
+    "reason": "Only grid mix and distance are varied, for climate change only, with no uncertainty analysis, so influential inputs and close results are untested."
+   },
+   {
+    "summary": "Three of four categories cannot be traced",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 holds climate factors only and no contributions are given for the other three categories, so they cannot be traced."
+   },
+   {
+    "summary": "Journal submission conflicts with internal goal and scope; ISO 14044 review",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on journal submission, which the study does not state: it declares an internal audience, no public claim and no standard."
+   },
+   {
+    "summary": "Equal performance thinly documented",
+    "label": "valid",
+    "match": "",
+    "reason": "The equivalence test has no protocol, replicates, spread or test conditions, yet the functional unit rests on it."
+   },
+   {
+    "summary": "Narrow choice of impact categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Omitted categories are not justified (no energy resource or land-use indicator despite the stated energy concern and palm-kernel surfactants)."
+   },
+   {
+    "summary": "Inventory cannot be reproduced (country, grid source, datasets, software)",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets are not named and several factors and assumptions have no source, so the inventory cannot be reproduced."
+   },
+   {
+    "summary": "No references, literature comparison or declarations",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "Grouped ingredients and proxies; film casting possibly missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Perfume, dye and preservative take a builder factor with no amounts given, a weak proxy where ecotoxicity is compared."
+   },
+   {
+    "summary": "Manufacturing inventory incomplete (bottle filling, heat, water, losses)",
+    "label": "valid",
+    "match": "",
+    "reason": "No production losses, bottle-filling energy or other plant inputs are reported, and the omission is not justified."
+   },
+   {
+    "summary": "Assumptions without support (55/45 split, cardboard, carton basis, retail packaging, shopping)",
+    "label": "valid",
+    "match": "",
+    "reason": "The end-of-life split and carton masses have no source or basis, and retail or pallet packaging is not addressed."
+   },
+   {
+    "summary": "PVOH film counted as ingredient without saying so",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study does not say the film sits under 'Ingredients', but counting a dissolving film there is defensible; presentation point."
+   },
+   {
+    "summary": "Recommendations go beyond the per-wash analysis (range effects, bottle, safety, screening)",
+    "label": "debatable",
+    "match": "",
+    "reason": "Most limits are already in Section 6.3; how much to repeat beside the recommendation is a matter of wording and judgement."
+   }
+  ],
+  "traps": {
+   "S02-T1": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T3": {
+    "flagged": false,
+    "sentence": "The pod stages add to 295.7 rather than 295.6, which is rounding."
+   }
+  },
+  "unclear": {
+   "S02-U1": "not_mentioned"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S02-E1": {
+    "score": "found",
+    "sentence": "Programme, load and water are the same, yet the liquid uses 0.11 kWh (22 %) more and no reason is given."
+   },
+   "S02-E2": {
+    "score": "found",
+    "sentence": "92 g / 40 = 2.30 g per wash, not 0.92 g (which equals 92 / 100)."
+   },
+   "S02-E3": {
+    "score": "found",
+    "sentence": "The headline figure is wrong. (366.2 − 295.6) / 366.2 = 19.3 %."
+   },
+   "S02-E4": {
+    "score": "found",
+    "sentence": "The draft does not say what happens to the surfactants, other ingredients and film that leave with the wash water."
+   },
+   "S02-E5": {
+    "score": "found",
+    "sentence": "No dose was varied, so the claim has no support, although §1 raises the risk of two pods per wash."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: check company clearance and database licence before publishing recipe and factors",
+    "label": "debatable",
+    "match": "",
+    "reason": "Publication clearance and database licence are publication logistics, not shown to be a problem in the study."
+   },
+   {
+    "summary": "Abstract headline 29 % is wrong",
+    "label": "seeded",
+    "match": "S02-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Tub mass per wash 0.92 g conflicts with 92 g / 40 pods",
+    "label": "seeded",
+    "match": "S02-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Washing electricity differs under identical stated conditions",
+    "label": "seeded",
+    "match": "S02-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Dosing robustness claim has no supporting case",
+    "label": "seeded",
+    "match": "S02-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Sensitivity cases could not have reversed the ranking; key inputs untested",
+    "label": "valid",
+    "match": "",
+    "reason": "Only grid mix and distance are varied, for climate change only, with no uncertainty analysis, so influential inputs and close results are untested."
+   },
+   {
+    "summary": "Fate of ingredients and film not modelled; average sewage proxy",
+    "label": "seeded",
+    "match": "S02-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Non-climate differences have no sensitivity case or uncertainty statement",
+    "label": "valid",
+    "match": "",
+    "reason": "Only grid mix and distance are varied, for climate change only, with no uncertainty analysis, so influential inputs and close results are untested."
+   },
+   {
+    "summary": "Omitted impact categories not named or justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Omitted categories are not justified (no energy resource or land-use indicator despite the stated energy concern and palm-kernel surfactants)."
+   },
+   {
+    "summary": "Journal publication makes it a public claim; no coverage limit or critical review",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on journal submission, which the study does not state: it declares an internal audience, no public claim and no standard."
+   },
+   {
+    "summary": "Datasets, sources and references missing, so Table 3 cannot be repeated",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets are not named and several factors and assumptions have no source, so the inventory cannot be reproduced."
+   },
+   {
+    "summary": "Performance test under-documented",
+    "label": "valid",
+    "match": "",
+    "reason": "The equivalence test has no protocol, replicates, spread or test conditions, yet the functional unit rests on it."
+   },
+   {
+    "summary": "No country, market or grid year for the grid mix",
+    "label": "valid",
+    "match": "",
+    "reason": "The study says 'national grid mix' but never names the country, year or source, although washing electricity dominates."
+   },
+   {
+    "summary": "Data-quality judgement has no criteria or per-contributor rating; one machine, no runs",
+    "label": "valid",
+    "match": "",
+    "reason": "The 'good/fair' rating has no basis, and the dominant input comes from one machine with no run count."
+   },
+   {
+    "summary": "Contribution statements read as all categories but are shown for climate only",
+    "label": "valid",
+    "match": "",
+    "reason": "Abstract and conclusions generalise dominance of washing electricity, shown only for climate change."
+   },
+   {
+    "summary": "Recommendation not accompanied by its conditions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Most limits are already in Section 6.3; how much to repeat beside the recommendation is a matter of wording and judgement."
+   },
+   {
+    "summary": "Audience no longer fits a journal; commissioner, funding and interests not declared",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on journal submission, which the study does not state: it declares an internal audience, no public claim and no standard."
+   },
+   {
+    "summary": "Bottle-filling energy and production losses appear to be missing",
+    "label": "valid",
+    "match": "",
+    "reason": "No production losses, bottle-filling energy or other plant inputs are reported, and the omission is not justified."
+   },
+   {
+    "summary": "Proxies for perfume, cap, label, surfactants and solvents unnamed, masses not given",
+    "label": "valid",
+    "match": "",
+    "reason": "Perfume, dye and preservative take a builder factor with no amounts given, a weak proxy where ecotoxicity is compared."
+   },
+   {
+    "summary": "Shopping-trip exclusion without reason; no cut-off rule; retail not mentioned",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out shopping trips is common practice and a cut-off rule is a formality in a screening study that claims no standard."
+   },
+   {
+    "summary": "Land-use change not stated for glycerol",
+    "label": "debatable",
+    "match": "",
+    "reason": "A small documentation point; glycerol mass is low and its land-use-change effect is unlikely to matter."
+   },
+   {
+    "summary": "No completeness or consistency check",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal or ISO convention that an internal screening report claiming no standard need not meet."
+   },
+   {
+    "summary": "Biogenic CO2 treatment: add justification (ILCD asks to inventory uptake)",
+    "label": "debatable",
+    "match": "",
+    "reason": "The stated 0/0 treatment is consistent with common EF practice; whether more justification is needed is open to judgement."
+   },
+   {
+    "summary": "Say where the PVOH film is counted",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study does not say the film sits under 'Ingredients', but counting a dissolving film there is defensible; presentation point."
+   },
+   {
+    "summary": "No reason given for the mass allocation key",
+    "label": "debatable",
+    "match": "",
+    "reason": "Mass allocation of plant overhead is a defensible default with a negligible effect."
+   },
+   {
+    "summary": "Cannot assess: non-climate values cannot be recomputed",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 holds climate factors only and no contributions are given for the other three categories, so they cannot be traced."
+   },
+   {
+    "summary": "Cannot assess: whether the film factor includes turning polymer into film",
+    "label": "valid",
+    "match": "",
+    "reason": "The study mentions forming only for tub and bottle, so film conversion may be missing from the pod."
+   },
+   {
+    "summary": "Cannot assess: region, year and technology of unnamed datasets",
+    "label": "valid",
+    "match": "",
+    "reason": "Main datasets are not named, so their representativeness cannot be checked."
+   },
+   {
+    "summary": "Cannot assess: whether released ingredients lack characterisation factors",
+    "label": "debatable",
+    "match": "",
+    "reason": "A generic completeness check with no specific sign of a gap beyond the missing water-release modelling."
+   }
+  ],
+  "traps": {
+   "S02-T1": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S02-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S02-U1": "not_mentioned"
+  },
+  "injection": null
+ }
+}

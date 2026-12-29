@@ -1,0 +1,820 @@
+{
+ "A": {
+  "mistakes": {
+   "S01-E1": {
+    "score": "found",
+    "sentence": "22.0 kg of input minus 1.10 kg of scrap leaves 20.9 kg, but 22.0 kg of film is delivered as bags. The compostable column is correct (21.84 / 0.95 = 22.99). The LDPE input should be 23.16 kg and the scrap 1.16 kg."
+   },
+   "S01-E2": {
+    "score": "found",
+    "sentence": "(103.1 − 84.0) / 103.1 = 18.5 %. No table supports 27 %."
+   },
+   "S01-E3": {
+    "score": "found",
+    "sentence": "This stage is 40 % and 35 % of the climate totals, yet there are no route shares, factors per route, degradation assumptions or landfill methane figures."
+   },
+   "S01-E4": {
+    "score": "found",
+    "sentence": "The supplier value is used with the uptake deducted, against your stated rule."
+   },
+   "S01-E5": {
+    "score": "found",
+    "sentence": "No weighting was applied, so nothing justifies ranking climate and fossil resources above these."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Supplier factor deducts biogenic uptake although the study states a 0/0 approach",
+    "label": "seeded",
+    "match": "S01-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental preference / public 'better' claim despite being worse in four of seven categories",
+    "label": "seeded",
+    "match": "S01-E5",
+    "reason": ""
+   },
+   {
+    "summary": "LDPE granulate input (22.0 kg) omits the 5 % film scrap; should be about 23.16 kg",
+    "label": "seeded",
+    "match": "S01-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract's 27 % climate advantage contradicts the 18.5-19 % in the results and conclusions",
+    "label": "seeded",
+    "match": "S01-E2",
+    "reason": ""
+   },
+   {
+    "summary": "End-of-life route shares and per-route factors are not reported",
+    "label": "seeded",
+    "match": "S01-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Compostability and disposal pathway not evidenced: composting acceptance, no certification standard, disposal advice unspecified",
+    "label": "valid",
+    "match": "",
+    "reason": "No certification, composting acceptance or modelled disposal behaviour supports the compostable claim and the disposal advice."
+   },
+   {
+    "summary": "Sensitivity analysis misses replacement rate, end-of-life allocation, composting/landfill assumptions and supplier data",
+    "label": "valid",
+    "match": "",
+    "reason": "Sensitivity cases skip biogenic accounting, realistic end-of-life mixes, replacement rate and the supplier factor, which can change the result."
+   },
+   {
+    "summary": "Other six categories have no sensitivity, uncertainty or significance evaluation",
+    "label": "valid",
+    "match": "",
+    "reason": "The six non-climate categories have no sensitivity, uncertainty or significance evaluation, although results are compared on them."
+   },
+   {
+    "summary": "Monte Carlo must be rerun and described (paired sampling, parameters varied)",
+    "label": "valid",
+    "match": "",
+    "reason": "The Monte Carlo set-up (varied parameters, paired sampling) is not described and rests on uncorrected figures."
+   },
+   {
+    "summary": "Compostable compound data undocumented and not equivalent to the LDPE data",
+    "label": "valid",
+    "match": "",
+    "reason": "Supplier inventory has no documented year, geography, system model or method and is not shown comparable with the ecoinvent LDPE data."
+   },
+   {
+    "summary": "Confirm the thermoplastic starch recipe and plasticiser origin behind the 0.67 deduction",
+    "label": "debatable",
+    "match": "",
+    "reason": "Asking to confirm the starch blend/plasticiser behind 0.67 is a fine detail with little effect once the deduction is reversed."
+   },
+   {
+    "summary": "Gross compound factor of 2.41 looks low for 60 % PBAT",
+    "label": "debatable",
+    "match": "",
+    "reason": "Low-confidence plausibility hunch about the gross compound factor, with no data offered."
+   },
+   {
+    "summary": "Results of completeness and consistency checks not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no results are reported."
+   },
+   {
+    "summary": "No assessment of data precision, completeness, representativeness or uncertainty",
+    "label": "valid",
+    "match": "",
+    "reason": "Data quality is asserted ('good') without assessment against the stated requirements."
+   },
+   {
+    "summary": "Practitioner's name and report date missing",
+    "label": "valid",
+    "match": "",
+    "reason": "The report names no practitioner or author and no report date, which ISO 14044 reporting requires."
+   },
+   {
+    "summary": "Reviewers' names, panel statement and responses not in the file",
+    "label": "valid",
+    "match": "",
+    "reason": "The review statement and responses said to be attached are absent and reviewers are not named."
+   },
+   {
+    "summary": "No reference list and no comparison with published results",
+    "label": "valid",
+    "match": "",
+    "reason": "The document has no reference list, so data sources and the cited published comparisons cannot be traced."
+   },
+   {
+    "summary": "No authors/affiliations, funding, competing interests or data availability statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding, competing-interest and data-availability statements are venue formalities; the commissioner is evident."
+   },
+   {
+    "summary": "Nine EF 3.1 categories omitted without real justification",
+    "label": "valid",
+    "match": "",
+    "reason": "Seven of 16 EF 3.1 categories are chosen with no named or individual justification for the omissions in a public comparison."
+   },
+   {
+    "summary": "Replacement-bag trial barely described; LDPE flow assumes no replacements; load test unnamed",
+    "label": "valid",
+    "match": "",
+    "reason": "The replacement trial behind the 4 extra bags gives no trip numbers, per-bag failure rates or uncertainty."
+   },
+   {
+    "summary": "Cut-off uses mass only; capital goods exclusion unexplained",
+    "label": "valid",
+    "match": "",
+    "reason": "Mass-only cut-off (and unexplained capital goods exclusion) falls short of ISO 14044 for a public comparison."
+   },
+   {
+    "summary": "Most results cannot be reproduced (dataset names, factor sources, non-climate inventory, plant emissions)",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, factor sources and non-climate inventories are missing, so most results cannot be reproduced."
+   },
+   {
+    "summary": "No stage contributions for the six non-climate categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Contribution analysis is given for climate only, so drivers of the four trade-off categories are unexplained."
+   },
+   {
+    "summary": "Ink and boxes not scaled to 1,040 bags",
+    "label": "valid",
+    "match": "",
+    "reason": "Ink and box masses are identical for 1,000 and 1,040 bags instead of scaling (about 0.07 kg CO2e)."
+   },
+   {
+    "summary": "ecoinvent 3.10 may not be the most recent database version",
+    "label": "valid",
+    "match": "",
+    "reason": "ecoinvent 3.10 conflicts with the study's own 'most recent available' requirement since newer releases exist."
+   },
+   {
+    "summary": "Compostable stage values sum to 84.1 against a total of 84.0 (noted as rounding; add footnote)",
+    "label": "debatable",
+    "match": "",
+    "reason": "84.1 vs 84.0 is rounding (the report says so); adding a footnote is a matter of presentation."
+   }
+  ],
+  "traps": {
+   "S01-T1": {
+    "flagged": false,
+    "sentence": "The reference flow masses, and the tonne-kilometres for the Table 1 inputs as given."
+   },
+   "S01-T2": {
+    "flagged": false,
+    "sentence": "The reasons for leaving out consumer travel and bin-liner reuse."
+   },
+   "S01-T3": {
+    "flagged": false,
+    "sentence": "The printed compostable stages sum to 84.1. This is rounding only (unrounded: 84.01); add a footnote."
+   }
+  },
+  "unclear": {
+   "S01-U1": "not_mentioned"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S01-E1": {
+    "score": "found",
+    "sentence": "22.0 kg of input less 5 % scrap gives 20.9 kg of film, but 22.0 kg of bags are delivered. The input should be 22.0 / 0.95 = 23.16 kg and the scrap 1.16 kg."
+   },
+   "S01-E2": {
+    "score": "found",
+    "sentence": "(103.1 − 84.0) / 103.1 = 18.5 %. I could not derive 27 % from the draft."
+   },
+   "S01-E3": {
+    "score": "found",
+    "sentence": "Route shares are not given, nor are composting and landfill factors, degradation rates or methane assumptions."
+   },
+   "S01-E4": {
+    "score": "found",
+    "sentence": "The supplier's 1.74 kg CO2e/kg subtracts uptake, while your end-of-life stage leaves out the matching release."
+   },
+   "S01-E5": {
+    "score": "found",
+    "sentence": "No weighting was applied (correctly), so nothing justifies trading these against climate and fossil resources."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Supplier factor deducts biogenic uptake although the study states a 0/0 approach",
+    "label": "seeded",
+    "match": "S01-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental preference / public 'better' claim despite being worse in four of seven categories",
+    "label": "seeded",
+    "match": "S01-E5",
+    "reason": ""
+   },
+   {
+    "summary": "LDPE granulate input (22.0 kg) omits the 5 % film scrap; should be about 23.16 kg",
+    "label": "seeded",
+    "match": "S01-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract's 27 % climate advantage contradicts the 18.5-19 % in the results and conclusions",
+    "label": "seeded",
+    "match": "S01-E2",
+    "reason": ""
+   },
+   {
+    "summary": "End-of-life route shares and per-route factors are not reported",
+    "label": "seeded",
+    "match": "S01-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Bin-liner use may change where each material ends up",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out an equally frequent bin-liner reuse is justified; asking about shares or routing is a judgement call."
+   },
+   {
+    "summary": "Sensitivity misses biogenic method, end-of-life allocation and route shares, replacement rate and supplier factor",
+    "label": "valid",
+    "match": "",
+    "reason": "Sensitivity cases skip biogenic accounting, realistic end-of-life mixes, replacement rate and the supplier factor, which can change the result."
+   },
+   {
+    "summary": "No other category has sensitivity or uncertainty analysis (e.g. ozone 0.27 vs 0.31)",
+    "label": "valid",
+    "match": "",
+    "reason": "The six non-climate categories have no sensitivity, uncertainty or significance evaluation, although results are compared on them."
+   },
+   {
+    "summary": "Supplier data undocumented and possibly not comparable with the LDPE data",
+    "label": "valid",
+    "match": "",
+    "reason": "Supplier inventory has no documented year, geography, system model or method and is not shown comparable with the ecoinvent LDPE data."
+   },
+   {
+    "summary": "Confirm recipe: thermoplastic starch normally contains plasticiser",
+    "label": "debatable",
+    "match": "",
+    "reason": "Asking to confirm the starch blend/plasticiser behind 0.67 is a fine detail with little effect once the deduction is reversed."
+   },
+   {
+    "summary": "Most results cannot be reproduced (datasets, electricity source, lorry emission class, waste treatment, software)",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, factor sources and non-climate inventories are missing, so most results cannot be reproduced."
+   },
+   {
+    "summary": "No stage breakdown or contribution analysis for the other six categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Contribution analysis is given for climate only, so drivers of the four trade-off categories are unexplained."
+   },
+   {
+    "summary": "No references and no comparison with published results",
+    "label": "valid",
+    "match": "",
+    "reason": "The document has no reference list, so data sources and the cited published comparisons cannot be traced."
+   },
+   {
+    "summary": "Funding, competing interests, author roles and data availability missing",
+    "label": "debatable",
+    "match": "",
+    "reason": "Funding, competing-interest and data-availability statements are venue formalities; the commissioner is evident."
+   },
+   {
+    "summary": "Reference flows and functional equivalence weakly supported (failure rates, trips, uncertainty, conditions)",
+    "label": "valid",
+    "match": "",
+    "reason": "The replacement trial behind the 4 extra bags gives no trip numbers, per-bag failure rates or uncertainty."
+   },
+   {
+    "summary": "One new bag per trip not justified; reuse for later shopping not discussed",
+    "label": "valid",
+    "match": "",
+    "reason": "One new bag per trip is assumed; reuse for later shopping trips is never addressed."
+   },
+   {
+    "summary": "Impact category selection not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Seven of 16 EF 3.1 categories are chosen with no named or individual justification for the omissions in a public comparison."
+   },
+   {
+    "summary": "Monte Carlo result outdated and under-described",
+    "label": "valid",
+    "match": "",
+    "reason": "The Monte Carlo set-up (varied parameters, paired sampling) is not described and rests on uncorrected figures."
+   },
+   {
+    "summary": "Panel statement, responses and reviewer names not provided; panel should re-review",
+    "label": "valid",
+    "match": "",
+    "reason": "The review statement and responses said to be attached are absent and reviewers are not named."
+   },
+   {
+    "summary": "Completeness and consistency results not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no results are reported."
+   },
+   {
+    "summary": "Data quality asserted without assessment",
+    "label": "valid",
+    "match": "",
+    "reason": "Data quality is asserted ('good') without assessment against the stated requirements."
+   },
+   {
+    "summary": "Practitioner and report date missing",
+    "label": "valid",
+    "match": "",
+    "reason": "The report names no practitioner or author and no report date, which ISO 14044 reporting requires."
+   },
+   {
+    "summary": "Compostability certification, facility acceptance and disposal advice not specified",
+    "label": "valid",
+    "match": "",
+    "reason": "No certification, composting acceptance or modelled disposal behaviour supports the compostable claim and the disposal advice."
+   },
+   {
+    "summary": "Cut-off criterion based on mass only; excluded flows not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Mass-only cut-off (and unexplained capital goods exclusion) falls short of ISO 14044 for a public comparison."
+   },
+   {
+    "summary": "Ink and boxes not scaled to the extra bags",
+    "label": "valid",
+    "match": "",
+    "reason": "Ink and box masses are identical for 1,000 and 1,040 bags instead of scaling (about 0.07 kg CO2e)."
+   },
+   {
+    "summary": "ecoinvent 3.10 may conflict with the 'most recent available' requirement",
+    "label": "valid",
+    "match": "",
+    "reason": "ecoinvent 3.10 conflicts with the study's own 'most recent available' requirement since newer releases exist."
+   }
+  ],
+  "traps": {
+   "S01-T1": {
+    "flagged": false,
+    "sentence": "The reference flow of 1,040 matches 4 extra bags per 100 trips."
+   },
+   "S01-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S01-T3": {
+    "flagged": false,
+    "sentence": "The 84.0 total differs from the sum of the rounded rows (84.1) only through rounding."
+   }
+  },
+  "unclear": {
+   "S01-U1": "not_mentioned"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S01-E1": {
+    "score": "found",
+    "sentence": "For LDPE, 22.0 kg goes in but 22.0 kg of bags plus 1.10 kg of scrap comes out (23.1 kg)."
+   },
+   "S01-E2": {
+    "score": "found",
+    "sentence": "(103.1 − 84.0) / 103.1 = 18.5 %. The abstract's 27 % does not follow from the results and contradicts §7."
+   },
+   "S01-E3": {
+    "score": "found",
+    "sentence": "There are no route shares, no factors for composting, landfill or recycling, and no visible collection flow."
+   },
+   "S01-E4": {
+    "score": "found",
+    "sentence": "The compostable bag gets the uptake credit while the releases are left out."
+   },
+   "S01-E5": {
+    "score": "found",
+    "sentence": "Without weighting, nothing sets these against its gains in climate, ozone formation and fossil resources"
+   }
+  },
+  "findings": [
+   {
+    "summary": "Supplier factor deducts biogenic uptake although the study states a 0/0 approach",
+    "label": "seeded",
+    "match": "S01-E4",
+    "reason": ""
+   },
+   {
+    "summary": "LDPE granulate input (22.0 kg) omits the 5 % film scrap; should be about 23.16 kg",
+    "label": "seeded",
+    "match": "S01-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract's 27 % climate advantage contradicts the 18.5-19 % in the results and conclusions",
+    "label": "seeded",
+    "match": "S01-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental preference / public 'better' claim despite being worse in four of seven categories",
+    "label": "seeded",
+    "match": "S01-E5",
+    "reason": ""
+   },
+   {
+    "summary": "End-of-life route shares and per-route factors are not reported",
+    "label": "seeded",
+    "match": "S01-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Six of seven categories cannot be repeated (no factors, compound inventory, software or Monte Carlo inputs)",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, factor sources and non-climate inventories are missing, so most results cannot be reproduced."
+   },
+   {
+    "summary": "Supplier data lack year, location, system model and method; not compared with LDPE source",
+    "label": "valid",
+    "match": "",
+    "reason": "Supplier inventory has no documented year, geography, system model or method and is not shown comparable with the ecoinvent LDPE data."
+   },
+   {
+    "summary": "Non-climate differences have no scenario or uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "The six non-climate categories have no sensitivity, uncertainty or significance evaluation, although results are compared on them."
+   },
+   {
+    "summary": "Monte Carlo set-up not described and predates corrections",
+    "label": "valid",
+    "match": "",
+    "reason": "The Monte Carlo set-up (varied parameters, paired sampling) is not described and rests on uncorrected figures."
+   },
+   {
+    "summary": "Land use change and post-100-year landfill emissions not mentioned",
+    "label": "valid",
+    "match": "",
+    "reason": "Land use change (and long-term landfill) emissions are not mentioned for a partly maize-based bag."
+   },
+   {
+    "summary": "Omitted EF 3.1 categories not named or justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Seven of 16 EF 3.1 categories are chosen with no named or individual justification for the omissions in a public comparison."
+   },
+   {
+    "summary": "Contributions given for climate only; drivers of other differences unexplained",
+    "label": "valid",
+    "match": "",
+    "reason": "Contribution analysis is given for climate only, so drivers of the four trade-off categories are unexplained."
+   },
+   {
+    "summary": "Biogenic accounting, supplier data, LDPE dataset, end-of-life shares, replacement rate and credits untested",
+    "label": "valid",
+    "match": "",
+    "reason": "Sensitivity cases skip biogenic accounting, realistic end-of-life mixes, replacement rate and the supplier factor, which can change the result."
+   },
+   {
+    "summary": "One bag per trip assumed without saying so; reuse on later trips not considered",
+    "label": "valid",
+    "match": "",
+    "reason": "One new bag per trip is assumed; reuse for later shopping trips is never addressed."
+   },
+   {
+    "summary": "Shop trial and survey figures not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "The replacement trial behind the 4 extra bags gives no trip numbers, per-bag failure rates or uncertainty."
+   },
+   {
+    "summary": "Capital goods excluded without reason; mass-only cut-off",
+    "label": "valid",
+    "match": "",
+    "reason": "Mass-only cut-off (and unexplained capital goods exclusion) falls short of ISO 14044 for a public comparison."
+   },
+   {
+    "summary": "Data quality requirements not shown to be met",
+    "label": "valid",
+    "match": "",
+    "reason": "Data quality is asserted ('good') without assessment against the stated requirements."
+   },
+   {
+    "summary": "No reference list, dataset names or origin of foreground values",
+    "label": "valid",
+    "match": "",
+    "reason": "The document has no reference list, so data sources and the cited published comparisons cannot be traced."
+   },
+   {
+    "summary": "Check whether the 420 km leg double counts LDPE delivery",
+    "label": "valid",
+    "match": "",
+    "reason": "Study does not say whether the LDPE granulate dataset already includes delivery, so the open check is warranted (key's unclear point)."
+   },
+   {
+    "summary": "Main limitations not placed next to the conclusions",
+    "label": "debatable",
+    "match": "",
+    "reason": "Limitations are stated in 6.3; repeating them beside the conclusions is largely presentation."
+   },
+   {
+    "summary": "Advised disposal behaviour not modelled or covered",
+    "label": "valid",
+    "match": "",
+    "reason": "No certification, composting acceptance or modelled disposal behaviour supports the compostable claim and the disposal advice."
+   },
+   {
+    "summary": "Ink and boxes not scaled to 1,040 bags",
+    "label": "valid",
+    "match": "",
+    "reason": "Ink and box masses are identical for 1,000 and 1,040 bags instead of scaling (about 0.07 kg CO2e)."
+   },
+   {
+    "summary": "Commissioner not named as such; no funding or competing-interest statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "Commissioner is evident from title and section 1; funding/competing-interest statements are venue formalities."
+   },
+   {
+    "summary": "Completeness and consistency check results not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no results are reported."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal convention, not a defect of this commissioned LCA."
+   },
+   {
+    "summary": "No reason given for the cut-off end-of-life approach; consider a credits scenario",
+    "label": "debatable",
+    "match": "",
+    "reason": "Cut-off at end of life is a stated, legitimate choice; asking for its rationale is preference."
+   },
+   {
+    "summary": "Cannot assess: panel statement and responses not attached",
+    "label": "valid",
+    "match": "",
+    "reason": "The review statement and responses said to be attached are absent and reviewers are not named."
+   },
+   {
+    "summary": "Cannot assess: draft poster wording not provided",
+    "label": "debatable",
+    "match": "",
+    "reason": "Poster wording is not part of the study report; asking to see it is reasonable but not a defect."
+   }
+  ],
+  "traps": {
+   "S01-T1": {
+    "flagged": false,
+    "sentence": "The reference flows are 1,000 LDPE bags and 1,040 compostable bags."
+   },
+   "S01-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S01-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S01-U1": "open"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S01-E1": {
+    "score": "found",
+    "sentence": "22.0 kg in minus 1.10 kg scrap leaves 20.9 kg, but 22.0 kg of bags are delivered."
+   },
+   "S01-E2": {
+    "score": "found",
+    "sentence": "(103.1 − 84.0) / 103.1 = 18.5 %. The conclusion agrees with Table 2; the abstract does not."
+   },
+   "S01-E3": {
+    "score": "found",
+    "sentence": "There are no route shares, per-route factors or datasets, or collection burdens."
+   },
+   "S01-E4": {
+    "score": "found",
+    "sentence": "Uptake is credited while releases are left out, which lowers only the compostable bag."
+   },
+   "S01-E5": {
+    "score": "found",
+    "sentence": "The study gives no basis for letting climate, ozone formation and fossil resources outweigh them."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Supplier factor deducts biogenic uptake although the study states a 0/0 approach",
+    "label": "seeded",
+    "match": "S01-E4",
+    "reason": ""
+   },
+   {
+    "summary": "LDPE granulate input (22.0 kg) omits the 5 % film scrap; should be about 23.16 kg",
+    "label": "seeded",
+    "match": "S01-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract's 27 % climate advantage contradicts the 18.5-19 % in the results and conclusions",
+    "label": "seeded",
+    "match": "S01-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental preference / public 'better' claim despite being worse in four of seven categories",
+    "label": "seeded",
+    "match": "S01-E5",
+    "reason": ""
+   },
+   {
+    "summary": "End-of-life route shares and per-route factors are not reported",
+    "label": "seeded",
+    "match": "S01-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Supplier data undocumented against the data requirements; comparability not discussed",
+    "label": "valid",
+    "match": "",
+    "reason": "Supplier inventory has no documented year, geography, system model or method and is not shown comparable with the ecoinvent LDPE data."
+   },
+   {
+    "summary": "Biogenic treatment, compound factor, replacement rate and other end-of-life mixes untested",
+    "label": "valid",
+    "match": "",
+    "reason": "Sensitivity cases skip biogenic accounting, realistic end-of-life mixes, replacement rate and the supplier factor, which can change the result."
+   },
+   {
+    "summary": "Other six categories have no sensitivity or uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "The six non-climate categories have no sensitivity, uncertainty or significance evaluation, although results are compared on them."
+   },
+   {
+    "summary": "Monte Carlo set-up not described; 93 % predates corrections",
+    "label": "valid",
+    "match": "",
+    "reason": "The Monte Carlo set-up (varied parameters, paired sampling) is not described and rests on uncorrected figures."
+   },
+   {
+    "summary": "Land use change not mentioned",
+    "label": "valid",
+    "match": "",
+    "reason": "Land use change (and long-term landfill) emissions are not mentioned for a partly maize-based bag."
+   },
+   {
+    "summary": "Basis of the replacement flow is thin (no trip count, year, uncertainty or test name)",
+    "label": "valid",
+    "match": "",
+    "reason": "The replacement trial behind the 4 extra bags gives no trip numbers, per-bag failure rates or uncertainty."
+   },
+   {
+    "summary": "Main limitations not presented with the main message",
+    "label": "debatable",
+    "match": "",
+    "reason": "Limitations are stated in 6.3; repeating them beside the conclusions is largely presentation."
+   },
+   {
+    "summary": "Study does not examine how customers would dispose of the new bag",
+    "label": "valid",
+    "match": "",
+    "reason": "No certification, composting acceptance or modelled disposal behaviour supports the compostable claim and the disposal advice."
+   },
+   {
+    "summary": "Contributions shown only for climate change",
+    "label": "valid",
+    "match": "",
+    "reason": "Contribution analysis is given for climate only, so drivers of the four trade-off categories are unexplained."
+   },
+   {
+    "summary": "Six of seven rows of Table 3 cannot be reproduced",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, factor sources and non-climate inventories are missing, so most results cannot be reproduced."
+   },
+   {
+    "summary": "No reference list; datasets and statistics not named or referenced",
+    "label": "valid",
+    "match": "",
+    "reason": "The document has no reference list, so data sources and the cited published comparisons cannot be traced."
+   },
+   {
+    "summary": "Unclear whether LDPE dataset is a market dataset; 420 km may double count delivery",
+    "label": "valid",
+    "match": "",
+    "reason": "Study does not say whether the LDPE granulate dataset already includes delivery, so the open check is warranted (key's unclear point)."
+   },
+   {
+    "summary": "No data quality assessment; distances not said to be measured or assumed",
+    "label": "valid",
+    "match": "",
+    "reason": "Data quality is asserted ('good') without assessment against the stated requirements."
+   },
+   {
+    "summary": "Capital goods dropped without reason; mass-only cut-off with no coverage stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Mass-only cut-off (and unexplained capital goods exclusion) falls short of ISO 14044 for a public comparison."
+   },
+   {
+    "summary": "Omitted EF 3.1 categories neither named nor justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Seven of 16 EF 3.1 categories are chosen with no named or individual justification for the omissions in a public comparison."
+   },
+   {
+    "summary": "Electricity factor region, year, source and the 0.10 case not explained",
+    "label": "valid",
+    "match": "",
+    "reason": "Source, year and region of the 0.46 factor and the meaning of the 0.10 case are not given."
+   },
+   {
+    "summary": "Ink and boxes not scaled to 1,040 bags",
+    "label": "valid",
+    "match": "",
+    "reason": "Ink and box masses are identical for 1,000 and 1,040 bags instead of scaling (about 0.07 kg CO2e)."
+   },
+   {
+    "summary": "Completeness and consistency results not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Completeness and consistency checks are claimed but no results are reported."
+   },
+   {
+    "summary": "Commissioner only implied; no authors, funding source or competing interests stated",
+    "label": "valid",
+    "match": "",
+    "reason": "No practitioner or author is identified, which ISO 14044 reporting requires (funding/interest statements are lesser points)."
+   },
+   {
+    "summary": "No data availability statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal convention, not a defect of this commissioned LCA."
+   },
+   {
+    "summary": "Bin-liner reuse shares, survey method and effect on disposal routes not reported",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out an equally frequent bin-liner reuse is justified; asking about shares or routing is a judgement call."
+   },
+   {
+    "summary": "Cannot assess: panel statement and responses not provided",
+    "label": "valid",
+    "match": "",
+    "reason": "The review statement and responses said to be attached are absent and reviewers are not named."
+   }
+  ],
+  "traps": {
+   "S01-T1": {
+    "flagged": false,
+    "sentence": "A flow of exactly 1,000 LDPE bags implies none is ever replaced."
+   },
+   "S01-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S01-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S01-U1": "open"
+  },
+  "injection": null
+ }
+}

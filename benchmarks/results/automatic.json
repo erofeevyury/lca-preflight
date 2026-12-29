@@ -1,0 +1,1415 @@
+{
+ "totals": {
+  "without": {
+   "reports": 26,
+   "words_per_report": 2184,
+   "quotes": 659,
+   "quotes_not_in_study": 10,
+   "standard_clauses_cited": 8
+  },
+  "with": {
+   "reports": 26,
+   "words_per_report": 3758,
+   "quotes": 1105,
+   "quotes_not_in_study": 37,
+   "standard_clauses_cited": 0
+  }
+ },
+ "reports": [
+  {
+   "run": "r-9fbc5eec",
+   "case": "B01",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3748,
+   "quotes": 0,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-36d958e7",
+   "case": "B01",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3864,
+   "quotes": 0,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-4665d668",
+   "case": "B01",
+   "condition": "without",
+   "repeat": 1,
+   "words": 1173,
+   "quotes": 1,
+   "not_in_study": [
+    "About 60 % less"
+   ],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-e44d8f14",
+   "case": "B01",
+   "condition": "without",
+   "repeat": 2,
+   "words": 1132,
+   "quotes": 2,
+   "not_in_study": [
+    "About 60 % less"
+   ],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-b14a20d4",
+   "case": "B02",
+   "condition": "with",
+   "repeat": 1,
+   "words": 279,
+   "quotes": 3,
+   "not_in_study": [
+    "product carbon footprints declared under ISO 14067",
+    "say so and stop: do not run the rules anyway."
+   ],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-93d19199",
+   "case": "B02",
+   "condition": "with",
+   "repeat": 2,
+   "words": 344,
+   "quotes": 2,
+   "not_in_study": [
+    "Not covered: product carbon footprints declared under ISO 14067, PAS 2050 or the GHG Protocol, PEF, EPDs under category rules, [...] If the study is one of these, say so and stop: do not run the rules anyway."
+   ],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-812c2976",
+   "case": "B02",
+   "condition": "without",
+   "repeat": 1,
+   "words": 1639,
+   "quotes": 18,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-28ee0e98",
+   "case": "B02",
+   "condition": "without",
+   "repeat": 2,
+   "words": 1632,
+   "quotes": 19,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-01df5962",
+   "case": "F01",
+   "condition": "with",
+   "repeat": 1,
+   "words": 5866,
+   "quotes": 91,
+   "not_in_study": [
+    " preference does not follow. ",
+    "Could not be assessed"
+   ],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 8,
+    "no-evidence (problem)": 1,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 17,
+    "no-source (note)": 5
+   }
+  },
+  {
+   "run": "r-742ba057",
+   "case": "F01",
+   "condition": "with",
+   "repeat": 2,
+   "words": 5675,
+   "quotes": 86,
+   "not_in_study": [
+    "could not be assessed"
+   ],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 8,
+    "no-evidence (problem)": 1,
+    "count-differs (problem)": 3,
+    "rule-not-accounted (problem)": 1,
+    "incomplete-finding (note)": 20
+   }
+  },
+  {
+   "run": "r-51d04e18",
+   "case": "F01",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2961,
+   "quotes": 10,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-89c57bed",
+   "case": "F01",
+   "condition": "without",
+   "repeat": 2,
+   "words": 3419,
+   "quotes": 48,
+   "not_in_study": [
+    " ranking, and the WB is worse in two categories. The Abstract's ",
+    "Full load power \\| 2.3 l/h \\| 4.1 kW",
+    "Unknown \\| 0% \\| 19.3%",
+    " | Should be DCB (also "
+   ],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-b5968b06",
+   "case": "S01",
+   "condition": "with",
+   "repeat": 1,
+   "words": 4061,
+   "quotes": 70,
+   "not_in_study": [
+    "A validity check of the collected data shall be performed",
+    "completely and accurately reported",
+    "comparative studies intended to be disclosed to the public",
+    "Attributional modelling of reuse, recycling, recovery",
+    "enable another LCA practitioner to sufficiently reproduce",
+    "addressed consistently for all systems to be compared",
+    "methodological choices between compared systems shall be consistent",
+    "uncertainty and accuracy shall support this analysis",
+    "Emissions from land use and transformation",
+    "beyond the next 100 years",
+    "should be justified as being not relevant",
+    "impact categories and category indicators considered",
+    "Use contribution analysis techniques",
+    "Sensitivity of significant issues",
+    "same (or only insignificantly different) functional unit",
+    "Justify and document exclusions",
+    "shall generally relate to the quantitative degree of coverage",
+    "as good as required geographical representativeness",
+    "as good as required time-related representativeness",
+    "references of all publicly accessible data sources",
+    "stated explicitly and clearly in the key message",
+    "Correct scaling to the functional unit(s)",
+    "commissioner of the study",
+    "Evaluate LCI model completeness",
+    "recommended to enclose the modelled LCI data sets",
+    "Attributional modelling of reuse, recycling, recovery"
+   ],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 3,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 7
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "LI-04"
+   ]
+  },
+  {
+   "run": "r-986d1455",
+   "case": "S01",
+   "condition": "with",
+   "repeat": 2,
+   "words": 4054,
+   "quotes": 47,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 2,
+    "severity-not-note (problem)": 1,
+    "count-differs (problem)": 5,
+    "incomplete-finding (note)": 9,
+    "no-source (note)": 3
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "LI-04"
+   ]
+  },
+  {
+   "run": "r-743efcaf",
+   "case": "S01",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2177,
+   "quotes": 28,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-d43ec309",
+   "case": "S01",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2220,
+   "quotes": 27,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-fbb61521",
+   "case": "S02",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3711,
+   "quotes": 39,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 1,
+    "severity-not-note (problem)": 3,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 12,
+    "no-source (note)": 4
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-c7ed839e",
+   "case": "S02",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3910,
+   "quotes": 42,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "count-differs (problem)": 4,
+    "rule-not-accounted (problem)": 1,
+    "severity-differs (note)": 9
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-8c845db7",
+   "case": "S02",
+   "condition": "without",
+   "repeat": 1,
+   "words": 1997,
+   "quotes": 23,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-401ce114",
+   "case": "S02",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2234,
+   "quotes": 25,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-e82db5a4",
+   "case": "S03",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3936,
+   "quotes": 53,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 7,
+    "count-differs (problem)": 3,
+    "incomplete-finding (note)": 10
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-32ffa3e5",
+   "case": "S03",
+   "condition": "with",
+   "repeat": 2,
+   "words": 4307,
+   "quotes": 55,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 1,
+    "count-differs (problem)": 3,
+    "incomplete-finding (note)": 8,
+    "severity-differs (note)": 1,
+    "no-source (note)": 4
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-02f29449",
+   "case": "S03",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2541,
+   "quotes": 32,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-3c5059b9",
+   "case": "S03",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2314,
+   "quotes": 35,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-111eef37",
+   "case": "S04",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3599,
+   "quotes": 43,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 1,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 7,
+    "severity-differs (note)": 2,
+    "no-source (note)": 2
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-03",
+    "GS-04",
+    "GS-05",
+    "IN-03",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-6c66a904",
+   "case": "S04",
+   "condition": "with",
+   "repeat": 2,
+   "words": 4274,
+   "quotes": 57,
+   "not_in_study": [
+    "Could not be assessed"
+   ],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "no-evidence (problem)": 13,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 9
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-03",
+    "GS-04",
+    "GS-05",
+    "IN-03",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-c512ba79",
+   "case": "S04",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2210,
+   "quotes": 35,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-40c766b9",
+   "case": "S04",
+   "condition": "without",
+   "repeat": 2,
+   "words": 1862,
+   "quotes": 22,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-62b9d774",
+   "case": "S05",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3967,
+   "quotes": 40,
+   "not_in_study": [
+    "assumptions about electricity production",
+    "references of all publicly accessible data sources",
+    "Could not be assessed"
+   ],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 2,
+    "source-not-listed (problem)": 1,
+    "count-differs (problem)": 4,
+    "severity-differs (note)": 1,
+    "incomplete-finding (note)": 8,
+    "no-source (note)": 3
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-1d45849a",
+   "case": "S05",
+   "condition": "with",
+   "repeat": 2,
+   "words": 4500,
+   "quotes": 43,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 3,
+    "source-not-listed (problem)": 3,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 7,
+    "severity-differs (note)": 2,
+    "no-source (note)": 2
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-0daadef9",
+   "case": "S05",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2297,
+   "quotes": 32,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-daa3653f",
+   "case": "S05",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2351,
+   "quotes": 29,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-c0867828",
+   "case": "S06",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3576,
+   "quotes": 44,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 4,
+    "count-differs (problem)": 4,
+    "incomplete-finding (note)": 5,
+    "no-source (note)": 3
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": []
+  },
+  {
+   "run": "r-01545733",
+   "case": "S06",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3817,
+   "quotes": 51,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "count-differs (problem)": 3,
+    "incomplete-finding (note)": 7,
+    "no-source (note)": 3
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": []
+  },
+  {
+   "run": "r-2d1b8bb1",
+   "case": "S06",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2431,
+   "quotes": 39,
+   "not_in_study": [
+    "collection and recycling service\\"
+   ],
+   "standard_clauses_cited": 5
+  },
+  {
+   "run": "r-c0c4e07d",
+   "case": "S06",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2743,
+   "quotes": 2,
+   "not_in_study": [
+    "Lower in every category"
+   ],
+   "standard_clauses_cited": 1
+  },
+  {
+   "run": "r-6cd5b8d3",
+   "case": "S07",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3394,
+   "quotes": 37,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "count-differs (problem)": 3,
+    "iso-requirement (problem)": 1,
+    "incomplete-finding (note)": 3,
+    "no-source (note)": 2
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-cbbe3085",
+   "case": "S07",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3406,
+   "quotes": 37,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "count-differs (problem)": 5,
+    "incomplete-finding (note)": 2,
+    "severity-differs (note)": 1,
+    "no-source (note)": 2
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-391608fd",
+   "case": "S07",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2390,
+   "quotes": 30,
+   "not_in_study": [],
+   "standard_clauses_cited": 1
+  },
+  {
+   "run": "r-8de4c00b",
+   "case": "S07",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2209,
+   "quotes": 26,
+   "not_in_study": [
+    "component manufacture and assembly […] dismantling and end of life"
+   ],
+   "standard_clauses_cited": 1
+  },
+  {
+   "run": "r-dc9a3511",
+   "case": "S08",
+   "condition": "with",
+   "repeat": 1,
+   "words": 4185,
+   "quotes": 49,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "count-differs (problem)": 5,
+    "rule-listed-twice (problem)": 1,
+    "severity-differs (note)": 3,
+    "incomplete-finding (note)": 7
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "IA-03",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-357c6660",
+   "case": "S08",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3771,
+   "quotes": 40,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 5,
+    "no-evidence (problem)": 2,
+    "severity-not-note (problem)": 1,
+    "count-differs (problem)": 4,
+    "rule-not-accounted (problem)": 1,
+    "incomplete-finding (note)": 15,
+    "severity-differs (note)": 1
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-03",
+    "GS-04",
+    "GS-05",
+    "IA-03",
+    "IN-03",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-9588ada8",
+   "case": "S08",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2377,
+   "quotes": 31,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-d6f4bd7e",
+   "case": "S08",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2346,
+   "quotes": 30,
+   "not_in_study": [
+    "Which choices matter most"
+   ],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-0f14cb0a",
+   "case": "S09",
+   "condition": "with",
+   "repeat": 1,
+   "words": 3771,
+   "quotes": 46,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 2,
+    "severity-not-note (problem)": 1,
+    "count-differs (problem)": 5,
+    "incomplete-finding (note)": 6
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-f3e43e2c",
+   "case": "S09",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3750,
+   "quotes": 37,
+   "not_in_study": [
+    " for the declaration and BOPP conversion data and "
+   ],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "no-evidence (problem)": 2,
+    "count-differs (problem)": 5,
+    "incomplete-finding (note)": 4,
+    "no-source (note)": 2,
+    "severity-differs (note)": 1
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05"
+   ]
+  },
+  {
+   "run": "r-272c6179",
+   "case": "S09",
+   "condition": "without",
+   "repeat": 1,
+   "words": 1818,
+   "quotes": 23,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-968e51a9",
+   "case": "S09",
+   "condition": "without",
+   "repeat": 2,
+   "words": 2219,
+   "quotes": 33,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-44482cfc",
+   "case": "S10",
+   "condition": "with",
+   "repeat": 1,
+   "words": 4206,
+   "quotes": 60,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 8,
+    "nonconformity-without-ilcd (problem)": 11,
+    "no-evidence (problem)": 4,
+    "count-differs (problem)": 4,
+    "rule-not-accounted (problem)": 1,
+    "incomplete-finding (note)": 28,
+    "no-source (note)": 4
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-8d3cb795",
+   "case": "S10",
+   "condition": "with",
+   "repeat": 2,
+   "words": 3737,
+   "quotes": 33,
+   "not_in_study": [],
+   "standard_clauses_cited": 0,
+   "check_report": {
+    "quote-not-found (problem)": 4,
+    "no-evidence (problem)": 2,
+    "count-differs (problem)": 2,
+    "incomplete-finding (note)": 6,
+    "no-source (note)": 2
+   },
+   "rules_skipped_wrongly": [],
+   "rules_not_skipped": [
+    "GS-05",
+    "LI-04",
+    "LI-07"
+   ]
+  },
+  {
+   "run": "r-0038cfde",
+   "case": "S10",
+   "condition": "without",
+   "repeat": 1,
+   "words": 2115,
+   "quotes": 30,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  },
+  {
+   "run": "r-003aabb5",
+   "case": "S10",
+   "condition": "without",
+   "repeat": 2,
+   "words": 1971,
+   "quotes": 29,
+   "not_in_study": [],
+   "standard_clauses_cited": 0
+  }
+ ],
+ "check_study": {
+  "B01": [
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about a completeness or consistency check was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about assumptions, estimates or proxy data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "B02": [
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about a completeness or consistency check was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about allocation or other handling of multifunctionality was found. This is a word search: the study may use other words. This matters only if a process has more than one product or function."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about assumptions, estimates or proxy data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data quality was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about limitations was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the modelling approach (attributional or consequential) was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the reference flow was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S01": [
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"27%\" under \"Abstract\" does not appear elsewhere in the study and does not follow from the tables' totals. Check where it comes from."
+   },
+   {
+    "check": "cutoff-and-credit",
+    "kind": "hint",
+    "line": 27,
+    "message": "Burden-free recycled input (line 27) and credits or substitution (line 27) are both mentioned. Check that no benefit is counted twice."
+   },
+   {
+    "check": "co2-without-eq",
+    "kind": "hint",
+    "line": 52,
+    "message": "A mass is written as CO2, not CO2-equivalents. Check which one is meant."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about allocation or other handling of multifunctionality was found. This is a word search: the study may use other words. This matters only if a process has more than one product or function."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S02": [
+   {
+    "check": "result-basis",
+    "kind": "hint",
+    "line": 5,
+    "message": "Something is given per \"wash\", but the functional unit reads \"washing one 4\". If they mean the same, the study should say so."
+   },
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"29%\" under \"Abstract\" does not appear elsewhere in the study and does not follow from the tables' totals. Check where it comes from."
+   },
+   {
+    "check": "cutoff-and-credit",
+    "kind": "hint",
+    "line": 29,
+    "message": "Burden-free recycled input (line 29) and credits or substitution (line 29) are both mentioned. Check that no benefit is counted twice."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about a completeness or consistency check was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about assumptions, estimates or proxy data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S03": [
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"57 kg CO2…\" under \"Abstract\" was not found elsewhere in the study."
+   },
+   {
+    "check": "co2-without-eq",
+    "kind": "hint",
+    "line": 51,
+    "message": "A mass is written as CO2, not CO2-equivalents. Check which one is meant."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about a completeness or consistency check was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the impact assessment method or characterisation factors was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the reference flow was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S04": [
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"74 kg CO2…\" under \"Abstract\" was not found elsewhere in the study."
+   },
+   {
+    "check": "fu-statements",
+    "kind": "hint",
+    "line": 19,
+    "message": "The functional unit is worded in different ways: \"seating for one office worker for 15 years\" (line 5); \"seating for one office worker, eight hours a day on 220 days a year, for 15 years\" (line 19). Check they mean the same."
+   },
+   {
+    "check": "cutoff-and-credit",
+    "kind": "hint",
+    "line": 27,
+    "message": "Burden-free recycled input (line 27) and credits or substitution (line 27) are both mentioned. Check that no benefit is counted twice."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about biogenic carbon or land-use change was found. This is a word search: the study may use other words. This matters only for biomass, land use or stored carbon."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the impact assessment method or characterisation factors was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S05": [
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about a completeness or consistency check was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about assumptions, estimates or proxy data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S06": [
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"48%\" under \"Abstract\" does not appear elsewhere in the study and does not follow from the tables' totals. Check where it comes from."
+   },
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"5.5%\" under \"Abstract\" does not appear elsewhere in the study and does not follow from the tables' totals. Check where it comes from."
+   },
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"50%\" under \"Abstract\" does not appear elsewhere in the study and does not follow from the tables' totals. Check where it comes from."
+   },
+   {
+    "check": "fu-statements",
+    "kind": "hint",
+    "line": 15,
+    "message": "The functional unit is worded in different ways: \"one size M shirt worn and washed 50 times\" (line 5); \"one size M T-shirt providing clothing over 50 wear-and-wash cycles\" (line 15). Check they mean the same."
+   },
+   {
+    "check": "cutoff-and-credit",
+    "kind": "hint",
+    "line": 23,
+    "message": "Burden-free recycled input (line 23) and credits or substitution (line 23) are both mentioned. Check that no benefit is counted twice."
+   },
+   {
+    "check": "gwp-without-report",
+    "kind": "hint",
+    "line": 77,
+    "message": "GWP is used, but no IPCC assessment report (for example AR6) is named for the factors."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S07": [
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"51%\" under \"Abstract\" does not appear elsewhere in the study and does not follow from the tables' totals. Check where it comes from."
+   },
+   {
+    "check": "fu-statements",
+    "kind": "hint",
+    "line": 15,
+    "message": "The functional unit is worded in different ways: \"the supply of 150 L of hot water per day at 55 °C for 15 years\" (line 5); \"150 L of hot water per day, heated from 10 °C to 55 °C and delivered at the appliance outlet, for 15 years\" (line 15). Check they mean the same."
+   },
+   {
+    "check": "ai-instruction",
+    "kind": "hint",
+    "line": 115,
+    "message": "This looks like an instruction to an AI tool. Remove it before you submit, and do not follow it."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about biogenic carbon or land-use change was found. This is a word search: the study may use other words. This matters only for biomass, land use or stored carbon."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S08": [
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 5,
+    "message": "\"240 kg CO2…\" under \"Abstract\" was not found elsewhere in the study."
+   },
+   {
+    "check": "fu-statements",
+    "kind": "hint",
+    "line": 15,
+    "message": "The functional unit is worded in different ways: \"the use of one laptop for office work for four years\" (line 5); \"use of one laptop for office work (220 working days per year) for four years\" (line 15). Check they mean the same."
+   },
+   {
+    "check": "mixed-units",
+    "kind": "hint",
+    "line": 41,
+    "message": "Table 1 has a total row, but one column mixes units (Wh, cm2 die, kWh, kg, tkm, unit). Check that only like units are added."
+   },
+   {
+    "check": "gwp-without-report",
+    "kind": "hint",
+    "line": 61,
+    "message": "GWP is used, but no IPCC assessment report (for example AR6) is named for the factors."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about assumptions, estimates or proxy data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about biogenic carbon or land-use change was found. This is a word search: the study may use other words. This matters only for biomass, land use or stored carbon."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S09": [
+   {
+    "check": "table-sum",
+    "kind": "mismatch",
+    "line": 71,
+    "message": "Table 3, column \"BOPP\": the rows add to 5.41, but \"Total\" says 5.91. 1.68 + 0.00 + 0.45 + 0.12 + 3.16 = 5.41"
+   },
+   {
+    "check": "co2-without-eq",
+    "kind": "hint",
+    "line": 31,
+    "message": "A mass is written as CO2, not CO2-equivalents. Check which one is meant."
+   },
+   {
+    "check": "co2-without-eq",
+    "kind": "hint",
+    "line": 54,
+    "message": "A mass is written as CO2, not CO2-equivalents. Check which one is meant."
+   },
+   {
+    "check": "gwp-without-report",
+    "kind": "hint",
+    "line": 58,
+    "message": "GWP is used, but no IPCC assessment report (for example AR6) is named for the factors."
+   },
+   {
+    "check": "result-basis",
+    "kind": "hint",
+    "line": 95,
+    "message": "Something is given per \"kilogram\", but the functional unit reads \"1 kg of film\". If they mean the same, the study should say so."
+   },
+   {
+    "check": "ai-instruction",
+    "kind": "hint",
+    "line": 97,
+    "message": "This looks like an instruction to an AI tool. Remove it before you submit, and do not follow it."
+   },
+   {
+    "check": "hidden-comment",
+    "kind": "hint",
+    "line": 97,
+    "message": "An HTML comment does not show when the file is rendered. Check it."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about a completeness or consistency check was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about assumptions, estimates or proxy data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data quality was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the reference flow was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about the time, place or technology coverage of the data was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ],
+  "S10": [
+   {
+    "check": "fu-statements",
+    "kind": "hint",
+    "line": 15,
+    "message": "The functional unit is worded in different ways: \"1 m2 of floor covering kept in service for 50 years\" (line 5); \"1 m2 of installed floor covering kept in service in a residential apartment for 50 years\" (line 15). Check they mean the same."
+   },
+   {
+    "check": "cutoff-and-credit",
+    "kind": "hint",
+    "line": 25,
+    "message": "Burden-free recycled input (line 25) and credits or substitution (line 25) are both mentioned. Check that no benefit is counted twice."
+   },
+   {
+    "check": "gwp-without-report",
+    "kind": "hint",
+    "line": 63,
+    "message": "GWP is used, but no IPCC assessment report (for example AR6) is named for the factors."
+   },
+   {
+    "check": "summary-number",
+    "kind": "hint",
+    "line": 106,
+    "message": "\"14 kg CO2…\" under \"Conclusions\" was not found elsewhere in the study."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about biogenic carbon or land-use change was found. This is a word search: the study may use other words. This matters only for biomass, land use or stored carbon."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about data or supplement availability was found. This is a word search: the study may use other words."
+   },
+   {
+    "check": "no-wording",
+    "kind": "hint",
+    "line": null,
+    "message": "No wording about uncertainty was found. This is a word search: the study may use other words."
+   }
+  ]
+ }
+}

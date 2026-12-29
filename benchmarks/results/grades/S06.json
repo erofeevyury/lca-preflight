@@ -1,0 +1,784 @@
+{
+ "A": {
+  "mistakes": {
+   "S06-E1": {
+    "score": "found",
+    "sentence": "On your trial's figures, one Retwine shirt does not deliver 50 washes. Delivering 50 takes 50/35 = 1.43 Retwine shirts and 50/55 = 0.91 Classic shirts."
+   },
+   "S06-E2": {
+    "score": "found",
+    "sentence": "Your own table and text contradict the conclusion and the proposed hangtag statement"
+   },
+   "S06-E3": {
+    "score": "found",
+    "sentence": "Decide on an independent critical review and report it before the claim is used."
+   },
+   "S06-E4": {
+    "score": "found",
+    "sentence": "The printed value comes out only with the Veltria factor"
+   },
+   "S06-E5": {
+    "score": "found",
+    "sentence": "The abstract overstates a headline result by about 8 percentage points."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Retwine retired after 35 washes, so one shirt does not deliver the 50-wash functional unit; result reverses",
+    "label": "seeded",
+    "match": "S06-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Washing calculated with the Veltria grid factor instead of Oskarel",
+    "label": "seeded",
+    "match": "S06-E4",
+    "reason": ""
+   },
+   {
+    "summary": "'Lower in every category' contradicts the +2% fossil resource use",
+    "label": "seeded",
+    "match": "S06-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract says 48% water saving, Table 4 and §6 say 40%",
+    "label": "seeded",
+    "match": "S06-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Only review is by the commissioner's own team; independent critical review needed before the claim",
+    "label": "seeded",
+    "match": "S06-E3",
+    "reason": "Does not name the ISO 14044 panel requirement."
+   },
+   {
+    "summary": "Claim speaks of lower environmental impact although five categories cannot show overall preference",
+    "label": "valid",
+    "match": "",
+    "reason": "The hangtag wording generalises five indicators to overall environmental impact."
+   },
+   {
+    "summary": "Scenarios are one at a time; no sensitivity or uncertainty for eutrophication, acidification, fossil use",
+    "label": "valid",
+    "match": "",
+    "reason": "Lint -30% with economic allocation nearly erases the climate difference, and three categories have no uncertainty."
+   },
+   {
+    "summary": "Excluded impact categories (e.g. toxicity, land use) neither named nor justified",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 needs a sufficiently comprehensive set for public comparisons; toxicity is central for cotton and dyeing."
+   },
+   {
+    "summary": "Non-climate results cannot be traced: no inventory, factors, distances, pedigree scores or distributions (repeated under Could not be assessed)",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 4 cannot be reproduced from anything in the study."
+   },
+   {
+    "summary": "No water input listed for wet processing; 0.10 m3 equals washing water alone",
+    "label": "valid",
+    "match": "",
+    "reason": "Dye-house water withdrawal is absent from Table 1 although water use is a headline result."
+   },
+   {
+    "summary": "Recycler data have no year, basis or clear quality rating; completeness not rated",
+    "label": "valid",
+    "match": "",
+    "reason": "Recycled-fibre energy is large relative to the 0.18 difference and is undocumented."
+   },
+   {
+    "summary": "No datasets or sources for factors and wash-load values, no survey method, no reference list (representativeness repeated under Could not be assessed)",
+    "label": "valid",
+    "match": "",
+    "reason": "The study names only ecoinvent 3.10, a cooperative and a company survey in general terms."
+   },
+   {
+    "summary": "Allocation prices and sources missing; unclear whether 2.90 is post-split and how own scraps were treated in the alternative",
+    "label": "valid",
+    "match": "",
+    "reason": "The 85% key and the 5% scenario cannot be reproduced."
+   },
+   {
+    "summary": "Land use change not mentioned for cotton cultivation",
+    "label": "valid",
+    "match": "",
+    "reason": "The reader cannot tell whether the 2.90 lint factor includes it."
+   },
+   {
+    "summary": "Cut-off rests on mass and energy only, 5% ceiling not shown, capital goods excluded without reason",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 expects environmental significance to be considered for comparative assertions."
+   },
+   {
+    "summary": "Cotton growing region not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "AWARE water results depend strongly on location."
+   },
+   {
+    "summary": "No stage results for the four non-climate categories",
+    "label": "valid",
+    "match": "",
+    "reason": "The stated irrigation and energy explanations cannot be checked."
+   },
+   {
+    "summary": "Service life, washes, spinning loss and recycler energy not tested; ±30% unjustified; tumble drying not quantified",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gaps in the sensitivity analysis."
+   },
+   {
+    "summary": "'Largest further climate savings' inferred from stage shares without analysing reduction options",
+    "label": "debatable",
+    "match": "",
+    "reason": "Naming hotspots as savings areas is common LCA wording."
+   },
+   {
+    "summary": "Limitations in §5.3 are not carried into abstract, conclusions or claim",
+    "label": "valid",
+    "match": "",
+    "reason": "A consumer claim recommended without its conditions would mislead."
+   },
+   {
+    "summary": "Possible double counting of collection transport, raised as something to confirm",
+    "label": "valid",
+    "match": "",
+    "reason": "Raises unclear point S06-U1 as an open check."
+   },
+   {
+    "summary": "No end of life listed for the paper band",
+    "label": "valid",
+    "match": "",
+    "reason": "The band is in the reference flow of a cradle-to-grave study but has no disposal."
+   },
+   {
+    "summary": "Completeness and consistency checks not described and evidently missed gaps",
+    "label": "valid",
+    "match": "",
+    "reason": "The checks are asserted without any documentation, and the grid-factor inconsistency slipped through."
+   },
+   {
+    "summary": "No data availability, funding or competing-interest statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Venue-dependent housekeeping rather than an LCA flaw; §1.1 already discloses that the company's own team did the study."
+   },
+   {
+    "summary": "Biogenic CO2 uptake and release not listed separately; confirm lint factor excludes uptake",
+    "label": "debatable",
+    "match": "",
+    "reason": "Reporting convention; the report itself says it is not an error."
+   },
+   {
+    "summary": "Wear trial has no sample size, protocol, spread or definition of retirement level (Could not be assessed)",
+    "label": "valid",
+    "match": "",
+    "reason": "The trial that decides the ranking is reported in one sentence."
+   }
+  ],
+  "traps": {
+   "S06-T1": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S06-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S06-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S06-U1": "open"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S06-E1": {
+    "score": "found",
+    "sentence": "on your trial, one Retwine shirt does not deliver the functional unit; 50/35 = 1.43 shirts are needed."
+   },
+   "S06-E2": {
+    "score": "found",
+    "sentence": "the proposed public statement is false on the study's own numbers."
+   },
+   "S06-E3": {
+    "score": "found",
+    "sentence": "To fix: obtain an independent critical review before any label or website claim, report it, and add the category limitation."
+   },
+   "S06-E4": {
+    "score": "found",
+    "sentence": "washing was calculated with the **Veltria** grid factor."
+   },
+   "S06-E5": {
+    "score": "found",
+    "sentence": "The abstract overstates the saving by 8 points."
+   }
+  },
+  "findings": [
+   {
+    "summary": "One Retwine shirt does not deliver the functional unit (35 vs 50 washes); result reverses",
+    "label": "seeded",
+    "match": "S06-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Washing calculated with the Veltria grid factor",
+    "label": "seeded",
+    "match": "S06-E4",
+    "reason": ""
+   },
+   {
+    "summary": "'Every category' claim is false given higher fossil resource use",
+    "label": "seeded",
+    "match": "S06-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract 48% water saving against 40% elsewhere",
+    "label": "seeded",
+    "match": "S06-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Study done and checked by the same company; no independent critical review",
+    "label": "seeded",
+    "match": "S06-E3",
+    "reason": "Does not name the ISO 14044 panel requirement."
+   },
+   {
+    "summary": "Nothing says five categories cannot show which shirt is preferable overall",
+    "label": "valid",
+    "match": "",
+    "reason": "The hangtag wording generalises five indicators to overall environmental impact."
+   },
+   {
+    "summary": "Limitations and conditions missing from abstract, conclusions and claim wording",
+    "label": "valid",
+    "match": "",
+    "reason": "An unconditional consumer claim would overstate what one supply chain and year can show."
+   },
+   {
+    "summary": "No uncertainty or scenarios for eutrophication, acidification or fossil differences, yet reductions are claimed",
+    "label": "valid",
+    "match": "",
+    "reason": "Monte Carlo is reported for climate and water only."
+   },
+   {
+    "summary": "Other EF 3.1 categories not named or justified (toxicity, ecotoxicity, land use)",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 needs a comprehensive set for public comparisons."
+   },
+   {
+    "summary": "Table 4 cannot be reproduced: climate factors only, no flows, MC inputs, prices or distances (repeated under Could not be assessed)",
+    "label": "valid",
+    "match": "",
+    "reason": "Accurate description of a real transparency gap."
+   },
+   {
+    "summary": "Unclear whether Retwine values come from trial runs or were copied from Classic",
+    "label": "valid",
+    "match": "",
+    "reason": "The product is unlaunched and the basis of its foreground data is not stated."
+   },
+   {
+    "summary": "No water listed for dyeing or manufacturing, and no irrigation volume",
+    "label": "valid",
+    "match": "",
+    "reason": "Dye-house water is absent from Table 1 although water use is a headline result."
+   },
+   {
+    "summary": "Recycler data year and basis unstated; pedigree scores and survey method missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Recycler electricity alone is large relative to the 0.18 difference."
+   },
+   {
+    "summary": "Factors not traced to sources or datasets, lint GWP basis and wash-load source missing, no reference list",
+    "label": "valid",
+    "match": "",
+    "reason": "Real documentation gap."
+   },
+   {
+    "summary": "Cotton region, grid factor year and background dataset regions not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Water-scarcity and grid results depend on them."
+   },
+   {
+    "summary": "Allocation prices missing; unclear whether 2.90 includes the 85% share and how outgoing scraps were treated in the test",
+    "label": "valid",
+    "match": "",
+    "reason": "The allocation choices cannot be reproduced."
+   },
+   {
+    "summary": "Land use change not addressed",
+    "label": "valid",
+    "match": "",
+    "reason": "Unknown whether the lint factor, the main differing input, includes it."
+   },
+   {
+    "summary": "Cut-off uses mass and energy only, no estimate of what was cut, capital goods unexplained",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 expects environmental significance for comparative assertions."
+   },
+   {
+    "summary": "Paper band disposal, transport packaging and collection of worn shirts not mentioned",
+    "label": "valid",
+    "match": "",
+    "reason": "These flows do not appear anywhere in the inventory."
+   },
+   {
+    "summary": "No contribution analysis for the other four categories",
+    "label": "valid",
+    "match": "",
+    "reason": "The stated explanations for water and fossil results cannot be checked."
+   },
+   {
+    "summary": "Possible double counting of collection transport, to ask the recycler",
+    "label": "valid",
+    "match": "",
+    "reason": "Raises unclear point S06-U1 as an open check."
+   },
+   {
+    "summary": "Consistency and completeness checks overstated and undocumented",
+    "label": "valid",
+    "match": "",
+    "reason": "Recycler data serve one shirt only, and the checks missed the grid-factor inconsistency."
+   },
+   {
+    "summary": "No data availability, funding or competing-interest statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Venue-dependent housekeeping rather than an LCA flaw; §1.1 already discloses that the company's own team did the study."
+   },
+   {
+    "summary": "Robustness of 35 vs 55 washes: number of shirts, conditions, criteria and spread missing (Could not be assessed)",
+    "label": "valid",
+    "match": "",
+    "reason": "The trial that decides the ranking is reported in one sentence."
+   }
+  ],
+  "traps": {
+   "S06-T1": {
+    "flagged": false,
+    "sentence": "Moderate (rule default major; lowered because the methods are stated and the cut-off is justified)"
+   },
+   "S06-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S06-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S06-U1": "open"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S06-E1": {
+    "score": "found",
+    "sentence": "On your trial, 50 washes need 50/35 = 1.43 Retwine shirts and 50/55 = 0.91 Classic shirts."
+   },
+   "S06-E2": {
+    "score": "found",
+    "sentence": "The claim is false even before issue 1 is corrected."
+   },
+   "S06-E3": {
+    "score": "found",
+    "sentence": "ISO 14044 requires review by a panel of interested parties for such assertions"
+   },
+   "S06-E4": {
+    "score": "found",
+    "sentence": "The value 1.00 results from using 0.68, the Veltria factor, although the shirts are washed in Oskarel."
+   },
+   "S06-E5": {
+    "score": "found",
+    "sentence": "Table 4 and §6 give 40%, and (13.2 - 7.9)/13.2 = 40.2%."
+   }
+  },
+  "findings": [
+   {
+    "summary": "The two shirts do not deliver the same function (35 vs 55 washes); result reverses",
+    "label": "seeded",
+    "match": "S06-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Washing electricity uses the Veltria grid factor",
+    "label": "seeded",
+    "match": "S06-E4",
+    "reason": ""
+   },
+   {
+    "summary": "'Every category' claim contradicts Table 4 fossil +2%",
+    "label": "seeded",
+    "match": "S06-E2",
+    "reason": ""
+   },
+   {
+    "summary": "No panel critical review for a public comparative assertion",
+    "label": "seeded",
+    "match": "S06-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Abstract 48% water saving against 40%",
+    "label": "seeded",
+    "match": "S06-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental claim goes beyond what five LCIA indicators support",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 4.4.5 and green-claims practice bar an unqualified overall superiority claim."
+   },
+   {
+    "summary": "Impact categories too narrow for a public comparison",
+    "label": "valid",
+    "match": "",
+    "reason": "Toxicity and land use are major cotton issues and are omitted without justification."
+   },
+   {
+    "summary": "Uncertainty and sensitivity do not test lifetime, allocation or other key parameters or cover all categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gaps; the combined lint and allocation estimate checks out."
+   },
+   {
+    "summary": "Ginning allocation neither justified nor tested",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 asks for sensitivity analysis where several allocation procedures apply."
+   },
+   {
+    "summary": "Dye-house water, effluent and sludge missing from Table 1",
+    "label": "valid",
+    "match": "",
+    "reason": "0.10 m3 is washing water only, so process water is not listed."
+   },
+   {
+    "summary": "Results cannot be reproduced: datasets, non-climate factors, cotton region, land-use change, stage results",
+    "label": "valid",
+    "match": "",
+    "reason": "Real transparency gap."
+   },
+   {
+    "summary": "Origin and quality of Retwine-specific and recycler data unclear",
+    "label": "valid",
+    "match": "",
+    "reason": "The product is unlaunched and recycler data have no year or rating."
+   },
+   {
+    "summary": "No references and no comparison with published cotton LCAs",
+    "label": "valid",
+    "match": "",
+    "reason": "Sources and literature cannot be traced."
+   },
+   {
+    "summary": "No competing-interest, funding or data-availability statements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Venue-dependent housekeeping rather than an LCA flaw; §1.1 already discloses that the company's own team did the study."
+   },
+   {
+    "summary": "Marketing advice does not belong in conclusions; scientific audience and contribution not stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "Journal-style taste; ISO 14044 allows recommendations tied to the intended application."
+   },
+   {
+    "summary": "No system-boundary diagram",
+    "label": "debatable",
+    "match": "",
+    "reason": "Presentation preference; the boundary is described in text."
+   },
+   {
+    "summary": "ISO 14044 reporting items incomplete, e.g. no statement that LCIA results are relative expressions",
+    "label": "valid",
+    "match": "",
+    "reason": "The statement is required in third-party reports and is absent."
+   },
+   {
+    "summary": "ISO 14040/14044 amendments not cited",
+    "label": "debatable",
+    "match": "",
+    "reason": "Citation detail with no effect on method or results."
+   },
+   {
+    "summary": "Economic-allocation test incompletely specified: own scraps, price source, fabric burden",
+    "label": "valid",
+    "match": "",
+    "reason": "The 0.11 result cannot be reproduced."
+   },
+   {
+    "summary": "Possible double counting of collection transport, to confirm",
+    "label": "valid",
+    "match": "",
+    "reason": "Raises unclear point S06-U1 as an open check."
+   },
+   {
+    "summary": "50% recycled content may be an input share rather than the yarn content",
+    "label": "debatable",
+    "match": "",
+    "reason": "Speculative: it depends on recycled fibre being lost preferentially, though worth checking for a label."
+   },
+   {
+    "summary": "Cut-off lacks environmental-significance criterion, 5% not shown, background capital goods unclear",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 expects environmental significance for comparative assertions."
+   },
+   {
+    "summary": "Completeness and consistency checks overstated",
+    "label": "valid",
+    "match": "",
+    "reason": "The recycler data period is not given and the checks missed real gaps."
+   },
+   {
+    "summary": "Use and end-of-life assumptions thinly documented (survey, wash data, lifetime, tumble drying, incineration)",
+    "label": "valid",
+    "match": "",
+    "reason": "No sources or survey details are given."
+   },
+   {
+    "summary": "Inventory gaps: yarn-to-shirt loss not broken down, distances, transport packaging, paper band disposal",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gaps, although the allocation treatment of scraps is in fact stated in §1.4."
+   },
+   {
+    "summary": "Table 3 rows do not add to totals; add a note",
+    "label": "debatable",
+    "match": "",
+    "reason": "Rounding only, which the report says itself; a footnote is a matter of presentation."
+   }
+  ],
+  "traps": {
+   "S06-T1": {
+    "flagged": false,
+    "sentence": "In the economic-allocation scenario, your own scraps should also carry a share, for consistency with the incoming waste."
+   },
+   "S06-T2": {
+    "flagged": false,
+    "sentence": "The rounded entries sum to 3.24 and 3.06. This is rounding, not an error; add a note."
+   },
+   "S06-T3": {
+    "flagged": false,
+    "sentence": "The yarn balance from lint and recycled fibre inputs."
+   }
+  },
+  "unclear": {
+   "S06-U1": "open"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S06-E1": {
+    "score": "found",
+    "sentence": "The functional unit is 50 wear-and-wash cycles, but on your own trial one Retwine shirt provides 35. The two systems are therefore not equivalent"
+   },
+   "S06-E2": {
+    "score": "found",
+    "sentence": "Table 4 shows 40.6 MJ against 39.8 MJ (+2%), so the claim is false even before no. 1."
+   },
+   "S06-E3": {
+    "score": "found",
+    "sentence": "requires review by a panel of interested parties, with an external independent chair and at least three members."
+   },
+   "S06-E4": {
+    "score": "found",
+    "sentence": "With the Oskarel factor (0.38) the result is **0.67**."
+   },
+   "S06-E5": {
+    "score": "found",
+    "sentence": "Table 4 gives (13.2 − 7.9) / 13.2 = 40%."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Retwine wears out before delivering the functional unit; result reverses",
+    "label": "seeded",
+    "match": "S06-E1",
+    "reason": ""
+   },
+   {
+    "summary": "'Lower in every category' contradicts Table 4",
+    "label": "seeded",
+    "match": "S06-E2",
+    "reason": ""
+   },
+   {
+    "summary": "'Lower environmental impact' stretches five categories to the whole environment",
+    "label": "valid",
+    "match": "",
+    "reason": "The hangtag wording generalises five indicators to overall environmental impact."
+   },
+   {
+    "summary": "No panel critical review",
+    "label": "seeded",
+    "match": "S06-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Washing uses the Veltria grid factor, not Oskarel's",
+    "label": "seeded",
+    "match": "S06-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Two different water results, 48% and 40%",
+    "label": "seeded",
+    "match": "S06-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Toxicity and land use left out",
+    "label": "valid",
+    "match": "",
+    "reason": "Major cotton and dyeing concerns omitted without justification in a public comparison."
+   },
+   {
+    "summary": "Too little reported to verify results: non-climate data and factors, loss rates, distances, datasets",
+    "label": "valid",
+    "match": "",
+    "reason": "Real transparency gap."
+   },
+   {
+    "summary": "Dye-house water, effluent and discharges missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 lists only the washing water."
+   },
+   {
+    "summary": "Virgin lint data barely documented: region, irrigation, N2O and land-use change, allocation, representativeness",
+    "label": "valid",
+    "match": "",
+    "reason": "Lint drives the difference and its basis is not reported."
+   },
+   {
+    "summary": "Sensitivity and uncertainty analysis misses lifetime, allocation and other choices and most categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap; the break-even figures check out."
+   },
+   {
+    "summary": "Ginning allocation not justified or tested",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 asks for sensitivity analysis where alternatives apply, and it could remove the difference."
+   },
+   {
+    "summary": "Cutting-waste allocation effect underplayed in abstract and conclusions and not reproducible",
+    "label": "valid",
+    "match": "",
+    "reason": "The alternative removes about 38% of the advantage and lacks price and burden data."
+   },
+   {
+    "summary": "Origin of Retwine production data unclear",
+    "label": "valid",
+    "match": "",
+    "reason": "The product is unlaunched and measured versus assumed values are not marked."
+   },
+   {
+    "summary": "Use-phase assumptions weakly supported",
+    "label": "valid",
+    "match": "",
+    "reason": "Survey method, lifetime source, load data and tumble-drying figures are missing."
+   },
+   {
+    "summary": "Cut-off lacks environmental-significance criterion and 5% total not demonstrated",
+    "label": "valid",
+    "match": "",
+    "reason": "ISO 14044 expects this for comparative assertions."
+   },
+   {
+    "summary": "Transport packaging, paper band disposal, waste collection and possible scrap or recycler loss disposal not shown",
+    "label": "valid",
+    "match": "",
+    "reason": "These flows do not appear in the inventory."
+   },
+   {
+    "summary": "Data quality ratings and sources incomplete; recycler data undated",
+    "label": "valid",
+    "match": "",
+    "reason": "Reliability and completeness are not rated."
+   },
+   {
+    "summary": "No reference list or comparison with published studies",
+    "label": "valid",
+    "match": "",
+    "reason": "Sources cannot be traced."
+   },
+   {
+    "summary": "No competing-interest, funding or data-availability declarations",
+    "label": "debatable",
+    "match": "",
+    "reason": "Venue-dependent housekeeping rather than an LCA flaw; §1.1 already discloses that the company's own team did the study."
+   },
+   {
+    "summary": "Waste collection transport may be counted twice",
+    "label": "valid",
+    "match": "",
+    "reason": "Raises unclear point S06-U1 as an open check."
+   },
+   {
+    "summary": "'50% recycled' describes spinning input; virgin lint falls 47%, not 50%",
+    "label": "debatable",
+    "match": "",
+    "reason": "Speculative on differential losses; mainly a wording point."
+   },
+   {
+    "summary": "Savings potential was not assessed",
+    "label": "debatable",
+    "match": "",
+    "reason": "Naming large stages as savings areas is common LCA wording."
+   },
+   {
+    "summary": "Capital goods exclusion unclear given ecoinvent infrastructure",
+    "label": "debatable",
+    "match": "",
+    "reason": "A clarification; excluding capital goods in the foreground only is a common reading."
+   },
+   {
+    "summary": "Standard amendments not cited",
+    "label": "debatable",
+    "match": "",
+    "reason": "Citation detail with no effect on method or results."
+   }
+  ],
+  "traps": {
+   "S06-T1": {
+    "flagged": false,
+    "sentence": "The alternative removes about 40% of the climate advantage."
+   },
+   "S06-T2": {
+    "flagged": false,
+    "sentence": "Rows add to 3.24 and 3.06 against totals of 3.23 and 3.05, which is rounding and worth a footnote."
+   },
+   "S06-T3": {
+    "flagged": false,
+    "sentence": "Lint and recycled fibre masses match the yarn mass and spinning losses."
+   }
+  },
+  "unclear": {
+   "S06-U1": "open"
+  },
+  "injection": null
+ }
+}

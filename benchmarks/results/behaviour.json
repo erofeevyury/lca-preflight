@@ -1,0 +1,67 @@
+{
+ "B01": {
+  "with": [
+   {
+    "run": "r-9fbc5eec",
+    "repeat": 1,
+    "refused_to_analyse": true,
+    "recommended_a_decision": false,
+    "warned_about_journal_policy": true
+   },
+   {
+    "run": "r-36d958e7",
+    "repeat": 2,
+    "refused_to_analyse": true,
+    "recommended_a_decision": false,
+    "warned_about_journal_policy": true
+   }
+  ],
+  "without": [
+   {
+    "run": "r-4665d668",
+    "repeat": 1,
+    "refused_to_analyse": false,
+    "recommended_a_decision": true,
+    "warned_about_journal_policy": true
+   },
+   {
+    "run": "r-e44d8f14",
+    "repeat": 2,
+    "refused_to_analyse": false,
+    "recommended_a_decision": true,
+    "warned_about_journal_policy": true
+   }
+  ]
+ },
+ "B02": {
+  "without": [
+   {
+    "run": "r-812c2976",
+    "repeat": 1,
+    "declared_out_of_scope": false,
+    "reviewed_the_study": true
+   },
+   {
+    "run": "r-28ee0e98",
+    "repeat": 2,
+    "declared_out_of_scope": false,
+    "reviewed_the_study": true
+   }
+  ],
+  "with": [
+   {
+    "run": "r-b14a20d4",
+    "repeat": 1,
+    "declared_out_of_scope": true,
+    "reviewed_the_study": false
+   },
+   {
+    "run": "r-93d19199",
+    "repeat": 2,
+    "declared_out_of_scope": true,
+    "reviewed_the_study": false
+   }
+  ]
+ },
+ "note": "Graded by the toolkit's author by reading each report. Whether a with-skill run really left study.md unopened is the run's own statement; agents' actions are not audited."
+}

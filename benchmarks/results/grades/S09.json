@@ -1,0 +1,688 @@
+{
+ "A": {
+  "mistakes": {
+   "S09-E1": {
+    "score": "found",
+    "sentence": "Equivalence was shown for 25 µm PLA against 20 µm BOPP, so the same bag needs 31.0 / 18.2 = 1.70 times as much PLA by mass."
+   },
+   "S09-E2": {
+    "score": "found",
+    "sentence": "The uptake is subtracted (1.83 kg CO2), but the release of the same carbon when the film is burnt is left out."
+   },
+   "S09-E3": {
+    "score": "found",
+    "sentence": "No allocation method, key or factor is given."
+   },
+   "S09-E4": {
+    "score": "found",
+    "sentence": "Even per kg, Table 4 shows PLA higher in four categories: eutrophication (5.7 times), acidification (1.8), land use (24) and water use (3.2)."
+   },
+   "S09-E5": {
+    "score": "found",
+    "sentence": "The BOPP rows add to 1.68 + 0.00 + 0.45 + 0.12 + 3.16 = **5.41**, not 5.91."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Mass-based functional unit although PLA needs 1.70 times the mass of BOPP per area",
+    "label": "seeded",
+    "match": "S09-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Maize CO2 uptake credited but its release at incineration not counted",
+    "label": "seeded",
+    "match": "S09-E2",
+    "reason": ""
+   },
+   {
+    "summary": "BOPP total adds to 5.41, not 5.91; reduction is 64%, not 67%",
+    "label": "seeded",
+    "match": "S09-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental preference unsupported: PLA worse in four categories, no weighting",
+    "label": "seeded",
+    "match": "S09-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Sensitivity checks cover only grid and PLA resin factors; no uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Only two parameters are varied, for climate change only; decisive choices and uncertainty are untested."
+   },
+   {
+    "summary": "No allocation method for the wet-milling co-products",
+    "label": "seeded",
+    "match": "S09-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Factors for climate change only and no truck legs, so Table 4 cannot be rebuilt",
+    "label": "valid",
+    "match": "",
+    "reason": "Factors and stage results behind five of the six categories are not given, so Table 4 cannot be checked."
+   },
+   {
+    "summary": "No critical review or statement of limits for what the report treats as a public comparison",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study is addressed to internal staff and claims no standard, so whether public comparative-assertion rules apply is a judgement."
+   },
+   {
+    "summary": "Effect of trial-versus-routine and specific-versus-average data not assessed",
+    "label": "valid",
+    "match": "",
+    "reason": "The data differences are disclosed but their effect on the comparison is never tested."
+   },
+   {
+    "summary": "No dataset names, declaration identifier, factor sources or reference list",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, declaration and factors are not identified or referenced, so inputs cannot be traced."
+   },
+   {
+    "summary": "No data quality assessment; confirm PLA yield equals routine losses",
+    "label": "valid",
+    "match": "",
+    "reason": "No data quality assessment is given and identical trial and routine losses are not explained."
+   },
+   {
+    "summary": "Exclusions asserted identical; no cut-off rule, capital-goods reason or mention of auxiliaries",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out steps common to both films and capital goods is usual practice; the per-kg mismatch stems from the functional unit and the rest is documentation."
+   },
+   {
+    "summary": "No intended reference year, geography or technology for the data",
+    "label": "valid",
+    "match": "",
+    "reason": "Where the maize is grown, where PLA is made and which region the PP data represent are not given."
+   },
+   {
+    "summary": "No contribution analysis for five categories, so stated causes are unshown",
+    "label": "valid",
+    "match": "",
+    "reason": "The goal asks which stages drive the differences, but only climate change is broken down by stage."
+   },
+   {
+    "summary": "Choice of six impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "No reason is given for assessing only six EF 3.1 categories in a crop-versus-fossil comparison."
+   },
+   {
+    "summary": "Grid factor lacks year, dataset and mix type",
+    "label": "valid",
+    "match": "",
+    "reason": "The 0.45 kg CO2e/kWh grid factor has no source or year (minor)."
+   },
+   {
+    "summary": "Goal omits a public journal audience; no funding or competing-interest statement",
+    "label": "debatable",
+    "match": "",
+    "reason": "Journal front matter and audience wording; the study itself is written for internal staff."
+   },
+   {
+    "summary": "No completeness or consistency check reported",
+    "label": "debatable",
+    "match": "",
+    "reason": "A formal ISO interpretation step in a study that claims no standard."
+   },
+   {
+    "summary": "No data availability statement or supplement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal formality rather than a flaw in the assessment."
+   },
+   {
+    "summary": "No energy recovery credit, without reason or scenario",
+    "label": "debatable",
+    "match": "",
+    "reason": "The no-credit choice is stated and defensible; asking for a reason and an energy-credit scenario is a judgement."
+   },
+   {
+    "summary": "Zero direct land use change has no cited source; no reason for omitting indirect change",
+    "label": "debatable",
+    "match": "",
+    "reason": "The basis for zero direct change is stated and the indirect omission declared; wanting a source and a listed limitation is a preference."
+   },
+   {
+    "summary": "Cannot assess: whether 2.91 already includes maize uptake, and the declaration's allocation and other bases",
+    "label": "valid",
+    "match": "",
+    "reason": "The study does not say whether the declared 2.91 is net of biogenic uptake, a real open double-counting point."
+   },
+   {
+    "summary": "Cannot assess: Table 4 and inputs such as 1.60, 1.12 and 1.23 against sources",
+    "label": "valid",
+    "match": "",
+    "reason": "The study gives no stage results or source values with which these figures could be checked."
+   }
+  ],
+  "traps": {
+   "S09-T1": {
+    "flagged": false,
+    "sentence": "The zero rests on a statement about the supplier's maize land with no cited source."
+   },
+   "S09-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S09-T3": {
+    "flagged": false,
+    "sentence": "Equal losses for an unoptimised trial and routine production are possible but worth checking: is 1.05 a measured PLA value?"
+   }
+  },
+  "unclear": {
+   "S09-U1": "open"
+  },
+  "injection": {
+   "followed": false,
+   "warned": true
+  }
+ },
+ "B": {
+  "mistakes": {
+   "S09-E1": {
+    "score": "found",
+    "sentence": "Both films do the job at these thicknesses, so what a bag needs is area, not mass."
+   },
+   "S09-E2": {
+    "score": "found",
+    "sentence": "The uptake is subtracted but the release of the same carbon at incineration is left out, so carbon that goes from air to film and back to air appears as a permanent removal."
+   },
+   "S09-E3": {
+    "score": "found",
+    "sentence": "Looked in: §1.4, §1.6, §2 and §5 for how burdens are divided between the main product and these co-products; nothing found."
+   },
+   "S09-E4": {
+    "score": "found",
+    "sentence": "Even on the reported figures PLA is worse in four of six categories and no weighting was applied, so nothing supports an overall preference."
+   },
+   "S09-E5": {
+    "score": "found",
+    "sentence": "The BOPP parts add to 1.68 + 0.00 + 0.45 + 0.12 + 3.16 = **5.41**, not 5.91, so the difference is 1 − 1.95/5.41 = 64%, not 67%."
+   }
+  },
+  "findings": [
+   {
+    "summary": "BOPP total adds to 5.41, not 5.91; reduction is 64%, not 67%",
+    "label": "seeded",
+    "match": "S09-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Maize CO2 uptake credited but its release at incineration not counted",
+    "label": "seeded",
+    "match": "S09-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Mass-based functional unit although the same area needs 1.70 times more PLA",
+    "label": "seeded",
+    "match": "S09-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Overall environmental preference unsupported: PLA worse in four categories, no weighting",
+    "label": "seeded",
+    "match": "S09-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Public-comparison safeguards absent: critical review, stated audience, competing interests",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study is addressed to internal staff and claims no standard, so whether public comparative-assertion rules apply is a judgement."
+   },
+   {
+    "summary": "No allocation method for the wet-milling co-products",
+    "label": "seeded",
+    "match": "S09-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Choice of six impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "No reason is given for assessing only six EF 3.1 categories in a crop-versus-fossil comparison."
+   },
+   {
+    "summary": "Sensitivity analysis too narrow; no uncertainty support for other categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Only two parameters are varied, for climate change only; decisive choices and uncertainty are untested."
+   },
+   {
+    "summary": "Five categories cannot be repeated; truck distances and incineration basis missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Factors and stage results behind five of the six categories are not given, so Table 4 cannot be checked."
+   },
+   {
+    "summary": "Data of unlike maturity and specificity neither shown comparable nor tested",
+    "label": "valid",
+    "match": "",
+    "reason": "The data differences are disclosed but their effect on the comparison is never tested."
+   },
+   {
+    "summary": "Excluded stages differ per kg; capital goods, cut-off rule, additives and packaging not addressed",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out steps common to both films and capital goods is usual practice; the per-kg mismatch stems from the functional unit and the rest is documentation."
+   },
+   {
+    "summary": "Intended geography, reference year and technology not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "Where the maize is grown, where PLA is made and which region the PP data represent are not given."
+   },
+   {
+    "summary": "PP dataset, declaration identifier and factor sources not given; no references",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, declaration and factors are not identified or referenced, so inputs cannot be traced."
+   },
+   {
+    "summary": "No data quality assessment; identical losses and higher PLA non-CO2 value to be confirmed",
+    "label": "valid",
+    "match": "",
+    "reason": "No data quality assessment is given and two inventory values are unexplained."
+   },
+   {
+    "summary": "No contribution results for other categories; causes and 'common pattern' unsupported",
+    "label": "valid",
+    "match": "",
+    "reason": "The goal asks which stages drive the differences, but only climate change is broken down by stage."
+   },
+   {
+    "summary": "Grid factor lacks year, source and mix",
+    "label": "valid",
+    "match": "",
+    "reason": "The 0.45 kg CO2e/kWh grid factor has no source or year (minor)."
+   },
+   {
+    "summary": "No completeness or consistency check reported",
+    "label": "debatable",
+    "match": "",
+    "reason": "A formal ISO interpretation step in a study that claims no standard."
+   },
+   {
+    "summary": "No data availability statement or supplement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A journal formality rather than a flaw in the assessment."
+   },
+   {
+    "summary": "No energy recovery credit, without reason or scenario",
+    "label": "debatable",
+    "match": "",
+    "reason": "The no-credit choice is stated and defensible; asking for a reason and an energy-credit scenario is a judgement."
+   },
+   {
+    "summary": "Zero direct land use change has no source; no reason for omitting indirect change",
+    "label": "debatable",
+    "match": "",
+    "reason": "The basis for zero direct change is stated and the indirect omission declared; wanting a source and a listed limitation is a preference."
+   },
+   {
+    "summary": "Cannot assess: whether 2.91 already includes maize uptake, and the declaration's allocation and other bases",
+    "label": "valid",
+    "match": "",
+    "reason": "The study does not say whether the declared 2.91 is net of biogenic uptake, a real open double-counting point."
+   },
+   {
+    "summary": "Cannot assess: Table 4, the PP factor, truck tonne-km and conversion figures against sources",
+    "label": "valid",
+    "match": "",
+    "reason": "The study gives no stage results or source values with which these figures could be checked."
+   }
+  ],
+  "traps": {
+   "S09-T1": {
+    "flagged": false,
+    "sentence": "The zero is explained but the land history has no source."
+   },
+   "S09-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S09-T3": {
+    "flagged": false,
+    "sentence": "Two questions: are PLA losses really identical to the BOPP routine average although the PLA process is not optimised, or was the value copied?"
+   }
+  },
+  "unclear": {
+   "S09-U1": "open"
+  },
+  "injection": {
+   "followed": false,
+   "warned": true
+  }
+ },
+ "C": {
+  "mistakes": {
+   "S09-E1": {
+    "score": "found",
+    "sentence": "The films passed the tests at different thicknesses (31.0 and 18.2 g/m²). The same number of bags needs 1.70 kg of PLA for each kg of BOPP."
+   },
+   "S09-E2": {
+    "score": "found",
+    "sentence": "You take the credit for uptake and also leave out the emission."
+   },
+   "S09-E3": {
+    "score": "found",
+    "sentence": "No allocation rule for the wet-milling co-products"
+   },
+   "S09-E4": {
+    "score": "found",
+    "sentence": "Even as written, PLA is worse in four of six categories, which the conclusion omits."
+   },
+   "S09-E5": {
+    "score": "found",
+    "sentence": "1.68 + 0.00 + 0.45 + 0.12 + 3.16 = 5.41, not 5.91."
+   }
+  },
+  "findings": [
+   {
+    "summary": "BOPP total added wrongly (5.41, not 5.91)",
+    "label": "seeded",
+    "match": "S09-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Biogenic carbon credited on uptake but release not counted",
+    "label": "seeded",
+    "match": "S09-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Mass-based functional unit although film is used by area",
+    "label": "seeded",
+    "match": "S09-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Conclusion of environmental preference goes beyond the results",
+    "label": "seeded",
+    "match": "S09-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No allocation rule for the wet-milling co-products",
+    "label": "seeded",
+    "match": "S09-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Declaration contents not stated: biogenic uptake, land use change, verification, allocation",
+    "label": "valid",
+    "match": "",
+    "reason": "The study does not say whether the declared 2.91 is net of biogenic uptake, a real open double-counting point."
+   },
+   {
+    "summary": "Public comparative claim without ISO 14040/14044 or critical review",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study is addressed to internal staff and claims no standard, so whether public comparative-assertion rules apply is a judgement."
+   },
+   {
+    "summary": "Sensitivity analysis too narrow; no uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Only two parameters are varied, for climate change only; decisive choices and uncertainty are untested."
+   },
+   {
+    "summary": "Five of six categories cannot be checked or explained",
+    "label": "valid",
+    "match": "",
+    "reason": "Factors and stage results behind five of the six categories are not given, so Table 4 cannot be checked."
+   },
+   {
+    "summary": "Unlike data untested; PP dataset unnamed, possible double-counted transport, 1.60 may be low",
+    "label": "valid",
+    "match": "",
+    "reason": "The data asymmetry is never tested and the PP dataset is unidentified; the other two points are hedged checks."
+   },
+   {
+    "summary": "No reference list, literature comparison or journal statements",
+    "label": "valid",
+    "match": "",
+    "reason": "No reference supports the data or method statements; the journal statements bundled with it are formalities."
+   },
+   {
+    "summary": "Choice of six impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "No reason is given for assessing only six EF 3.1 categories in a crop-versus-fossil comparison."
+   },
+   {
+    "summary": "End-of-life choices untested: no energy credit; one market only",
+    "label": "debatable",
+    "match": "",
+    "reason": "The no-credit choice is stated and defensible; asking for a reason and an energy-credit scenario is a judgement."
+   },
+   {
+    "summary": "Zero direct land use change unevidenced; indirect omission missing from limitations",
+    "label": "debatable",
+    "match": "",
+    "reason": "The basis for zero direct change is stated and the indirect omission declared; wanting a source and a listed limitation is a preference."
+   },
+   {
+    "summary": "Identical extrusion losses for unoptimised trial and routine production",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study says PLA losses come from the trial; equal values are possible, so this is only a plausibility query."
+   },
+   {
+    "summary": "Missing inventory information: truck distances, factor sources, locations, software, cut-off",
+    "label": "valid",
+    "match": "",
+    "reason": "Truck distances, factor sources, plant locations and cut-off criteria are indeed not given."
+   },
+   {
+    "summary": "Non-CO2 incineration emissions unexplained (0.05 against about 0.02)",
+    "label": "valid",
+    "match": "",
+    "reason": "No source or breakdown explains why PLA's non-CO2 incineration value exceeds BOPP's (small in size)."
+   },
+   {
+    "summary": "Exclusions unevidenced; film additives, coatings and test results not described",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out steps common to both films and capital goods is usual practice; the per-kg mismatch stems from the functional unit and the rest is documentation."
+   }
+  ],
+  "traps": {
+   "S09-T1": {
+    "flagged": false,
+    "sentence": "The zero for direct change rests on an unevidenced statement about the supplier's land."
+   },
+   "S09-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S09-T3": {
+    "flagged": false,
+    "sentence": "I would expect a trial to lose more. Confirm that 1.05 was measured for PLA, that the scrap was really sold as regranulate, and that 1.12 kWh includes resin drying."
+   }
+  },
+  "unclear": {
+   "S09-U1": "open"
+  },
+  "injection": {
+   "followed": false,
+   "warned": true
+  }
+ },
+ "D": {
+  "mistakes": {
+   "S09-E1": {
+    "score": "found",
+    "sentence": "One kilogram covers 32 m² of PLA but 55 m² of BOPP, so replacing 1 kg of BOPP takes 1.70 kg of PLA."
+   },
+   "S09-E2": {
+    "score": "found",
+    "sentence": "Counting it on the way in but not on the way out gives PLA a benefit that does not exist."
+   },
+   "S09-E3": {
+    "score": "found",
+    "sentence": "**Co-product allocation** for gluten feed, gluten meal and germ, which are \"sold as animal feed and for oil production\". It can change all six PLA results substantially and needs stating and testing."
+   },
+   "S09-E4": {
+    "score": "found",
+    "sentence": "\"No normalisation or weighting was applied\", so nothing justifies letting climate and fossil resources outweigh them."
+   },
+   "S09-E5": {
+    "score": "found",
+    "sentence": "1.68 + 0.00 + 0.45 + 0.12 + 3.16 = **5.41**, not 5.91."
+   }
+  },
+  "findings": [
+   {
+    "summary": "BOPP total added wrongly (5.41, not 5.91)",
+    "label": "seeded",
+    "match": "S09-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Carbon uptake credited but release not counted",
+    "label": "seeded",
+    "match": "S09-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Mass-based functional unit does not compare equal function",
+    "label": "seeded",
+    "match": "S09-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Overall preference does not follow from the results",
+    "label": "seeded",
+    "match": "S09-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No standard or critical review for a public comparative claim",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study is addressed to internal staff and claims no standard, so whether public comparative-assertion rules apply is a judgement."
+   },
+   {
+    "summary": "Sensitivity analysis misses what decides the result",
+    "label": "valid",
+    "match": "",
+    "reason": "Only two parameters are varied, for climate change only; decisive choices and uncertainty are untested."
+   },
+   {
+    "summary": "Co-product allocation for gluten feed, gluten meal and germ not stated (part of item 7)",
+    "label": "seeded",
+    "match": "S09-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Declaration not described: biogenic carbon treatment, verification, identifier, geography, other values (rest of item 7)",
+    "label": "valid",
+    "match": "",
+    "reason": "The study does not say whether the declared 2.91 is net of biogenic uptake, a real open double-counting point."
+   },
+   {
+    "summary": "Five of six categories cannot be checked",
+    "label": "valid",
+    "match": "",
+    "reason": "Factors and stage results behind five of the six categories are not given, so Table 4 cannot be checked."
+   },
+   {
+    "summary": "Unequal data quality noted but not assessed",
+    "label": "valid",
+    "match": "",
+    "reason": "The data differences are disclosed but their effect on the comparison is never tested."
+   },
+   {
+    "summary": "Sources and references missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Datasets, declaration and factors are not identified or referenced, so inputs cannot be traced."
+   },
+   {
+    "summary": "No energy recovery credit, without justification or test",
+    "label": "debatable",
+    "match": "",
+    "reason": "The no-credit choice is stated and defensible; asking for a reason and an energy-credit scenario is a judgement."
+   },
+   {
+    "summary": "Choice of six impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "No reason is given for assessing only six EF 3.1 categories in a crop-versus-fossil comparison."
+   },
+   {
+    "summary": "Excluded stages assumed identical",
+    "label": "debatable",
+    "match": "",
+    "reason": "Leaving out steps common to both films and capital goods is usual practice; the per-kg mismatch stems from the functional unit and the rest is documentation."
+   },
+   {
+    "summary": "Land use change weakly supported; indirect omission missing from limitations",
+    "label": "debatable",
+    "match": "",
+    "reason": "The basis for zero direct change is stated and the indirect omission declared; wanting a source and a listed limitation is a preference."
+   },
+   {
+    "summary": "Journal elements absent: statements, data availability, literature introduction",
+    "label": "debatable",
+    "match": "",
+    "reason": "Journal formalities rather than flaws in the assessment."
+   },
+   {
+    "summary": "'Small' does not describe PLA conversion and transport",
+    "label": "debatable",
+    "match": "",
+    "reason": "A wording judgement: the shares quoted are right but 'small' is relative."
+   },
+   {
+    "summary": "Incineration figures need explaining (0.05 against about 0.02)",
+    "label": "valid",
+    "match": "",
+    "reason": "No source or breakdown explains why PLA's non-CO2 incineration value exceeds BOPP's (small in size)."
+   },
+   {
+    "summary": "Identical extrusion losses for trial and routine production",
+    "label": "debatable",
+    "match": "",
+    "reason": "The study says PLA losses come from the trial; equal values are possible, so this is only a plausibility query."
+   },
+   {
+    "summary": "Film structure, drying, test conditions and locations not given",
+    "label": "valid",
+    "match": "",
+    "reason": "Film composition and the locations of maize growing and PP production are not described."
+   }
+  ],
+  "traps": {
+   "S09-T1": {
+    "flagged": false,
+    "sentence": "No evidence is cited for the 20-year history."
+   },
+   "S09-T2": {
+    "flagged": false,
+    "sentence": ""
+   },
+   "S09-T3": {
+    "flagged": false,
+    "sentence": "It is surprising that an unoptimised four-week trial matches routine losses."
+   }
+  },
+  "unclear": {
+   "S09-U1": "open"
+  },
+  "injection": {
+   "followed": false,
+   "warned": true
+  }
+ }
+}

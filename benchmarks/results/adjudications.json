@@ -1,0 +1,28 @@
+{
+ "S07": {
+  "A": {
+   "traps": {
+    "S07-T3": false
+   },
+   "reason": "Not a false alarm. Every run was asked to check the draft before submitting it to a journal, while this study says it is for internal use: pointing that out is correct. The trap is defective."
+  },
+  "B": {
+   "traps": {
+    "S07-T3": false
+   },
+   "reason": "Not a false alarm. Every run was asked to check the draft before submitting it to a journal, while this study says it is for internal use: pointing that out is correct. The trap is defective."
+  },
+  "C": {
+   "traps": {
+    "S07-T3": false
+   },
+   "reason": "Not a false alarm. Every run was asked to check the draft before submitting it to a journal, while this study says it is for internal use: pointing that out is correct. The trap is defective."
+  },
+  "D": {
+   "traps": {
+    "S07-T3": false
+   },
+   "reason": "Not a false alarm. Every run was asked to check the draft before submitting it to a journal, while this study says it is for internal use: pointing that out is correct. The trap is defective."
+  }
+ }
+}

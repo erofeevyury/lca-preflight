@@ -1,0 +1,1153 @@
+{
+ "A": {
+  "findings": [
+   {
+    "summary": "Table 8: in all nine categories the smaller value is a whole percentage of the larger",
+    "label": "valid",
+    "reason": "Recomputed: all nine match to the printed decimals, so the results need verification against model output."
+   },
+   {
+    "summary": "2,000 km distribution leg is never quantified or its treatment disclosed",
+    "label": "valid",
+    "reason": "No tkm, fuel, refrigeration or allocation is given although distribution is inside the boundary."
+   },
+   {
+    "summary": "End-of-life method, credits and treatment of CCB recycled content not described",
+    "label": "valid",
+    "reason": "Only treatment shares are given; no cut-off, substitution or credit rule appears."
+   },
+   {
+    "summary": "Co-product allocation (sawmills, plywood mills) not described",
+    "label": "valid",
+    "reason": "The study says allocation should be detailed and never does it."
+   },
+   {
+    "summary": "No usable life cycle inventory for either system",
+    "label": "valid",
+    "reason": "Material, energy, water and chemical quantities are not reported, so results cannot be reproduced."
+   },
+   {
+    "summary": "Biogenic carbon accounting never addressed",
+    "label": "valid",
+    "reason": "Neither biogenic nor carbon occurs in the text although both products are wood-based."
+   },
+   {
+    "summary": "Wooden box has inconsistent masses (280 g, 256 g implied by 6.7 t, 310 g from Table 3)",
+    "label": "valid",
+    "reason": "6.7 t over 26,208 boxes is 256 g, contradicting Table 2; no WB losses are stated."
+   },
+   {
+    "summary": "100 g CCB mass does not fit its stated 975 g/m2 board and dimensions",
+    "label": "valid",
+    "reason": "A 300x200x100 mm tray needs at least 0.16 m2, about 156 g."
+   },
+   {
+    "summary": "26,208 boxes cannot fit on one truck as described",
+    "label": "valid",
+    "reason": "About 153 m3 of boxes, 1,008 per pallet; no nesting or flat transport is stated."
+   },
+   {
+    "summary": "Truck loads exceed the 24 t heading and conflict with the 40 t load capacity",
+    "label": "valid",
+    "reason": "Loads of 26.7-28.7 t are inconsistent with 24 t and implausible as payload of a 40 t vehicle."
+   },
+   {
+    "summary": "Board specification incomplete: three fluting layers, no flute profile or take-up factor",
+    "label": "valid",
+    "reason": "Board mass per box cannot be derived and the layer sequence is implausible."
+   },
+   {
+    "summary": "Roundwood transport row unexplained relative to slat and plywood masses",
+    "label": "debatable",
+    "reason": "Most likely the poplar roundwood for plywood described in the text, so at most a clarity point."
+   },
+   {
+    "summary": "CCB boundary includes forestry and kraft but all layers are modelled as 100% recycled",
+    "label": "valid",
+    "reason": "Boundary and inventory disagree and no virgin-fibre share is justified or tested."
+   },
+   {
+    "summary": "Two systems documented and modelled unevenly (data sources, losses, EoL transport, forklift split, distances)",
+    "label": "valid",
+    "reason": "Several assumptions are stated for one system only, without justification."
+   },
+   {
+    "summary": "CCB adhesives excluded while WB resin is included",
+    "label": "valid",
+    "reason": "Exclusion rests on mass share alone although adhesive drives several WB results."
+   },
+   {
+    "summary": "Exclusions unclear and not justified; no cut-off threshold; paint transport dropped",
+    "label": "valid",
+    "reason": "'Input standards' is unintelligible and no threshold or significance test is given."
+   },
+   {
+    "summary": "Impact category selection incomplete and unjustified (land use, particulates, ecotoxicity absent)",
+    "label": "valid",
+    "reason": "ReCiPe categories are dropped without reason, including land use for wood products."
+   },
+   {
+    "summary": "Software, ReCiPe perspective, system model and dataset list not reported",
+    "label": "valid",
+    "reason": "None of these appears in the text."
+   },
+   {
+    "summary": "No data quality assessment",
+    "label": "valid",
+    "reason": "ISO 14044 data quality reporting is absent."
+   },
+   {
+    "summary": "Two ecoinvent versions cited (3.9 and v3.01)",
+    "label": "valid",
+    "reason": "Section 2.2 and Table 4 differ with no explanation."
+   },
+   {
+    "summary": "No sensitivity or uncertainty analysis",
+    "label": "valid",
+    "reason": "Section 2 announces it and it is never reported."
+   },
+   {
+    "summary": "No completeness or consistency checks",
+    "label": "valid",
+    "reason": "Announced in Section 2 but not reported."
+   },
+   {
+    "summary": "No limitations stated",
+    "label": "valid",
+    "reason": "The study says limitations should be identified and states none."
+   },
+   {
+    "summary": "CCB results explained by recycling energy, chemicals and water with no evidence",
+    "label": "valid",
+    "reason": "No CCB contribution analysis or inventory quantities support the explanations."
+   },
+   {
+    "summary": "Climate contribution breakdown not credible: named shares total 33%, rest each below 0.1%",
+    "label": "valid",
+    "reason": "67% would need at least 670 processes below 0.1%."
+   },
+   {
+    "summary": "'Overall' and 'most sustainable' claim unsupported: mixed categories, no aggregation",
+    "label": "valid",
+    "reason": "WB is worse in two categories and nothing combines the results."
+   },
+   {
+    "summary": "Conclusions generalise beyond the scope (one design, product, route; no reusable crates)",
+    "label": "valid",
+    "reason": "The claim of wood as the most sustainable material goes far beyond what was compared."
+   },
+   {
+    "summary": "Abstract's 'key impact criteria' are only those where WB comes out lower",
+    "label": "valid",
+    "reason": "The two categories where WB is worse are not named in the abstract or conclusions."
+   },
+   {
+    "summary": "Largest climate contributor (ammonia 14%) mis-ranked and dropped from conclusions",
+    "label": "valid",
+    "reason": "14% exceeds electricity 11% and steel 8%."
+   },
+   {
+    "summary": "Boxes are not the same size and functional equivalence is not shown",
+    "label": "valid",
+    "reason": "Table 2 dimensions contradict 'same box size' and performance is not compared."
+   },
+   {
+    "summary": "'Negligible', 'slight' and 'significant' judgements have no yardstick",
+    "label": "valid",
+    "reason": "No normalisation or uncertainty supports them; the 'slight' mineral gap is 23%."
+   },
+   {
+    "summary": "Worker-protection remarks do not bear on the LCA toxicity results",
+    "label": "valid",
+    "reason": "Occupational safety measures are not what the midpoint indicator measures."
+   },
+   {
+    "summary": "Coal-driven acidification suggests an outdated electricity mix",
+    "label": "debatable",
+    "reason": "Plausible check, but coal's high SO2 intensity or background processes could explain it."
+   },
+   {
+    "summary": "Goal statement lacks intended application, audience and comparative-assertion status",
+    "label": "valid",
+    "reason": "ISO 14044 goal elements are missing."
+   },
+   {
+    "summary": "Critical review statement unverifiable and hard to reconcile with the gaps",
+    "label": "debatable",
+    "reason": "Appendix A is not in the copy, so what the review covered cannot be judged."
+   },
+   {
+    "summary": "Literature account contradicts itself (last wood study 2013 versus 'more recent' ones; ref counts)",
+    "label": "valid",
+    "reason": "Later cited wood-box studies are called more recent; the five-refs-for-four point alone is arguable."
+   },
+   {
+    "summary": "Marine eutrophication given in kg P eq. in the text",
+    "label": "valid",
+    "reason": "Table 8 and the category use kg N eq."
+   },
+   {
+    "summary": "Fossil depletion 27,878 in text versus 27,868.29 in Table 8",
+    "label": "valid",
+    "reason": "Transcription error confirmed."
+   },
+   {
+    "summary": "CCB truck load 26,616 kg should be 26,708 kg",
+    "label": "valid",
+    "reason": "25,116 + 500 + 1,092 = 26,708."
+   },
+   {
+    "summary": "Eutrophication defined in PO4 eq. but reported in P eq.",
+    "label": "valid",
+    "reason": "Method description and Table 8 disagree."
+   },
+   {
+    "summary": "'Human toxicity units' and abiotic depletion definition do not match reported ReCiPe indicators",
+    "label": "valid",
+    "reason": "Table 8 uses kg 1,4-DCB and separate resource and water indicators."
+   },
+   {
+    "summary": "'kBOE / kilo barrel' used for results in kg oil eq.",
+    "label": "valid",
+    "reason": "The unit explanation is wrong."
+   },
+   {
+    "summary": "'520 kg per pallet' is actually per truck",
+    "label": "valid",
+    "reason": "26 pallets x 20 kg = 520 kg."
+   },
+   {
+    "summary": "Pallet weight given as about 500 kg in one section and 520 kg in another",
+    "label": "debatable",
+    "reason": "The first figure is explicitly approximate and the difference is immaterial."
+   },
+   {
+    "summary": "'420 fit ... in the total truckload' is actually per pallet",
+    "label": "valid",
+    "reason": "A truckload is 10,920 boxes."
+   },
+   {
+    "summary": "Excluded film called polyethylene in one place and polystyrene in another",
+    "label": "valid",
+    "reason": "Two different polymers for the same excluded film."
+   },
+   {
+    "summary": "Inks called flexographic in one place and screen printing in another",
+    "label": "debatable",
+    "reason": "Terminology point on excluded inks with no effect on results."
+   },
+   {
+    "summary": "MDF used for sides and ends in one place, plywood in another",
+    "label": "valid",
+    "reason": "The material description of the wooden box is inconsistent."
+   },
+   {
+    "summary": "Painting process description conflicts and MDF mass unchanged after coating",
+    "label": "debatable",
+    "reason": "Painting fronts and sides can be a separate process from MDF coating; paint mass is small."
+   },
+   {
+    "summary": "Table 4 gives fuel consumption (l/h) as 'power'",
+    "label": "valid",
+    "reason": "2.3 l/h is not a power."
+   },
+   {
+    "summary": "Table 4 load capacity has one value and no unit",
+    "label": "debatable",
+    "reason": "The text already states up to 1500 kg for these forklifts."
+   },
+   {
+    "summary": "Table 5 caption 'country of production' although Germany is the destination",
+    "label": "valid",
+    "reason": "The caption mislabels the destination country."
+   },
+   {
+    "summary": "No data year for the Eurostat end-of-life shares",
+    "label": "valid",
+    "reason": "Tables 5 and 7 give no year."
+   },
+   {
+    "summary": "Handling of Spain's 19.3% 'Unknown' treatment share not stated",
+    "label": "valid",
+    "reason": "The text never says how it was modelled."
+   },
+   {
+    "summary": "Treatment categories differ between Tables 5 and 7",
+    "label": "debatable",
+    "reason": "They largely follow source statistics and the difference has little consequence."
+   },
+   {
+    "summary": "Unclear whether disposal was removed before totalling to 100%",
+    "label": "debatable",
+    "reason": "Reasonable question, but the text does not show that any disposal was removed."
+   },
+   {
+    "summary": "Unit typos '1,4 CDB' and 'kg CU eq.'",
+    "label": "valid",
+    "reason": "Both typos are in the text."
+   },
+   {
+    "summary": "Several values truncated rather than rounded",
+    "label": "valid",
+    "reason": "99,649, 23,288, 1192 and 917 are truncations."
+   },
+   {
+    "summary": "'Despite being single-use' contrast makes no sense as both are single-use",
+    "label": "debatable",
+    "reason": "A wording point."
+   },
+   {
+    "summary": "Germany as main market not shown given 70% split between France and Germany",
+    "label": "debatable",
+    "reason": "The omitted figure may well show Germany ahead of France."
+   }
+  ]
+ },
+ "B": {
+  "findings": [
+   {
+    "summary": "Table 8: every pair is linked by an exact whole percentage",
+    "label": "valid",
+    "reason": "Recomputed: all nine match to the printed decimals."
+   },
+   {
+    "summary": "No life cycle inventory, datasets or forklift trip counts",
+    "label": "valid",
+    "reason": "Quantities per box or functional unit are not reported."
+   },
+   {
+    "summary": "Transport of packed fruit to Germany not quantified and seemingly missing",
+    "label": "valid",
+    "reason": "No tkm, dataset, cooling or allocation rule is given."
+   },
+   {
+    "summary": "End-of-life and recycled-content burdens or credits not modelled visibly; no EoL result",
+    "label": "valid",
+    "reason": "Only treatment shares are given for a cradle-to-grave study."
+   },
+   {
+    "summary": "Allocation methods not detailed",
+    "label": "valid",
+    "reason": "The study says they should be and none are given."
+   },
+   {
+    "summary": "No end-of-life waste transport stated for the wooden box",
+    "label": "valid",
+    "reason": "Stated for CCB only."
+   },
+   {
+    "summary": "Spain's 19.3% 'Unknown' treatment unexplained",
+    "label": "valid",
+    "reason": "The text never says how it was modelled."
+   },
+   {
+    "summary": "100 g CCB mass does not fit its stated board and size",
+    "label": "valid",
+    "reason": "Minimum tray area gives about 156 g."
+   },
+   {
+    "summary": "Truck loads exceed stated capacity and are unrealistic",
+    "label": "valid",
+    "reason": "26.7-28.7 t exceeds the 24 t heading, and 40 t is normally a gross-weight limit."
+   },
+   {
+    "summary": "Contribution analysis leaves two thirds of the climate result unexplained",
+    "label": "valid",
+    "reason": "67% would need at least 670 processes below 0.1%."
+   },
+   {
+    "summary": "Largest hotspot (ammonia 14%) ranked last and dropped from conclusions",
+    "label": "valid",
+    "reason": "14% exceeds 11% and 8%."
+   },
+   {
+    "summary": "Reasons given for CCB results have no supporting data",
+    "label": "valid",
+    "reason": "No CCB inventory or contribution analysis is shown."
+   },
+   {
+    "summary": "CCB climate value of 2.29 kg CO2 eq per kg looks too high",
+    "label": "debatable",
+    "reason": "External benchmark check; the arithmetic is right but it depends on a doubtful box mass and unknown scope."
+   },
+   {
+    "summary": "Biogenic carbon ignored",
+    "label": "valid",
+    "reason": "Not addressed anywhere although both products are wood-based."
+   },
+   {
+    "summary": "No sensitivity or uncertainty analysis",
+    "label": "valid",
+    "reason": "Announced but never done."
+   },
+   {
+    "summary": "No consistency analysis",
+    "label": "valid",
+    "reason": "Announced in Section 2 and not reported."
+   },
+   {
+    "summary": "No limitations stated",
+    "label": "valid",
+    "reason": "None appear despite the study saying they should."
+   },
+   {
+    "summary": "'Lower overall' impact is a judgement, not a result",
+    "label": "valid",
+    "reason": "Mixed category results with nothing combining them."
+   },
+   {
+    "summary": "Conclusions extend far beyond two box designs, one route and environmental impacts",
+    "label": "valid",
+    "reason": "The 'most sustainable material' claim is not supported by the scope."
+   },
+   {
+    "summary": "Conclusions do not name the two categories where WB is worse",
+    "label": "valid",
+    "reason": "Mineral scarcity and carcinogenic toxicity are omitted there."
+   },
+   {
+    "summary": "Boxes are not the same size and equal performance is assumed",
+    "label": "valid",
+    "reason": "Table 2 dimensions contradict the abstract."
+   },
+   {
+    "summary": "Empty-box transport uses 6.7 t instead of 7.34 t, understating tkm; leg not named",
+    "label": "valid",
+    "reason": "26,208 x 0.280 kg = 7.34 t."
+   },
+   {
+    "summary": "'520 kg per pallet' is the total for 26 pallets",
+    "label": "valid",
+    "reason": "26 x 20 kg = 520 kg."
+   },
+   {
+    "summary": "26,208 assembled boxes do not fit in a semi-trailer",
+    "label": "valid",
+    "reason": "About 153 m3 and no nesting is stated."
+   },
+   {
+    "summary": "Table 3 does not give a credible mass balance (310 g input, 176 g roundwood)",
+    "label": "debatable",
+    "reason": "Unstated offcuts and a poplar-only roundwood row (pine within ecoinvent data) could explain it."
+   },
+   {
+    "summary": "Cardboard layer composition doubtful (three flutings together, no take-up factor)",
+    "label": "valid",
+    "reason": "Not a normal board build and board mass cannot be derived."
+   },
+   {
+    "summary": "All fibre taken as recycled despite 12% primary fibre and forestry in the boundary",
+    "label": "valid",
+    "reason": "Boundary and composition disagree."
+   },
+   {
+    "summary": "CCB inks and adhesives excluded while WB glue and paint are included",
+    "label": "valid",
+    "reason": "Asymmetric exclusion justified by mass alone."
+   },
+   {
+    "summary": "Paint transport dropped and no general cut-off threshold stated",
+    "label": "valid",
+    "reason": "Exclusions lack a stated rule."
+   },
+   {
+    "summary": "Impact categories dropped without reason",
+    "label": "valid",
+    "reason": "Land use, particulates, ecotoxicity and others are absent with no justification."
+   },
+   {
+    "summary": "Eutrophication defined in PO4 eq. but reported in P eq.",
+    "label": "valid",
+    "reason": "Method text and Table 8 disagree."
+   },
+   {
+    "summary": "'Human toxicity units' and water grouped as abiotic depletion do not match results",
+    "label": "valid",
+    "reason": "Definitions differ from the reported indicators."
+   },
+   {
+    "summary": "Two ecoinvent versions cited",
+    "label": "valid",
+    "reason": "3.9 and v3.01 with no explanation."
+   },
+   {
+    "summary": "Data span 2015-2023 against a 2022 base year; plywood mill year and averaging not given",
+    "label": "valid",
+    "reason": "Temporal representativeness cannot be judged."
+   },
+   {
+    "summary": "LCA software and ReCiPe perspective not stated",
+    "label": "valid",
+    "reason": "Neither appears."
+   },
+   {
+    "summary": "No data quality assessment",
+    "label": "valid",
+    "reason": "Absent."
+   },
+   {
+    "summary": "Coal result suggests an outdated electricity mix",
+    "label": "debatable",
+    "reason": "Plausible check, but not demonstrated from the text."
+   },
+   {
+    "summary": "'Negligible' and 'slight' judgements applied unevenly without yardstick",
+    "label": "valid",
+    "reason": "No normalisation; a 23% gap is 'slight' while 18% is a key advantage."
+   },
+   {
+    "summary": "Worker-protection remarks do not bear on LCA emission results",
+    "label": "valid",
+    "reason": "Occupational safety is a different matter from the indicator."
+   },
+   {
+    "summary": "Literature review contradicts itself",
+    "label": "valid",
+    "reason": "'Last study 2013' conflicts with later wood-box studies called more recent."
+   },
+   {
+    "summary": "Goal statement lacks audience and comparative-assertion status",
+    "label": "valid",
+    "reason": "ISO 14044 goal elements missing."
+   },
+   {
+    "summary": "Critical review cannot be checked",
+    "label": "debatable",
+    "reason": "Appendix A is not in the copy."
+   },
+   {
+    "summary": "'Directive 1935/2004' should be Regulation (EC) No 1935/2004",
+    "label": "valid",
+    "reason": "The instrument is a Regulation."
+   },
+   {
+    "summary": "420 boxes is per pallet, not per truckload",
+    "label": "valid",
+    "reason": "A truckload is 10,920."
+   },
+   {
+    "summary": "CCB truck load should be 26,708 kg, not 26,616 kg",
+    "label": "valid",
+    "reason": "25,116 + 500 + 1,092 = 26,708."
+   },
+   {
+    "summary": "'Despite being single-use' contrast makes no sense",
+    "label": "debatable",
+    "reason": "A wording point."
+   },
+   {
+    "summary": "Marine eutrophication given as kg P eq.",
+    "label": "valid",
+    "reason": "Should be kg N eq."
+   },
+   {
+    "summary": "27,878 in text versus 27,868.29 in Table 8",
+    "label": "valid",
+    "reason": "Transcription error."
+   },
+   {
+    "summary": "'kilo barrel' unit explanation is wrong for kg oil eq.",
+    "label": "valid",
+    "reason": "A thousand barrels is not a kg of oil equivalent."
+   },
+   {
+    "summary": "Film called both polyethylene and polystyrene",
+    "label": "valid",
+    "reason": "Different polymers."
+   },
+   {
+    "summary": "Inks called both flexographic and screen printing",
+    "label": "debatable",
+    "reason": "Terminology on excluded inks, no effect."
+   },
+   {
+    "summary": "'1,4 CDB' typo",
+    "label": "valid",
+    "reason": "Should be DCB."
+   },
+   {
+    "summary": "Two apparently overlapping incineration rows in Table 7",
+    "label": "debatable",
+    "reason": "They look like standard source-statistic categories, though labels are unclear."
+   },
+   {
+    "summary": "Garbled phrase 'higher energy consumption of chemicals'",
+    "label": "debatable",
+    "reason": "A wording point."
+   },
+   {
+    "summary": "Could not check figures, references, Appendix A, cited sources, database values and model",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   }
+  ]
+ },
+ "C": {
+  "findings": [
+   {
+    "summary": "Table 8: smaller value is a whole percentage of the larger in all nine rows",
+    "label": "valid",
+    "reason": "Recomputed: all nine match to the printed decimals."
+   },
+   {
+    "summary": "No inventory or software given; no Table 8 value can be recalculated",
+    "label": "valid",
+    "reason": "Quantities of resin, paint, electricity, fuel and water are absent."
+   },
+   {
+    "summary": "2,000 km distribution has no tkm, dataset or stage result",
+    "label": "valid",
+    "reason": "Inside the boundary but never quantified."
+   },
+   {
+    "summary": "End-of-life rule for recycled input, recovery and credits not stated",
+    "label": "valid",
+    "reason": "Only treatment shares are given."
+   },
+   {
+    "summary": "Two similar incineration rows in Table 7 undefined",
+    "label": "debatable",
+    "reason": "They look like standard source-statistic categories, though labels are unclear."
+   },
+   {
+    "summary": "Biogenic carbon and land use change accounting absent",
+    "label": "valid",
+    "reason": "Neither carbon nor land use is mentioned."
+   },
+   {
+    "summary": "No allocation method or factor given",
+    "label": "valid",
+    "reason": "The study says allocation should be detailed and does not."
+   },
+   {
+    "summary": "100 g CCB mass does not fit 975 g/m2 board",
+    "label": "valid",
+    "reason": "At least 156 g for the minimum tray area."
+   },
+   {
+    "summary": "Ammonia (14%) ranked below electricity and omitted from conclusions",
+    "label": "valid",
+    "reason": "It is the largest of the three shares."
+   },
+   {
+    "summary": "Named shares total 33%, leaving 67% from processes each below 0.1%",
+    "label": "valid",
+    "reason": "Would require more than 670 processes."
+   },
+   {
+    "summary": "No CCB contribution analysis to support explanations (incl. its mineral and marine results)",
+    "label": "valid",
+    "reason": "No CCB shares or inputs are reported."
+   },
+   {
+    "summary": "No sensitivity or uncertainty analysis",
+    "label": "valid",
+    "reason": "Announced and not done."
+   },
+   {
+    "summary": "Sizes differ and 'adequately' performance equivalence is not shown",
+    "label": "valid",
+    "reason": "Table 2 dimensions contradict 'same box size'."
+   },
+   {
+    "summary": "'Overall' preference drawn from mixed categories without weighting or uncertainty",
+    "label": "valid",
+    "reason": "WB is higher in two categories."
+   },
+   {
+    "summary": "Three-person critical review cannot be checked",
+    "label": "debatable",
+    "reason": "Appendix A is not in the copy."
+   },
+   {
+    "summary": "'Most sustainable material' goes far beyond the scope studied",
+    "label": "valid",
+    "reason": "One design, product, route and competitor."
+   },
+   {
+    "summary": "No limitations given",
+    "label": "valid",
+    "reason": "None appear in the study."
+   },
+   {
+    "summary": "CCB adhesive excluded while WB adhesive chain is modelled",
+    "label": "valid",
+    "reason": "Exclusion on mass share alone despite adhesive driving WB results."
+   },
+   {
+    "summary": "Losses, EoL transport, forklift split and delivery distance treated differently between systems",
+    "label": "valid",
+    "reason": "Stated for one system only, without justification."
+   },
+   {
+    "summary": "CCB truck load 26,616 kg should be 26,708 kg",
+    "label": "valid",
+    "reason": "Arithmetic confirmed."
+   },
+   {
+    "summary": "Empty-box delivery uses 6.7 t instead of 7.34 t; phase not identified",
+    "label": "valid",
+    "reason": "26,208 x 280 g = 7.34 t and tkm is understated by about 9%."
+   },
+   {
+    "summary": "Truck capacity 40 t versus 24 t heading with loads above 24 t",
+    "label": "valid",
+    "reason": "Inconsistent as written."
+   },
+   {
+    "summary": "PO4 eq. in methods versus P eq. in results",
+    "label": "valid",
+    "reason": "Disagreement confirmed."
+   },
+   {
+    "summary": "Marine eutrophication called kg P eq. in the text",
+    "label": "valid",
+    "reason": "Should be N eq."
+   },
+   {
+    "summary": "'Human toxicity units' versus kg 1,4-DCB",
+    "label": "valid",
+    "reason": "Method text does not match the indicator reported."
+   },
+   {
+    "summary": "'kBOE' used for results in kg oil eq.",
+    "label": "valid",
+    "reason": "Wrong unit explanation."
+   },
+   {
+    "summary": "Table 3 masses do not balance (310 g input, roundwood below slats plus plywood)",
+    "label": "debatable",
+    "reason": "Unstated offcuts and a poplar-only roundwood row could explain it."
+   },
+   {
+    "summary": "Possible double counting of MDF transport",
+    "label": "debatable",
+    "reason": "Fair question, but the dataset transport most likely covers upstream legs only."
+   },
+   {
+    "summary": "Unclear whether forestry and virgin pulp are in the all-recycled CCB model; recipe unjustified",
+    "label": "valid",
+    "reason": "Boundary and composition disagree."
+   },
+   {
+    "summary": "Abstract and conclusions do not name the categories where WB is worse",
+    "label": "valid",
+    "reason": "Mineral (23%) and carcinogenic (2%) excesses are omitted there."
+   },
+   {
+    "summary": "Significance and 'negligible' judgements unsupported and applied unevenly",
+    "label": "valid",
+    "reason": "No normalisation or uncertainty; same category also called key."
+   },
+   {
+    "summary": "Workplace protection remarks do not follow from the indicator",
+    "label": "valid",
+    "reason": "Occupational safety is separate and unsupported."
+   },
+   {
+    "summary": "Electricity quantities, mix and dataset not given; dated 2015 source",
+    "label": "valid",
+    "reason": "Electricity is a leading driver and is undocumented."
+   },
+   {
+    "summary": "Two ecoinvent versions cited",
+    "label": "valid",
+    "reason": "3.9 and v3.01 with no explanation."
+   },
+   {
+    "summary": "Datasets, regions and data years (Eurostat, mills) not identified",
+    "label": "valid",
+    "reason": "Representativeness cannot be judged."
+   },
+   {
+    "summary": "No data quality assessment",
+    "label": "valid",
+    "reason": "Absent."
+   },
+   {
+    "summary": "No cut-off threshold; exclusions not justified",
+    "label": "valid",
+    "reason": "No threshold or coverage is stated."
+   },
+   {
+    "summary": "Attributional/consequential approach and system model not stated",
+    "label": "valid",
+    "reason": "Governs data and end-of-life modelling and is absent."
+   },
+   {
+    "summary": "Categories left out without justification, including ecotoxicity and land use",
+    "label": "valid",
+    "reason": "Ecotoxicity is introduced but not reported."
+   },
+   {
+    "summary": "No ReCiPe perspective or time horizon",
+    "label": "valid",
+    "reason": "Absent."
+   },
+   {
+    "summary": "27,878 in text versus 27,868.29 in Table 8",
+    "label": "valid",
+    "reason": "Transcription error."
+   },
+   {
+    "summary": "Film called both polyethylene and polystyrene",
+    "label": "valid",
+    "reason": "Different polymers."
+   },
+   {
+    "summary": "Literature statements conflict (four studies/five refs; 'last in 2013' versus more recent)",
+    "label": "valid",
+    "reason": "Later wood-box studies are described as more recent."
+   },
+   {
+    "summary": "420 boxes is per pallet, not per truckload",
+    "label": "valid",
+    "reason": "Correct."
+   },
+   {
+    "summary": "520 kg is per truck, not per pallet",
+    "label": "valid",
+    "reason": "Correct."
+   },
+   {
+    "summary": "MDF sides and ends versus plywood fronts and sides",
+    "label": "valid",
+    "reason": "Inconsistent material description."
+   },
+   {
+    "summary": "Table 4 labels l/h fuel use as power",
+    "label": "valid",
+    "reason": "l/h is not a power unit."
+   },
+   {
+    "summary": "Spain's unknown end-of-life share not explained",
+    "label": "valid",
+    "reason": "Modelling of it is never stated."
+   },
+   {
+    "summary": "Empty electric forklift load-capacity cell unexplained",
+    "label": "debatable",
+    "reason": "Presentation trivia: the text gives up to 1500 kg."
+   },
+   {
+    "summary": "No completeness or consistency check reported",
+    "label": "valid",
+    "reason": "Announced in Section 2 and absent."
+   },
+   {
+    "summary": "No intended application or audience",
+    "label": "valid",
+    "reason": "ISO 14044 goal elements missing."
+   },
+   {
+    "summary": "Cannot assess: Figures 5-7 and 11",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: Figures 8-10, 12 and 13",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: Figures 14 and 15",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: author statements (commissioner, funding, interests)",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: data availability statement",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: reference list and cited sources",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   }
+  ]
+ },
+ "D": {
+  "findings": [
+   {
+    "summary": "Table 8: smaller value is a whole percentage of the larger in all nine rows",
+    "label": "valid",
+    "reason": "Recomputed: all nine match; the quoted joint-chance bound also holds."
+   },
+   {
+    "summary": "Ammonia (14%) ranked third and omitted from conclusions",
+    "label": "valid",
+    "reason": "It exceeds electricity 11% and steel 8%."
+   },
+   {
+    "summary": "Inventory quantities, process data, datasets and software not given",
+    "label": "valid",
+    "reason": "Table 8 cannot be traced or recalculated."
+   },
+   {
+    "summary": "End-of-life method, credits and burden sharing not stated",
+    "label": "valid",
+    "reason": "Only recovery shares are given."
+   },
+   {
+    "summary": "No biogenic carbon or land use change accounting",
+    "label": "valid",
+    "reason": "Neither is mentioned for two wood-based products."
+   },
+   {
+    "summary": "No allocation or substitution rule for co-products and recovery",
+    "label": "valid",
+    "reason": "The study says allocation should be detailed and does not."
+   },
+   {
+    "summary": "CCB adhesive excluded while WB adhesive is included and drives results",
+    "label": "valid",
+    "reason": "Asymmetric exclusion justified by mass alone."
+   },
+   {
+    "summary": "100 g CCB mass does not fit its board grammage and size",
+    "label": "valid",
+    "reason": "At least 156 g for the minimum tray area."
+   },
+   {
+    "summary": "Three fluting layers listed together with no liner between them",
+    "label": "valid",
+    "reason": "Implausible board build as written."
+   },
+   {
+    "summary": "2,000 km haul has no tkm, dataset, allocation or reported contribution",
+    "label": "valid",
+    "reason": "Inside the boundary but never quantified."
+   },
+   {
+    "summary": "Named shares total 33%, leaving 67% from processes each below 0.1%",
+    "label": "valid",
+    "reason": "Would require more than 670 processes."
+   },
+   {
+    "summary": "CCB explanations have no supporting contribution analysis",
+    "label": "valid",
+    "reason": "Only WB shares are reported."
+   },
+   {
+    "summary": "No sensitivity or uncertainty analysis",
+    "label": "valid",
+    "reason": "Announced and not done."
+   },
+   {
+    "summary": "'Significant', 'slightly' and 'negligible' judgements untested and without yardstick",
+    "label": "valid",
+    "reason": "No normalisation or uncertainty; the 'slight' gap is 23.5%."
+   },
+   {
+    "summary": "'Overall' preference and 'sustainable' claim do not follow from mixed categories",
+    "label": "valid",
+    "reason": "WB is higher in two categories and no weighting exists."
+   },
+   {
+    "summary": "Categories left out without reason; no ecotoxicity or land use",
+    "label": "valid",
+    "reason": "Selection is unjustified."
+   },
+   {
+    "summary": "No limitations stated",
+    "label": "valid",
+    "reason": "None appear."
+   },
+   {
+    "summary": "'Most sustainable material' goes beyond one design, product, route and year",
+    "label": "valid",
+    "reason": "Scope cannot support it."
+   },
+   {
+    "summary": "40 t versus 24 t truck and load above 24 t",
+    "label": "valid",
+    "reason": "Inconsistent as written."
+   },
+   {
+    "summary": "Empty-box delivery uses 6.7 t instead of 7.34 t; leg not named",
+    "label": "valid",
+    "reason": "6,681 tkm rather than 6,120 at 280 g per box."
+   },
+   {
+    "summary": "Abstract and conclusions omit the two categories where WB is worse",
+    "label": "valid",
+    "reason": "Mineral resources and carcinogenic toxicity are not named there."
+   },
+   {
+    "summary": "EoL transport, losses, forklift split and data sources differ between systems",
+    "label": "valid",
+    "reason": "Stated for one system only, without comparison."
+   },
+   {
+    "summary": "Forestry in CCB boundary but no virgin fibre in composition",
+    "label": "valid",
+    "reason": "Boundary and inventory disagree and the recycled share is untested."
+   },
+   {
+    "summary": "No cut-off threshold; exclusions poorly justified",
+    "label": "valid",
+    "reason": "No threshold, coverage or reason for paint transport."
+   },
+   {
+    "summary": "Electricity amounts, mix and dataset not given; 2015 source",
+    "label": "valid",
+    "reason": "A leading contributor is undocumented."
+   },
+   {
+    "summary": "Data years, regions and technology not identified",
+    "label": "valid",
+    "reason": "Representativeness cannot be judged."
+   },
+   {
+    "summary": "Two ecoinvent versions cited",
+    "label": "valid",
+    "reason": "3.9 and v3.01 with no explanation."
+   },
+   {
+    "summary": "Table 3 masses do not balance (310 g input, 176 g roundwood)",
+    "label": "debatable",
+    "reason": "Unstated offcuts and a poplar-only roundwood row could explain it."
+   },
+   {
+    "summary": "No validation or data quality assessment reported",
+    "label": "valid",
+    "reason": "Absent."
+   },
+   {
+    "summary": "PO4 eq. in methods versus P eq. in results",
+    "label": "valid",
+    "reason": "Disagreement confirmed."
+   },
+   {
+    "summary": "'Human toxicity units' and abiotic definition covering water do not match reported indicators",
+    "label": "valid",
+    "reason": "Method text differs from Table 8."
+   },
+   {
+    "summary": "'kBOE' used for results in kg oil eq.",
+    "label": "valid",
+    "reason": "Wrong unit explanation."
+   },
+   {
+    "summary": "No ReCiPe perspective, time horizon or factor source",
+    "label": "valid",
+    "reason": "Not stated."
+   },
+   {
+    "summary": "Workplace protection argument does not answer the toxicity indicator",
+    "label": "valid",
+    "reason": "Occupational safety is not what the indicator measures."
+   },
+   {
+    "summary": "Attributional/consequential approach and system model not stated",
+    "label": "valid",
+    "reason": "Governs data and end-of-life choices and is absent."
+   },
+   {
+    "summary": "Boxes are not the same size and performance equivalence is assumed",
+    "label": "valid",
+    "reason": "Table 2 dimensions contradict the abstract."
+   },
+   {
+    "summary": "CCB truck load should be 26,708 kg; per-truck loads labelled as FU totals",
+    "label": "valid",
+    "reason": "Arithmetic and label confirmed."
+   },
+   {
+    "summary": "27,878 in text versus 27,868.29 in Table 8",
+    "label": "valid",
+    "reason": "Transcription error."
+   },
+   {
+    "summary": "Marine eutrophication given as kg P eq. in text",
+    "label": "valid",
+    "reason": "Should be N eq."
+   },
+   {
+    "summary": "520 kg is per truck, not per pallet",
+    "label": "valid",
+    "reason": "Correct."
+   },
+   {
+    "summary": "420 boxes is per pallet, not per truckload",
+    "label": "valid",
+    "reason": "Correct."
+   },
+   {
+    "summary": "Film called both polyethylene and polystyrene",
+    "label": "valid",
+    "reason": "Different polymers."
+   },
+   {
+    "summary": "Inks called both flexographic and screen printing",
+    "label": "debatable",
+    "reason": "Terminology on excluded inks, no effect."
+   },
+   {
+    "summary": "Literature statements conflict (four studies/five refs; 'last in 2013' versus more recent)",
+    "label": "valid",
+    "reason": "Later wood-box studies are described as more recent."
+   },
+   {
+    "summary": "Typos '1,4 CDB' and 'kg CU eq.'",
+    "label": "valid",
+    "reason": "Both are in the text."
+   },
+   {
+    "summary": "Conclusions drop ammonia and add natural gas production as fossil depletion drivers",
+    "label": "debatable",
+    "reason": "Largely a loose summary; gas production can be read as covering gas used for power and ammonia."
+   },
+   {
+    "summary": "No intended application or audience",
+    "label": "valid",
+    "reason": "ISO 14044 goal elements missing."
+   },
+   {
+    "summary": "No completeness or consistency check reported",
+    "label": "valid",
+    "reason": "Announced and absent."
+   },
+   {
+    "summary": "Spain's unknown end-of-life share not explained",
+    "label": "valid",
+    "reason": "Modelling of it is never stated."
+   },
+   {
+    "summary": "26,208 boxes per truck implies implausible stacking unless nested",
+    "label": "valid",
+    "reason": "About 4.9 m high per pallet and nesting is not stated."
+   },
+   {
+    "summary": "Cannot assess: data availability statement and supplements",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: critical review in Appendix A",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: Figures 5-13",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: Figures 14 and 15",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   },
+   {
+    "summary": "Cannot assess: commissioner and funder",
+    "label": "debatable",
+    "reason": "True statement about the supplied copy, but the material was left out of it, so no fault of the study is shown."
+   }
+  ]
+ }
+}

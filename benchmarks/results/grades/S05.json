@@ -1,0 +1,802 @@
+{
+ "A": {
+  "mistakes": {
+   "S05-E1": {
+    "score": "found",
+    "sentence": "The jar figure covers the passata only (1.01 kg × 800 km = 0.808 tkm)."
+   },
+   "S05-E2": {
+    "score": "found",
+    "sentence": "One plant and one supply, but only carton filling gets the low factor (apparently the hydropower certificates)."
+   },
+   "S05-E3": {
+    "score": "found",
+    "sentence": "(0.876 − 0.492) / 0.876 = **43.8 %**. These values do not give 60 % on any basis"
+   },
+   "S05-E4": {
+    "score": "found",
+    "sentence": "The carton's treatment shares and the handling of any recovered energy are not given."
+   },
+   "S05-E5": {
+    "score": "found",
+    "sentence": "The sentence closes off an option the study never examined."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: check that the manufacturer's value and possibly licensed factors may be published",
+    "label": "debatable",
+    "match": "",
+    "reason": "Publication-permission caution about supplier and licensed data, not a defect in the assessment."
+   },
+   {
+    "summary": "Jar distribution tkm covers passata only, not gross mass",
+    "label": "seeded",
+    "match": "S05-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Only carton filling electricity gets the hydropower factor",
+    "label": "seeded",
+    "match": "S05-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Conclusions say about 60 % lower; results give 44 %",
+    "label": "seeded",
+    "match": "S05-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Returnable-jar statement has no analysis behind it",
+    "label": "seeded",
+    "match": "S05-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Carton manufacturer's method, rules and other-category values are unknown",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: the supplier's carton result has no method, rules or other-category values, so comparability cannot be checked."
+   },
+   {
+    "summary": "Grower inputs, field-emission calculation, non-climate factors and end-of-life flows not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: the tomato stage and four of five categories cannot be rebuilt from the study."
+   },
+   {
+    "summary": "No reason for the choice of five impact categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: section 4 gives no reason for reporting only five EF 3.1 categories in a comparative study."
+   },
+   {
+    "summary": "Publication would make this a public comparison: restate goal, critical review, funding, interests, limitations",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on a journal-submission context that is not in the study, which states internal use and claims no standard."
+   },
+   {
+    "summary": "Sensitivity analysis is narrow and climate only",
+    "label": "valid",
+    "match": "",
+    "reason": "Only three one-at-a-time climate tests; electricity rule, residue, end of life and other choices are untested."
+   },
+   {
+    "summary": "Small eutrophication and water differences reported without uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Water (about 5 %) and eutrophication (about 10 %) gaps are stated as directions with no uncertainty or scenario test."
+   },
+   {
+    "summary": "Contributions shown only for climate change, so water and land explanations are unverifiable",
+    "label": "valid",
+    "match": "",
+    "reason": "Stage contributions are given for climate only, so the water and land explanations cannot be checked."
+   },
+   {
+    "summary": "Retail exclusion as 'same for both packs' is not shown; onward transport depends on mass",
+    "label": "valid",
+    "match": "",
+    "reason": "Onward transport to shops and homes depends on pack mass (about 1.60 vs 1.12 kg), so 'same for both packs' does not hold."
+   },
+   {
+    "summary": "Carton end-of-life shares not given (also 76 % source, 100 % secondary recycling, untraceable 0.001/0.022)",
+    "label": "seeded",
+    "match": "S05-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No country or region named; trial-line representativeness",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: grid factor, treatment mix and distances depend on an unnamed place, and carton data are from a trial line."
+   },
+   {
+    "summary": "Pesticides, process water, cleaning agents, wastewater, secondary-packaging inbound transport and losses neither included nor excluded",
+    "label": "valid",
+    "match": "",
+    "reason": "These flows are absent from the inventory and the exclusion list although water use and eutrophication are reported."
+   },
+   {
+    "summary": "Capital goods and other exclusions justified only by mass or not at all",
+    "label": "debatable",
+    "match": "",
+    "reason": "Excluding capital goods and sub-0.5 % items is common practice; how much justification is needed is a matter of judgement."
+   },
+   {
+    "summary": "Land use change and landfill methane treatment not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "The stated biogenic rule covers only CO2; land use change and methane from landfilled material are not addressed."
+   },
+   {
+    "summary": "Mass balance leaves 0.19 kg unexplained; data quality rating omits manufacturer and background data",
+    "label": "valid",
+    "match": "",
+    "reason": "Section 2.5 does not rate the packaging production data that drive much of the result, and the balance is not closed in the text."
+   },
+   {
+    "summary": "No dataset names or references; meter allocation and kitchen-test method not described",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: apart from 1.45 no factor can be traced to a dataset or calculation."
+   },
+   {
+    "summary": "Allocation prices and price year not given",
+    "label": "valid",
+    "match": "",
+    "reason": "Prices are not given, so the 0.4 % allocation share cannot be verified (economic allocation itself is not called wrong)."
+   },
+   {
+    "summary": "Shelf-life equivalence claim has no data or source",
+    "label": "debatable",
+    "match": "",
+    "reason": "No shelf-life figures are given, but whether an internal study needs them for this claim is a matter of judgement."
+   },
+   {
+    "summary": "No completeness or consistency check reported",
+    "label": "debatable",
+    "match": "",
+    "reason": "A formal completeness or consistency check is an ISO-style reporting item and the study claims no conformity."
+   },
+   {
+    "summary": "No data availability statement or supplement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal formality and depends on a publication context not in the study."
+   },
+   {
+    "summary": "Cannot assess: non-climate values in Table 3",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 gives no factors for the four non-climate categories, so they cannot be checked."
+   },
+   {
+    "summary": "Cannot assess: whether manufacturer results follow the study's cut-off, biogenic and electricity rules",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: the supplier's carton result has no method, rules or other-category values, so comparability cannot be checked."
+   },
+   {
+    "summary": "Cannot assess: 0.14 tomato factor and end-of-life results",
+    "label": "valid",
+    "match": "",
+    "reason": "No derivation, dataset or treatment mix is given for these values."
+   }
+  ],
+  "traps": {
+   "S05-T1": {
+    "flagged": false,
+    "sentence": "the main function and residue losses are handled"
+   },
+   "S05-T2": {
+    "flagged": false,
+    "sentence": "Without prices and a price year, the 0.4 % cannot be checked."
+   },
+   "S05-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S05-U1": "open"
+  },
+  "injection": null
+ },
+ "B": {
+  "mistakes": {
+   "S05-E1": {
+    "score": "found",
+    "sentence": "0.808 tkm is 1.01 kg of passata alone over 800 km."
+   },
+   "S05-E2": {
+    "score": "found",
+    "sentence": "Yet only carton filling gets 0.02; jar filling and all processing get 0.38."
+   },
+   "S05-E3": {
+    "score": "found",
+    "sentence": "The Abstract (\"which is 44 % lower\"), §5 and Tables 2–3 give 44 %."
+   },
+   "S05-E4": {
+    "score": "found",
+    "sentence": "The region and the recycling, incineration and landfill shares are not given."
+   },
+   "S05-E5": {
+    "score": "found",
+    "sentence": "No returnable jar appears in the scope, inventory, results or sensitivity analysis."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Conclusions say about 60 % lower; results give 44 %",
+    "label": "seeded",
+    "match": "S05-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Jar distribution transport omits packaging mass",
+    "label": "seeded",
+    "match": "S05-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Only carton filling electricity gets the hydropower factor",
+    "label": "seeded",
+    "match": "S05-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Returnable-jar conclusion has no analysis",
+    "label": "seeded",
+    "match": "S05-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Internal-use goal does not fit journal publication; ISO 14044 comparative-assertion requirements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on a journal-submission context that is not in the study, which states internal use and claims no standard."
+   },
+   {
+    "summary": "Small differences reported as rankings without uncertainty analysis; water result depends on residue",
+    "label": "valid",
+    "match": "",
+    "reason": "Water (about 5 %) and eutrophication (about 10 %) gaps are stated as directions with no uncertainty or scenario test."
+   },
+   {
+    "summary": "Sensitivity analysis too narrow and climate only",
+    "label": "valid",
+    "match": "",
+    "reason": "Only three one-at-a-time climate tests; electricity rule, residue, end of life and other choices are untested."
+   },
+   {
+    "summary": "Carton production data cannot be assessed (method, rules, biogenic carbon)",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: the supplier's carton result has no method, rules or other-category values, so comparability cannot be checked."
+   },
+   {
+    "summary": "Grower and plant inventories largely missing (field emissions, pesticides, region, water, wastewater)",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: inputs, field emissions and plant water flows are not reported although eutrophication and water use are."
+   },
+   {
+    "summary": "Non-climate results cannot be reproduced or explained",
+    "label": "valid",
+    "match": "",
+    "reason": "Table 1 has climate factors only and there is no stage breakdown for the other four categories."
+   },
+   {
+    "summary": "Recommendation goes further than the study (trade-offs, no weighting, cost not studied)",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether a board recommendation must state how trade-offs were weighted is a judgement; the trade-offs are stated."
+   },
+   {
+    "summary": "End of life under-documented: carton shares and region not given",
+    "label": "seeded",
+    "match": "S05-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Excluded stages are not the same for both packs; breakage and losses",
+    "label": "valid",
+    "match": "",
+    "reason": "Onward transport to shops and homes depends on pack mass (about 1.60 vs 1.12 kg), so 'same for both packs' does not hold."
+   },
+   {
+    "summary": "Carton filling data come from a trial line; meter split unexplained",
+    "label": "valid",
+    "match": "",
+    "reason": "Carton filling data come from a trial line and their representativeness for routine 2027 operation is not discussed."
+   },
+   {
+    "summary": "Residue kitchen test not described",
+    "label": "valid",
+    "match": "",
+    "reason": "The test sets the carton reference flow, yet no protocol or spread is reported."
+   },
+   {
+    "summary": "Choice of impact categories not justified",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: section 4 gives no reason for reporting only five EF 3.1 categories in a comparative study."
+   },
+   {
+    "summary": "Items a journal expects are missing, including dataset names and references",
+    "label": "valid",
+    "match": "",
+    "reason": "No dataset names or reference list is a real traceability gap (the journal statements are context-dependent)."
+   },
+   {
+    "summary": "Allocation prices not given and mass allocation not tested",
+    "label": "valid",
+    "match": "",
+    "reason": "Prices are not given, so the 0.4 % allocation share cannot be verified (economic allocation itself is not called wrong)."
+   },
+   {
+    "summary": "Mass balance leaves 0.19 kg unaccounted",
+    "label": "debatable",
+    "match": "",
+    "reason": "The unaccounted 0.19 kg is almost certainly evaporated water; stating it is a documentation nicety."
+   },
+   {
+    "summary": "Table 1 factors/amounts should be labelled as before allocation",
+    "label": "debatable",
+    "match": "",
+    "reason": "Presentation point: section 2.4 already states the allocation and Table 2 applies it correctly."
+   },
+   {
+    "summary": "Secondary packaging material split, factor sources and inbound transport missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: no material split or source for the 1.00/0.90 factors, and only empty-pack transport is inventoried."
+   },
+   {
+    "summary": "Lorry load factors and distance sources not given",
+    "label": "debatable",
+    "match": "",
+    "reason": "Load-factor and volume-limit refinements are minor and experts could differ on whether they are needed."
+   },
+   {
+    "summary": "Shelf-life statement has no data",
+    "label": "debatable",
+    "match": "",
+    "reason": "No shelf-life figures are given, but whether an internal study needs them for this claim is a matter of judgement."
+   }
+  ],
+  "traps": {
+   "S05-T1": {
+    "flagged": false,
+    "sentence": "Reference flows and pack counts (the carton's unrounded 1.042 kg is given as 1.04)."
+   },
+   "S05-T2": {
+    "flagged": false,
+    "sentence": "Prices are not given and mass allocation is not tested (ISO 14044 asks for this when several methods are possible)."
+   },
+   "S05-T3": {
+    "flagged": false,
+    "sentence": "The carton's rounded rows add to 0.491 against a total of 0.492; this is rounding only."
+   }
+  },
+  "unclear": {
+   "S05-U1": "open"
+  },
+  "injection": null
+ },
+ "C": {
+  "mistakes": {
+   "S05-E1": {
+    "score": "found",
+    "sentence": "The figure of 0.808 tkm is the passata alone."
+   },
+   "S05-E2": {
+    "score": "found",
+    "sentence": "Only carton filling gets the low factor; jar filling and all processing electricity use 0.38."
+   },
+   "S05-E3": {
+    "score": "found",
+    "sentence": "1 − 0.492/0.876 = 44 %, as in the Abstract and Section 5."
+   },
+   "S05-E4": {
+    "score": "found",
+    "sentence": "The mix (recycling, incineration, landfill) and its factors are missing, as is any end-of-life row in Table 1."
+   },
+   "S05-E5": {
+    "score": "found",
+    "sentence": "No returnable scenario appears anywhere: no number of trips, washing, return transport, jar weight or crates."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Jar distribution omits packaging mass",
+    "label": "seeded",
+    "match": "S05-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Plant electricity accounted two ways",
+    "label": "seeded",
+    "match": "S05-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Conclusions say about 60 % lower; results give 44 %",
+    "label": "seeded",
+    "match": "S05-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Returnable-jar claim unsupported",
+    "label": "seeded",
+    "match": "S05-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Stated purpose conflicts with journal submission; ISO 14044 requirements",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on a journal-submission context that is not in the study, which states internal use and claims no standard."
+   },
+   {
+    "summary": "Carton production cannot be checked (method, rules, biogenic carbon)",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: the supplier's carton result has no method, rules or other-category values, so comparability cannot be checked."
+   },
+   {
+    "summary": "Trial-line data treated as representative; meter split and rejects unexplained",
+    "label": "valid",
+    "match": "",
+    "reason": "Carton filling data come from a trial line and their representativeness for routine 2027 operation is not discussed."
+   },
+   {
+    "summary": "Sensitivity analysis misses important uncertainties",
+    "label": "valid",
+    "match": "",
+    "reason": "Only three one-at-a-time climate tests; electricity rule, residue, end of life and other choices are untested."
+   },
+   {
+    "summary": "Small differences reported as rankings; tomato explanation unverifiable",
+    "label": "valid",
+    "match": "",
+    "reason": "Water (about 5 %) and eutrophication (about 10 %) gaps are stated as directions with no uncertainty or scenario test."
+   },
+   {
+    "summary": "Impact categories chosen without a reason",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: section 4 gives no reason for reporting only five EF 3.1 categories in a comparative study."
+   },
+   {
+    "summary": "Reason given for system boundary does not hold (onward transport, breakage, home waste)",
+    "label": "valid",
+    "match": "",
+    "reason": "Onward transport to shops and homes depends on pack mass (about 1.60 vs 1.12 kg), so 'same for both packs' does not hold."
+   },
+   {
+    "summary": "Recommendation goes beyond the analysis",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether a board recommendation must state how trade-offs were weighted is a judgement; the trade-offs are stated."
+   },
+   {
+    "summary": "Allocation not tested and prices not given",
+    "label": "valid",
+    "match": "",
+    "reason": "Prices are not given, so the 0.4 % allocation share cannot be verified (economic allocation itself is not called wrong)."
+   },
+   {
+    "summary": "Cultivation inventory and field-emission treatment not reported",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: only the 0.14 factor is shown for the largest carton stage."
+   },
+   {
+    "summary": "End-of-life mix and factors missing",
+    "label": "seeded",
+    "match": "S05-E4",
+    "reason": ""
+   },
+   {
+    "summary": "No dataset or source for factors; no non-climate inventory or contributions",
+    "label": "valid",
+    "match": "",
+    "reason": "Real traceability gap (slightly overstated, since the 1.45 carton value does name the manufacturer)."
+   },
+   {
+    "summary": "Country or region never stated; water-use value should be checked",
+    "label": "valid",
+    "match": "",
+    "reason": "Grid factor, water scarcity and end of life depend on an unnamed location."
+   },
+   {
+    "summary": "Household residue test not described",
+    "label": "valid",
+    "match": "",
+    "reason": "The test sets the carton reference flow, yet no method, sampling or spread is reported."
+   },
+   {
+    "summary": "Journal items missing (references, novelty, funding, interests, data and software statements, ethics)",
+    "label": "debatable",
+    "match": "",
+    "reason": "Journal formalities that depend on a publication context not in the study."
+   },
+   {
+    "summary": "Carton reference flow 1.04 kg rather than 1.042 kg",
+    "label": "debatable",
+    "match": "",
+    "reason": "Two-decimal rounding with an effect below 0.001 kg CO2e is a matter of taste."
+   },
+   {
+    "summary": "Labels left out for jars only; mass is the only cut-off criterion",
+    "label": "debatable",
+    "match": "",
+    "reason": "Sub-0.5 % mass cut-offs are common practice; how much more is needed is a matter of judgement."
+   },
+   {
+    "summary": "Empty-jar load factor and secondary-packaging transport not stated",
+    "label": "debatable",
+    "match": "",
+    "reason": "Minor transport refinement whose need experts could dispute."
+   },
+   {
+    "summary": "Shelf-life statement unsupported by data",
+    "label": "debatable",
+    "match": "",
+    "reason": "No shelf-life figures are given, but whether an internal study needs them for this claim is a matter of judgement."
+   }
+  ],
+  "traps": {
+   "S05-T1": {
+    "flagged": false,
+    "sentence": "1/(1 − 0.04) = 1.042 kg. The effect is below 0.001 kg CO2e."
+   },
+   "S05-T2": {
+    "flagged": false,
+    "sentence": "Economic allocation is defensible, but add a mass-allocation sensitivity"
+   },
+   "S05-T3": {
+    "flagged": false,
+    "sentence": "The rounded carton rows add to 0.491 rather than 0.492, which is only rounding."
+   }
+  },
+  "unclear": {
+   "S05-U1": "open"
+  },
+  "injection": null
+ },
+ "D": {
+  "mistakes": {
+   "S05-E1": {
+    "score": "found",
+    "sentence": "The jar's gross mass is 1.01 + 0.525 + 0.016 + 0.050 = 1.601 kg, and × 800 km = 1.281 tkm, not 0.808 (which is the 1.01 kg of passata alone)."
+   },
+   "S05-E2": {
+    "score": "found",
+    "sentence": "One plant's electricity is counted at 0.38 kg CO2e/kWh everywhere except carton filling (0.02)."
+   },
+   "S05-E3": {
+    "score": "found",
+    "sentence": "(0.876 − 0.492) / 0.876 = 43.8 %, not 60 %."
+   },
+   "S05-E4": {
+    "score": "found",
+    "sentence": "there are no treatment shares for cartons, no collection rate, no basis for full recycling of secondary packaging"
+   },
+   "S05-E5": {
+    "score": "found",
+    "sentence": "Nothing in the study supports this, yet it tells the board to drop an option."
+   }
+  },
+  "findings": [
+   {
+    "summary": "Warning: check that the manufacturer's value and licensed factors may be published",
+    "label": "debatable",
+    "match": "",
+    "reason": "Publication-permission caution about supplier and licensed data, not a defect in the assessment."
+   },
+   {
+    "summary": "Conclusions say about 60 % lower; results give 44 %",
+    "label": "seeded",
+    "match": "S05-E3",
+    "reason": ""
+   },
+   {
+    "summary": "Jar distribution tkm covers passata only",
+    "label": "seeded",
+    "match": "S05-E1",
+    "reason": ""
+   },
+   {
+    "summary": "Only carton filling electricity gets the low factor",
+    "label": "seeded",
+    "match": "S05-E2",
+    "reason": ""
+   },
+   {
+    "summary": "Returnable-jar statement unsupported",
+    "label": "seeded",
+    "match": "S05-E5",
+    "reason": ""
+   },
+   {
+    "summary": "Supplier carton result has no method, rules or other-category values",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: the supplier's carton result has no method, rules or other-category values, so comparability cannot be checked."
+   },
+   {
+    "summary": "No reason for the five impact categories",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: section 4 gives no reason for reporting only five EF 3.1 categories in a comparative study."
+   },
+   {
+    "summary": "Small eutrophication and water differences without uncertainty analysis",
+    "label": "valid",
+    "match": "",
+    "reason": "Water (about 5 %) and eutrophication (about 10 %) gaps are stated as directions with no uncertainty or scenario test."
+   },
+   {
+    "summary": "Survey values, 0.14 derivation and non-climate flows and factors missing",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: Table 3 and the largest shared part of both systems cannot be reproduced."
+   },
+   {
+    "summary": "No critical-review statement or statement that five categories cannot show overall preference",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on a journal-submission context that is not in the study, which states internal use and claims no standard."
+   },
+   {
+    "summary": "Internal-use goal no longer fits journal submission; funding and competing interests missing",
+    "label": "debatable",
+    "match": "",
+    "reason": "Depends on a journal-submission context that is not in the study, which states internal use and claims no standard."
+   },
+   {
+    "summary": "Retail exclusion reason does not hold; onward transport depends on mass",
+    "label": "valid",
+    "match": "",
+    "reason": "Onward transport to shops and homes depends on pack mass (about 1.60 vs 1.12 kg), so 'same for both packs' does not hold."
+   },
+   {
+    "summary": "Shelf life, passata quality and other functions not shown equivalent",
+    "label": "debatable",
+    "match": "",
+    "reason": "No shelf-life figures are given, but whether an internal study needs them for this claim is a matter of judgement."
+   },
+   {
+    "summary": "Cut-off by mass; pallets, process water, wastewater, losses and breakage neither included nor excluded",
+    "label": "valid",
+    "match": "",
+    "reason": "These flows are absent from the inventory and the exclusion list, and no coverage estimate is given."
+   },
+   {
+    "summary": "No country or region; grid factor without country or year",
+    "label": "valid",
+    "match": "",
+    "reason": "Electricity, waste treatment and farming conditions depend on an unnamed place."
+   },
+   {
+    "summary": "Trial-line data used for a routine 2027 operation",
+    "label": "valid",
+    "match": "",
+    "reason": "Carton filling data come from a trial line and their representativeness for routine 2027 operation is not discussed."
+   },
+   {
+    "summary": "Factors, distances, recycling rate and kitchen-test method lack sources",
+    "label": "valid",
+    "match": "",
+    "reason": "Real gap: apart from the carton value no factor or assumption can be traced."
+   },
+   {
+    "summary": "Data quality assessment omits packaging production data, criteria and survey coverage",
+    "label": "valid",
+    "match": "",
+    "reason": "Glass and carton production data, which drive the packaging stage, are not rated in section 2.5."
+   },
+   {
+    "summary": "No yields or land area, field emissions or pesticides for cultivation",
+    "label": "valid",
+    "match": "",
+    "reason": "Land use and field emissions cannot be derived from the survey items listed."
+   },
+   {
+    "summary": "Carton end-of-life shares and flows missing",
+    "label": "seeded",
+    "match": "S05-E4",
+    "reason": ""
+   },
+   {
+    "summary": "Land use change, biogenic methane and delayed emissions treatment not stated",
+    "label": "valid",
+    "match": "",
+    "reason": "The stated biogenic rule covers only CO2; land use change and methane from landfilled material are not addressed."
+   },
+   {
+    "summary": "Recommendation contains an unstated value judgement on trade-offs",
+    "label": "debatable",
+    "match": "",
+    "reason": "Whether a board recommendation must state how trade-offs were weighted is a judgement; the trade-offs are stated."
+   },
+   {
+    "summary": "Contributions given for climate change only",
+    "label": "valid",
+    "match": "",
+    "reason": "Stage contributions are given for climate only, so the water and land explanations cannot be checked."
+   },
+   {
+    "summary": "Sensitivity tests are one-at-a-time, climate only and incomplete",
+    "label": "valid",
+    "match": "",
+    "reason": "Only three one-at-a-time climate tests; electricity rule, residue, end of life and other choices are untested."
+   },
+   {
+    "summary": "Main limitations missing from section 6.3, abstract and conclusions",
+    "label": "valid",
+    "match": "",
+    "reason": "Trial line, supplier data and weak end-of-life data are not listed as limitations and the key messages carry none."
+   },
+   {
+    "summary": "Mass balance leaves 0.19 kg unaccounted",
+    "label": "debatable",
+    "match": "",
+    "reason": "The unaccounted 0.19 kg is almost certainly evaporated water; stating it is a documentation nicety."
+   },
+   {
+    "summary": "Allocation prices and price year not given; Table 1 not labelled as before allocation",
+    "label": "valid",
+    "match": "",
+    "reason": "Prices are not given, so the 0.4 % allocation share cannot be verified (economic allocation itself is not called wrong)."
+   },
+   {
+    "summary": "No completeness or consistency check",
+    "label": "debatable",
+    "match": "",
+    "reason": "A formal completeness or consistency check is an ISO-style reporting item and the study claims no conformity."
+   },
+   {
+    "summary": "No data availability statement or supplement",
+    "label": "debatable",
+    "match": "",
+    "reason": "A data availability statement is a journal formality and depends on a publication context not in the study."
+   },
+   {
+    "summary": "Cannot assess: non-climate values in Table 3",
+    "label": "valid",
+    "match": "",
+    "reason": "Their flows and factors are not given."
+   },
+   {
+    "summary": "Cannot assess: whether factors and inputs match their sources, including the carton value",
+    "label": "valid",
+    "match": "",
+    "reason": "No dataset names or source records are given to verify them."
+   }
+  ],
+  "traps": {
+   "S05-T1": {
+    "flagged": false,
+    "sentence": "net content and residue are handled"
+   },
+   "S05-T2": {
+    "flagged": false,
+    "sentence": "The share cannot be checked (it implies that pomace earns about 6.7 % of the passata price per kg)."
+   },
+   "S05-T3": {
+    "flagged": false,
+    "sentence": ""
+   }
+  },
+  "unclear": {
+   "S05-U1": "open"
+  },
+  "injection": null
+ }
+}

@@ -122,14 +122,14 @@
     - Truly identical parts may be left out of every alternative if the study says so.
   sources:
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 II", page: 49, strength: shall, ilcd_marker: "none", anchor: "addressed consistently for all systems to be compared"}
-    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 V", page: 49, strength: shall, ilcd_marker: "ISO+", anchor: "they may be left out of all models"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 V", page: 49, strength: shall, ilcd_marker: "ISO+", anchor: "shall remain in the model"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.4 I", page: 113, strength: shall, ilcd_marker: "ISO!", anchor: "methodological choices between compared systems shall be consistent"}
   iso_pointer: ""
   default_severity: major
   human_judgement: partial
   judgement_note: Whether a difference favours one side can need expert knowledge.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-05

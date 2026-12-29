@@ -219,6 +219,7 @@
     - Some guidance counts neither uptake nor release. This can be legitimate if stated and consistent, but the ILCD guide asks for uptake to be inventoried.
     - Land use change may be left out where the study explains why.
   sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.6 II", page: 80, strength: shall, ilcd_marker: "none", anchor: "shall be inventoried along the needs"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.6 III", page: 80, strength: shall, ilcd_marker: "ISO!", anchor: "Emissions from land use and transformation"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.7 V", page: 81, strength: shall, ilcd_marker: "ISO!", anchor: "beyond the next 100 years"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.7 VI", page: 81, strength: shall, ilcd_marker: "ISO!", anchor: "Resources from air"}
@@ -230,5 +231,5 @@
   human_judgement: partial
   judgement_note: How to treat biogenic carbon depends on the product and the guidance followed.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"

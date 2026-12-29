@@ -32,15 +32,17 @@ Applies when: Always
 
 ## SB-02 Exclusions and cut-off rules are stated and justified
 
-Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - List what is left out (processes, flows, capital goods, infrastructure, services, packaging, transport, business travel).
 - Check for a cut-off rule, a reason for each exclusion and the coverage reached.
-- Check that the reasons relate to environmental relevance, not only to mass or to missing data.
+- Check that missing data alone is not the reason for an exclusion. For an ILCD study, check the cut-off relates to overall environmental impact, not only to mass.
 - Compare the process description with the inventory for inputs that silently disappear.
+- Check that waste and waste water are followed through treatment to disposal, or that the study says where it stops and why.
+- For an ILCD comparison, check the cut-off is also met for mass and energy.
 
 **Evidence needed**
 - Quotes of exclusions and the cut-off rule, or where you looked.
@@ -49,12 +51,13 @@ Applies when: Always
 - Capital goods are excluded as negligible with no estimate.
 - A 1% mass cut-off drops a small input with a potentially high impact, such as a catalyst with precious metals.
 - An input named in the process description is not in the inventory.
+- Process waste water leaves the factory and its treatment is neither modelled nor mentioned.
 
 **Legitimate, not a problem**
 - Excluding capital goods or infrastructure can be justified for the goal.
 - A screening estimate showing that an input is minor is a valid reason.
 
-**Sources:** ILCD-PROV 6.6 V (SHALL, p. 35: "foreseen to be excluded from the analysed system"); ILCD-PROV 6.6 VIII (SHALL, p. 36: "shall generally relate to the quantitative degree of coverage"); ILCD-PROV 7.2.3 I (SHALL, p. 56: "Justify and document exclusions")
+**Sources:** ILCD-PROV 6.6 V (SHALL, p. 35: "foreseen to be excluded from the analysed system"); ILCD-PROV 6.6 VIII (SHALL, p. 36: "shall generally relate to the quantitative degree of coverage"); ILCD-PROV 7.2.3 I (SHALL, p. 56: "Justify and document exclusions"); ILCD-PROV 6.10 IV (SHALL, p. 49: "shall also be met for mass and energy"); ILCD-PROV 7.4.4.2 I (SHALL, p. 89: "modelled consistently to the boundary between technosphere and ecosphere")
 
 ## SB-03 Time, place and technology coverage are stated and matched by the data
 
@@ -80,3 +83,27 @@ Applies when: Always
 - Future or laboratory-scale studies are legitimate if labelled as such.
 
 **Sources:** ILCD-PROV 6.8.2 I (SHALL, p. 43: "as good as required technological representativeness"); ILCD-PROV 6.8.3 I (SHALL, p. 45: "as good as required geographical representativeness"); ILCD-PROV 6.8.4 I (SHALL, p. 46: "as good as required time-related representativeness")
+
+## SB-04 Offsets and outside carbon credits are kept out of the results
+
+Default severity: major · judgement: partial (Whether a measure lies outside the system can need judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+
+Applies when: The study mentions offsets, carbon credits, compensation, or carbon neutral or net zero results.
+
+**Check**
+- Find offsets, bought carbon credits and similar measures outside the system, including behind claims such as carbon neutral.
+- Check they are not inside the system boundary, not subtracted in the inventory or results, and not used to support a conclusion.
+
+**Evidence needed**
+- Quotes about the offsets or credits, and the results or claims they affect.
+
+**Typical problems**
+- Bought carbon credits are subtracted from the footprint.
+- A product is called carbon neutral because its maker buys offsets.
+
+**Legitimate, not a problem**
+- Credits for co-products or recovered energy modelled inside the system are not offsets (LI-04, LI-05).
+- A note that offsets were bought is not a problem if no result or conclusion uses them.
+- Green electricity certificates are an electricity modelling choice (LI-06), not offsets.
+
+**Sources:** ILCD-PROV 6.6 VII (SHALL, p. 36: "shall not be integrated into the inventory")

@@ -5,14 +5,14 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## IA-01 Impact categories and methods are named, versioned and fit the goal
 
-Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - List the impact categories, indicators and methods with their versions.
 - Check that they fit the goal and the product's likely main impacts, and that left-out categories are named and justified.
-- If the study is a declared carbon footprint, do not flag other categories as missing. Check that it states it cannot show overall environmental performance.
+- If the study says it covers climate change only, do not flag other categories as missing. Check it says this cannot show overall environmental performance.
 
 **Evidence needed**
 - Method statements, the category list and the reasons for exclusions.
@@ -23,20 +23,21 @@ Applies when: Always
 - Categories with large contributions are dropped with no reason.
 
 **Legitimate, not a problem**
-- A declared carbon footprint study covers climate change only and states that limit.
+- A study that covers climate change only, on purpose, and states that limit.
 - A sector rule may fix the categories; the study should name it.
 
 **Sources:** ILCD-PROV 5.2 II (SHALL, p. 15: "Impact coverage limitations"); ILCD-PROV 6.7 I (SHALL, p. 37: "in accordance with the goal of the study"); ILCD-PROV 6.7 II (SHOULD, p. 37: "All impact categories that are environmentally relevant"); ILCD-PROV 6.7 VII (SHOULD, p. 39: "should be justified as being not relevant"); ILCD-PROV 6.7 XVI (SHALL, p. 42: "LCIA methods to be applied by default"); ILCD-PROV 10.3 IV (SHALL, p. 118: "impact categories and category indicators considered")
 
 ## IA-02 Characterisation factors and the climate metric are stated
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a flow without a factor matters is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - For climate change, find the source of the global warming potentials and the time horizon.
 - Check that changed, added or regionalised factors are listed with their source and reason.
+- For an ILCD study that changes or regionalises factors, check it shows they differ significantly from the generic ones and presents both.
 - Check whether important flows without a factor are reported.
 
 **Evidence needed**

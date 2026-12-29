@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## RC-01 Enough is disclosed to repeat the study
 
-Default severity: moderate · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
@@ -79,7 +79,7 @@ Applies when: Always
 
 ## RC-04 Data and supplements are available as the study says
 
-Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · checked by the maintainer
+Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · draft, not yet checked by the maintainer
 
 Applies when: Always
 
@@ -98,5 +98,30 @@ Applies when: Always
 
 **Legitimate, not a problem**
 - Confidential or licensed data may not be shared; the statement should say so.
+- In a report that is not a journal draft, a missing data availability statement alone is a note at most.
 
 **Sources:** ILCD-PROV 10.3 I (MAY, p. 116: "recommended to enclose the modelled LCI data sets")
+
+## RC-05 A stated critical review can be traced
+
+Default severity: moderate · judgement: partial (Whether a review is required depends on the goal, the audience and the review schemes) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+
+Applies when: The study says it was critically or externally reviewed, or claims ILCD compliance.
+
+**Check**
+- Quote what the study says about critical review.
+- If it says it was reviewed, check the reviewers and their affiliations are named, and the review report and responses are included or located.
+- For an ILCD claim with no word on review, report a note. Whether a review is required depends on the ILCD review schemes, which this toolkit does not check.
+- Do not count journal peer review as a critical review.
+
+**Evidence needed**
+- Quotes of the review statement, or the sections searched.
+
+**Typical problems**
+- The study says external experts reviewed it but names no one and gives no review report.
+- Journal peer review is presented as the critical review.
+
+**Legitimate, not a problem**
+- A study that claims no review and no ILCD compliance need not mention one (for public comparisons see GS-05).
+
+**Sources:** ILCD-PROV 10.3 IV (SHALL, p. 120: "name and affiliation of reviewers"); ILCD-PROV 6.11 I (SHALL, p. 51: "Decide whether a critical review shall be performed")

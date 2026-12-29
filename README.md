@@ -4,7 +4,7 @@ A check you run on your own life cycle assessment (LCA) study before you submit 
 
 > **This is a draft, not a release.**
 >
-> - The 29 rules were drafted with AI and checked by the maintainer.
+> - The 29 rules were drafted with AI and checked by the maintainer. Two of them (GS-04, LI-07) have since had a citation corrected and wait for a re-check.
 > - **ISO 14040 and 14044 requirements are not checked yet.** The two standards will be obtained and included later. For now the rules rest on the ILCD General guide (2010) and, for interpretation, on one article.
 
 **Never use it, or any AI tool, on a manuscript you received for peer review.** See [privacy and confidentiality](docs/privacy_and_confidentiality.md).

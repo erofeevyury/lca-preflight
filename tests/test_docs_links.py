@@ -7,7 +7,7 @@ import pytest
 from conftest import ROOT
 
 LINK = re.compile(r"\]\((?!https?://|mailto:|#)([^)\s]+)\)")
-SKIPPED = {".venv", "venv", "node_modules", "benchmarks"}
+SKIPPED = {".pytest_cache", ".venv", "venv", "node_modules", "benchmarks"}
 
 
 def documents():

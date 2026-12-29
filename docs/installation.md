@@ -43,7 +43,7 @@ python scripts/build.py --check         # generated files match the rules
 
 `python -m build` writes to `dist/`, which also holds the skill ZIP.
 
-Versions used for the last full check (29 December 2026, Linux, Python 3.13): jsonschema 4.26.0, pytest 9.2.0, pytest-cov 7.1.0, ruff 0.17.8, mypy 2.5.0, bandit 1.9.4, pip-audit 2.10.1, build 1.6.1. `pyproject.toml` gives minimum versions; they are not locked.
+Versions used for the last full check (29 December 2026, Linux, Python 3.13): jsonschema 4.26.0, pytest 9.2.0, pytest-cov 7.1.0, ruff 0.17.8, mypy 2.5.0, bandit 1.9.4, pip-audit 2.10.1, build 1.6.1. `pyproject.toml` gives minimum versions; they are not locked. The same checks also pass on Python 3.10.
 
 ## Remove
 

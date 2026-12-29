@@ -28,7 +28,8 @@ class Ruleset:
 
 
 def data_text(name: str) -> str:
-    return resources.files("lca_preflight").joinpath("data", name).read_text(encoding="utf-8")
+    # "/" one part at a time: joinpath() takes a single argument in Python 3.10's type stubs.
+    return (resources.files("lca_preflight") / "data" / name).read_text(encoding="utf-8")
 
 
 def schema() -> dict[str, Any]:

@@ -6,6 +6,8 @@ from lca_preflight import document, report, report_checks, rules, study
 
 ROOT = Path(__file__).resolve().parent.parent
 EXAMPLE = ROOT / "examples" / "01_reusable_cup"
+# A fixed review of the example study, for tests that change its words. The review shown in examples/ may be redone.
+REVIEW = ROOT / "tests" / "fixtures" / "example_review"
 
 
 @pytest.fixture(scope="session")
@@ -15,12 +17,12 @@ def example_study() -> str:
 
 @pytest.fixture(scope="session")
 def example_report_md() -> str:
-    return (EXAMPLE / "report.md").read_text(encoding="utf-8")
+    return (REVIEW / "report.md").read_text(encoding="utf-8")
 
 
 @pytest.fixture(scope="session")
 def example_report_json() -> str:
-    return (EXAMPLE / "report.json").read_text(encoding="utf-8")
+    return (REVIEW / "report.json").read_text(encoding="utf-8")
 
 
 def study_items(text: str):

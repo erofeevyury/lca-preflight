@@ -2,11 +2,28 @@ import json
 
 import pytest
 
-from conftest import report_items
+from conftest import EXAMPLE, report_items
+from lca_preflight import report
 
 
 def problems(items) -> set[str]:
     return {i.check for i in items if i.kind == "problem"}
+
+
+def test_the_review_shown_in_examples_has_no_problem(example_study):
+    for name in ("report.md", "report.json"):
+        items = report_items((EXAMPLE / name).read_text(encoding="utf-8"), example_study, name)
+        assert problems(items) == set(), name
+        assert {i.check for i in items} <= {"severity-differs"}, name
+
+
+def test_both_forms_of_the_shown_review_name_the_same_findings():
+    md, js = (report.parse(n, (EXAMPLE / n).read_text(encoding="utf-8")) for n in ("report.md", "report.json"))
+    assert {f.id: (f.rule_id, f.type, f.severity) for f in md.findings} == {
+        f.id: (f.rule_id, f.type, f.severity) for f in js.findings
+    }
+    assert sorted(md.skipped) == sorted(js.skipped)
+    assert sorted(md.nothing_found) == sorted(js.nothing_found)
 
 
 def test_the_example_report_has_no_problem(example_study, example_report_md, example_report_json):

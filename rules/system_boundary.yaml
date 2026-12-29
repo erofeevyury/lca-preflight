@@ -1,0 +1,101 @@
+# LCA Preflight rules: system boundary.
+# AI-drafted. A rule is released only when its status is maintainer_checked.
+
+- id: SB-01
+  title: The system boundary is stated and consistent across the study
+  category: system_boundary
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote the boundary (for example cradle to gate) and list the included life cycle stages.
+    - Compare the diagram, the text, the inventory tables and the results. The same stages should appear.
+    - Check that no conclusion claims effects for a stage outside the boundary.
+    - For an ILCD study, check there is a system boundary diagram, which the guide requires.
+    - If you cannot see the diagram, mark the diagram comparison 'cannot assess'.
+  required_evidence:
+    - The boundary statement, the diagram or its caption, and the stage lists in inventory and results.
+  example_issues:
+    - The text says cradle to gate; the diagram includes use and end of life.
+    - Results show a transport stage that neither text nor diagram includes.
+    - A cradle-to-gate study claims savings over the product's lifetime.
+  legitimate_exceptions:
+    - Stages may be left out if the study says so and explains why (SB-02).
+    - A diagram may group processes that the text lists.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 II", page: 34, strength: shall, ilcd_marker: "none", anchor: "all relevant life cycle stages and processes"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 IV", page: 35, strength: shall, ilcd_marker: "ISO!", anchor: "schematic system boundary diagram be prepared"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 118, strength: shall, ilcd_marker: "none", anchor: "system boundary, including"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: A diagram may need the author to read it.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: SB-02
+  title: Exclusions and cut-off rules are stated and justified
+  category: system_boundary
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - List what is left out (processes, flows, capital goods, infrastructure, services, packaging, transport, business travel).
+    - Check for a cut-off rule, a reason for each exclusion and the coverage reached.
+    - Check that the reasons relate to environmental relevance, not only to mass or to missing data.
+    - Compare the process description with the inventory for inputs that silently disappear.
+  required_evidence:
+    - Quotes of exclusions and the cut-off rule, or where you looked.
+  example_issues:
+    - Capital goods are excluded as negligible with no estimate.
+    - A 1% mass cut-off drops a small input with a potentially high impact, such as a catalyst with precious metals.
+    - An input named in the process description is not in the inventory.
+  legitimate_exceptions:
+    - Excluding capital goods or infrastructure can be justified for the goal.
+    - A screening estimate showing that an input is minor is a valid reason.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 V", page: 35, strength: shall, ilcd_marker: "ISO+", anchor: "foreseen to be excluded from the analysed system"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.6 VIII", page: 36, strength: shall, ilcd_marker: "ISO!", anchor: "shall generally relate to the quantitative degree of coverage"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.2.3 I", page: 56, strength: shall, ilcd_marker: "ISO+", anchor: "Justify and document exclusions"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Whether an excluded item could matter needs knowledge of the product system.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: SB-03
+  title: Time, place and technology coverage are stated and matched by the data
+  category: system_boundary
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote the intended geography, reference year and technology.
+    - For the main datasets, note their region, year and technology.
+    - Flag mismatches the study does not acknowledge, such as old data, another region or laboratory data presented as industrial.
+  required_evidence:
+    - Quotes of the coverage statements and dataset descriptions.
+  example_issues:
+    - An assessment of current European production relies on a 2005 dataset for its main input with no comment.
+    - Laboratory data are presented as commercial production.
+    - The year a dataset was published is given as the year it represents.
+  legitimate_exceptions:
+    - Older or proxy data are acceptable if their representativeness is discussed or tested.
+    - Future or laboratory-scale studies are legitimate if labelled as such.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.8.2 I", page: 43, strength: shall, ilcd_marker: "none", anchor: "as good as required technological representativeness"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.8.3 I", page: 45, strength: shall, ilcd_marker: "none", anchor: "as good as required geographical representativeness"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.8.4 I", page: 46, strength: shall, ilcd_marker: "none", anchor: "as good as required time-related representativeness"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: required
+  judgement_note: Whether old or foreign data are representative is a judgement.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"

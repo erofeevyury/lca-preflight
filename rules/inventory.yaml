@@ -1,0 +1,234 @@
+# LCA Preflight rules: life cycle inventory.
+# AI-drafted. A rule is released only when its status is maintainer_checked.
+
+- id: LI-01
+  title: Data sources are traceable
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - For foreground data, note how each value was obtained (measured, calculated, estimated or from literature), from whom and for which year.
+    - For background data, find the database, its version and system model, and the datasets used for the main inputs.
+    - List main inputs whose source cannot be traced. If the inventory is in a supplement you do not have, mark it 'cannot assess'.
+  required_evidence:
+    - Quotes of data-source statements, and the supplement if provided.
+  example_issues:
+    - Data are taken from a named database with no version or system model.
+    - Main inventory values cite literature with no references.
+    - Company data are given with no year or number of sites.
+  legitimate_exceptions:
+    - Confidential data may be aggregated or withheld if the study says so.
+    - Dataset names may be listed in a supplement.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.3 I", page: 67, strength: shall, ilcd_marker: "none", anchor: "study-specific unit processes"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.3 II", page: 67, strength: shall, ilcd_marker: "none", anchor: "average or generic LCI data sets is more appropriate"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 119, strength: shall, ilcd_marker: "ISO!", anchor: "references of all publicly accessible data sources"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: none
+  judgement_note: ""
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-02
+  title: Data quality is assessed and the data are plausible
+  category: inventory
+  class: expert_judgement
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Check that data quality (technology, place, time, completeness, precision) is discussed for the main contributors.
+    - Where the data allow, check that inputs and outputs balance in mass and energy and that values have a plausible size.
+    - Raise doubts as questions for the author, not as verdicts.
+  required_evidence:
+    - Data-quality statements, and any balance or yield figures.
+  example_issues:
+    - There is no data-quality discussion although a main input uses a proxy.
+    - Outputs weigh more than inputs and no water or air input is listed.
+    - A reported yield is above 100%.
+  legitimate_exceptions:
+    - A short qualitative discussion can be enough for a screening study.
+    - Balances may not close for good reasons, such as evaporation, if stated.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.9 II", page: 47, strength: should, ilcd_marker: "none", anchor: "general requirements on data and data set quality"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.2.11 I", page: 73, strength: shall, ilcd_marker: "none", anchor: "A validity check of the collected data shall be performed"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.2.11 II", page: 74, strength: may, ilcd_marker: "ISO+", anchor: "Flow amounts are proportionate"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 119, strength: shall, ilcd_marker: "none", anchor: "data quality assessment, and"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: required
+  judgement_note: Judging plausibility needs knowledge of the process.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-03
+  title: Missing data, proxies and estimates are disclosed
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - List flows and processes filled with proxies, estimates or assumptions.
+    - Check that each is named with its basis, and that remaining gaps are stated.
+    - Check that missing values are not silently set to zero. Look for blank cells and unexplained zeros.
+  required_evidence:
+    - Quotes of proxy and assumption statements, and table rows with blanks or zeros.
+  example_issues:
+    - An emission is listed as zero where nothing was measured.
+    - A chemical is modelled with a proxy dataset that is not named.
+    - A process named in the methods has no inventory data and no explanation.
+  legitimate_exceptions:
+    - A true zero is fine if it is evident or explained.
+    - Named proxies are acceptable, and should be tested where they matter.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.2.11 III", page: 74, strength: shall, ilcd_marker: "ISO!", anchor: "Dealing with initially missing data"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.2.11 IV", page: 76, strength: shall, ilcd_marker: "ISO!", anchor: "Document remaining data gaps"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.8 II", page: 91, strength: shall, ilcd_marker: "ISO!", anchor: "No quantitatively relevant product or waste flows"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.8 VI", page: 92, strength: shall, ilcd_marker: "ISO!", anchor: "Remaining data gaps shall be reported"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Whether a proxy is adequate is a judgement (see LI-02).
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-04
+  title: Multifunctional processes are handled openly and consistently
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: A process or the system delivers more than one useful product or function (co-products, by-products, waste treatment with recovery).
+  requirement_for: [ILCD]
+  instructions:
+    - List the multifunctional processes.
+    - For each, quote the method (subdivision, substitution or system expansion, or allocation and its key) and the reason.
+    - Check that similar cases follow the same rule, that allocated shares add up to 100%, and that key values (prices, heating values) are given.
+    - Do not call a method wrong. For an ILCD study in Situation A, check the guide's order (subdivision, then substitution, then allocation) or a stated reason for departing.
+  required_evidence:
+    - The co-product list, method statements and allocation factors.
+  example_issues:
+    - Co-products are named but no method is stated.
+    - Economic allocation is used with no prices or price year.
+    - One process uses mass allocation and a similar one economic allocation, with no reason.
+  legitimate_exceptions:
+    - Several methods can be legitimate if stated, justified and applied consistently.
+    - A second method in a sensitivity analysis is good practice, not an inconsistency.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 29, strength: shall, ilcd_marker: "ISO!", anchor: "Subdivision and virtual subdivision for black box unit processes"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 III", page: 94, strength: shall, ilcd_marker: "ISO!", anchor: "following two-step procedure"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VII", page: 100, strength: shall, ilcd_marker: "none", anchor: "using the same allocation criteria"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VIII", page: 100, strength: shall, ilcd_marker: "none", anchor: "sum of the inventories allocated to all co-products"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: Whether an allocation key reflects a real relationship between co-products is a judgement.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-05
+  title: Recycling and end-of-life modelling is stated and counts no benefit twice
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: The system uses recycled or recovered inputs, or recovers materials or energy.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote the approach for recycled inputs and for recovery at end of life (for example recycled content, a substitution credit, or a formula that shares the benefit).
+    - Check that the same material does not get both a burden-free input and a full recovery credit without a stated rule.
+    - Check that recovery rates, quality losses and the displaced product are given.
+    - For an ILCD study in Situation A, check that the avoided primary production is substituted at end of life, as the guide requires.
+  required_evidence:
+    - Quotes of the approach, rates, quality factors and displaced products.
+  example_issues:
+    - Recycled input is counted burden-free and the same material gets a full end-of-life credit.
+    - A credit is applied with no recycling rate or substitution ratio.
+    - A credit appears in the results but not in the methods.
+  legitimate_exceptions:
+    - Different approaches to recycling are legitimate if stated and applied consistently.
+    - Showing results with and without credits is good practice.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 31, strength: shall, ilcd_marker: "ISO!", anchor: "Recyclability substitution of primary route market mix"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VI", page: 96, strength: shall, ilcd_marker: "ISO!", anchor: "Attributional modelling of reuse, recycling, recovery"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VIII", page: 100, strength: shall, ilcd_marker: "none", anchor: "sum of the inventories allocated to all co-products"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: Spotting double counting across life cycles can need expert knowledge.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-06
+  title: Electricity modelling is stated and consistent
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Electricity is used in the foreground system or is a relevant contributor.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote the electricity mix (country or region, year, grid average or a specific supply) and any certificates, purchase agreements or on-site generation.
+    - Check that alternatives and life cycle stages use consistent assumptions, and that any special supply is explained.
+    - For an ILCD study in Situation A, B or C1, where supply of a type cannot be increased (hydropower in many countries), check that the market mix is used as far as possible, not one supplier's data.
+  required_evidence:
+    - Quotes of the electricity assumptions and datasets.
+  example_issues:
+    - Grid electricity is used with no country or year.
+    - Renewable certificates lower the impact of one alternative only.
+    - The foreground uses a 2015 mix in a study of current production.
+  legitimate_exceptions:
+    - On-site generation or a direct physical supply can be modelled with its own data if described.
+    - Showing results with both grid-average and contract-based electricity is good practice.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.8.2 IV", page: 45, strength: shall, ilcd_marker: "ISO!", anchor: "market consumption mix of the specific function"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.8.3 II", page: 45, strength: shall, ilcd_marker: "ISO!", anchor: "Average market consumption mix data for the background system"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 118, strength: shall, ilcd_marker: "none", anchor: "assumptions about electricity production"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Whether a contract-based supply may be used depends on the framework the study follows.
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-07
+  title: Biogenic carbon, storage and long-term emissions are handled openly
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: The system includes biomass, land use or land use change, carbon stored in products or landfill, or emissions after 100 years.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote how biogenic carbon uptake and release are counted, and whether land use change emissions are included.
+    - Check that any credit for storage or delayed emissions is declared, justified by the goal, and shown with and without the credit.
+    - Check that emissions after 100 years are reported separately where relevant, for example from landfill.
+  required_evidence:
+    - Quotes of the carbon accounting and land use statements.
+  example_issues:
+    - Biogenic uptake is subtracted but the release at end of life is not counted.
+    - A storage credit lowers the result and no result without it is shown.
+    - Land use change is not mentioned for a crop-based product.
+  legitimate_exceptions:
+    - Some guidance counts neither uptake nor release. This can be legitimate if stated and consistent, but the ILCD guide asks for uptake to be inventoried.
+    - Land use change may be left out where the study explains why.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.6 III", page: 80, strength: shall, ilcd_marker: "ISO!", anchor: "Emissions from land use and transformation"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.7 V", page: 81, strength: shall, ilcd_marker: "ISO!", anchor: "beyond the next 100 years"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.7 VI", page: 81, strength: shall, ilcd_marker: "ISO!", anchor: "Resources from air"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.7 VII", page: 82, strength: shall, ilcd_marker: "ISO+", anchor: "explicitly required to meet the specific goal"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "8.2 IV", page: 104, strength: shall, ilcd_marker: "ISO!", anchor: "LCIA results of long-term emissions"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.4 I", page: 113, strength: shall, ilcd_marker: "ISO!", anchor: "results including and excluding carbon storage"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: How to treat biogenic carbon depends on the product and the guidance followed.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"

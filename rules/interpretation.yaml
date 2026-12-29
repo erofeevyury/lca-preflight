@@ -1,0 +1,158 @@
+# LCA Preflight rules: interpretation.
+# AI-drafted. A rule is released only when its status is maintainer_checked.
+
+- id: IN-01
+  title: The main contributors and choices are identified
+  category: interpretation
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Find the contribution analysis. Note which stages, processes and flows drive each main result, and which choices matter.
+    - Check that the discussion and conclusions focus on those drivers.
+  required_evidence:
+    - Contribution tables or figures and the sentences that discuss them.
+  example_issues:
+    - Results are given only as totals.
+    - The discussion stresses packaging although the tables show that it contributes little.
+  legitimate_exceptions:
+    - Contributions may be shown in a figure or in the supplement.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.2 I", page: 108, strength: shall, ilcd_marker: "none", anchor: "Use contribution analysis techniques"}
+    - {document: LAURENT-2020, version: "Journal of Industrial Ecology 24(5), 2020", location: "section 4.4.1", strength: literature}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Finding which choices matter can need scenario work that the check cannot do.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IN-02
+  title: Sensitivity and uncertainty are addressed for what drives the results
+  category: interpretation
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - List the data, assumptions and choices that most influence the results (from IN-01 and the inventory rules).
+    - Check that each is tested (scenario or sensitivity analysis) or its uncertainty is discussed.
+    - Check that the study says what the analysis could not cover, for example uncertainty from model assumptions.
+  required_evidence:
+    - The sensitivity and uncertainty sections, and the list of tested items.
+  example_issues:
+    - An allocation choice drives much of the result and is not tested.
+    - The uncertainty analysis covers background data only, while an uncertain foreground yield is fixed.
+    - Only minor parameters are tested.
+  legitimate_exceptions:
+    - Numeric uncertainty analysis is not always possible. Without comparisons, scenarios and a qualitative discussion can be enough.
+    - A screening study may test key parameters only, if it says so.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.3.3 I", page: 111, strength: shall, ilcd_marker: "none", anchor: "Sensitivity of significant issues"}
+    - {document: LAURENT-2020, version: "Journal of Industrial Ecology 24(5), 2020", location: "sections 3.2 and 4.3", strength: literature}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: required
+  judgement_note: Whether the tested items are the right ones is a judgement.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IN-03
+  title: Differences between alternatives are supported
+  category: interpretation
+  class: framework_specific
+  applies_to: {study_types: [comparison], frameworks: [any]}
+  triggered_when: The study compares two or more products or systems.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote each claim that one alternative is better, worse or equal.
+    - Check that scenarios or uncertainty analysis show the difference holds, ideally with shared parts varied together.
+    - Flag claims of equality made only because a difference is small or untested.
+  required_evidence:
+    - The claims and the analyses behind them.
+  example_issues:
+    - A 3% lower impact is presented as a clear preference, with no uncertainty or scenarios.
+    - Separate uncertainty ranges are compared as if independent, although the alternatives share most background data.
+    - A finding of no clear difference is reported as equality of the products.
+  legitimate_exceptions:
+    - For ILCD, uncertainty calculations may be skipped only if they were already used to set the best and worst cases.
+    - Outside ILCD, large differences that hold across reasonable best and worst cases may not need statistics.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 III", page: 49, strength: shall, ilcd_marker: "none", anchor: "uncertainty and accuracy shall support this analysis"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 XII", page: 51, strength: shall, ilcd_marker: "none", anchor: "reasonably best and reasonably worst"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.4 II", page: 114, strength: shall, ilcd_marker: "ISO!", anchor: "Equality of compared alternatives shall not be stated"}
+    - {document: LAURENT-2020, version: "Journal of Industrial Ecology 24(5), 2020", location: "section 4.3.2", strength: literature}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: required
+  judgement_note: Whether a difference is meaningful depends on uncertainty that the study can and cannot quantify.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IN-04
+  title: Completeness and consistency are checked and reported
+  category: interpretation
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Look for a completeness check (coverage against the cut-off, missing flows, mass or energy balance).
+    - Look for a consistency check (methods, data quality and assumptions across stages and alternatives).
+    - Report if a check is missing, and report inconsistencies that the study does not discuss.
+  required_evidence:
+    - The check statements, or where you looked, and any inconsistency found.
+  example_issues:
+    - Exclusions were made but no coverage is reported.
+    - Alternatives use different method versions, and this is not discussed.
+  legitimate_exceptions:
+    - A journal article may fold these checks into its discussion. Count them when they are clearly there.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.2.1 I", page: 21, strength: shall, ilcd_marker: "none", anchor: "applied in a sufficiently consistent way"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.3.2 I", page: 109, strength: shall, ilcd_marker: "none", anchor: "Evaluate LCI model completeness"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.3.4 I", page: 112, strength: shall, ilcd_marker: "none", anchor: "Data quality sufficiently consistent"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.3.4 II", page: 112, strength: shall, ilcd_marker: "ISO!", anchor: "Method choices consistent"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.3.4 IV", page: 112, strength: shall, ilcd_marker: "none", anchor: "Evaluate relevance of inconsistencies"}
+    - {document: LAURENT-2020, version: "Journal of Industrial Ecology 24(5), 2020", location: "sections 4.1 and 4.2", strength: literature}
+  iso_pointer: ""
+  default_severity: minor
+  human_judgement: partial
+  judgement_note: Whether an implicit check counts is a judgement.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IN-05
+  title: Conclusions stay within the goal, scope and limitations
+  category: interpretation
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - List conclusions and recommendations, including those in the abstract and highlights.
+    - Check that each follows from reported results and stays within the product, place, time and technology studied.
+    - Check that the main limitations appear with the key message, not only in a late section.
+  required_evidence:
+    - Each conclusion, with the result and limitation it depends on.
+  example_issues:
+    - A laboratory-scale study recommends national policy.
+    - A study of climate change only calls the product greener.
+    - A limitation that could reverse the result is missing from the abstract.
+  legitimate_exceptions:
+    - Outlook statements clearly labelled as hypotheses for further work.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.4 I", page: 113, strength: shall, ilcd_marker: "ISO!", anchor: "conclusions in accordance with the goal defined"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.4 II", page: 114, strength: shall, ilcd_marker: "ISO!", anchor: "stated explicitly and clearly in the key message"}
+    - {document: LAURENT-2020, version: "Journal of Industrial Ecology 24(5), 2020", location: "section 4.5", strength: literature}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: required
+  judgement_note: How far results generalise is a scientific judgement.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"

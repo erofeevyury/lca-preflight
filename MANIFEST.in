@@ -1,0 +1,2 @@
+# Keep tests out of the source archive: they need repository files (rules, examples, scripts) that it does not carry.
+prune tests

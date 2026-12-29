@@ -1,0 +1,23 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Yury Erofeev
+
+This licence covers the parts of this repository that are not code: the rules
+(rules/), checklists, the skill and the prompt, the documents (docs/,
+methodology/, README.md and the other top-level documents), the schemas, the
+examples, and the benchmark cases, answer keys, reviews and grades.
+
+You may share and adapt this material for any purpose, including commercially,
+if you give appropriate credit, link to the licence and say what you changed.
+
+Licence summary:  https://creativecommons.org/licenses/by/4.0/
+Full legal code:  https://creativecommons.org/licenses/by/4.0/legalcode
+
+Suggested credit:
+  "LCA Preflight" by Yury Erofeev, CC BY 4.0,
+  https://github.com/erofeevyury/lca-preflight
+
+Third-party material is not covered by this licence. See NOTICE.md.
+
+The code (src/, scripts/, tests/, benchmarks/evaluation_scripts/, .github/) is
+licensed separately under the MIT licence in LICENSE.

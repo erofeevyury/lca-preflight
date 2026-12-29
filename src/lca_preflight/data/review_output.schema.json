@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LCA Preflight review output",
+  "description": "One run of LCA Preflight on one study. There is no score and no accept or reject field, on purpose.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["run", "findings", "rules_without_findings", "rules_skipped", "warnings", "limits", "ai_use_statement"],
+  "properties": {
+    "run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tool_version", "ruleset_version", "ruleset_status", "run_date", "model", "material", "supplement_provided", "permission", "profile"],
+      "properties": {
+        "tool_version": { "type": "string", "minLength": 1 },
+        "ruleset_version": { "type": "string", "minLength": 1 },
+        "ruleset_status": { "enum": ["draft", "released"] },
+        "run_date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+        "model": { "type": "string", "minLength": 1 },
+        "material": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "supplement_provided": { "type": "boolean" },
+        "permission": { "enum": ["own study", "co-authored with consent", "openly licensed"] },
+        "profile": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["study_type", "comparison", "public_claim", "claimed_frameworks"],
+          "properties": {
+            "study_type": { "const": "attributional product LCA" },
+            "comparison": { "type": "boolean" },
+            "public_claim": { "enum": [true, false, "unclear"] },
+            "claimed_frameworks": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "findings": { "type": "array", "items": { "$ref": "#/definitions/finding" } },
+    "rules_without_findings": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/rule_id" } },
+    "rules_skipped": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["rule_id", "reason"],
+        "properties": {
+          "rule_id": { "$ref": "#/definitions/rule_id" },
+          "reason": { "type": "string", "minLength": 5 }
+        }
+      }
+    },
+    "warnings": { "type": "array", "items": { "type": "string" } },
+    "limits": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "ai_use_statement": { "type": "string", "minLength": 20 }
+  },
+  "definitions": {
+    "rule_id": { "type": "string", "pattern": "^(GS|SB|LI|IA|IN|RC)-[0-9]{2}$" },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "rule_id", "related_rules", "category", "type", "severity", "confidence", "section", "evidence", "searched", "framework", "explanation", "recommendation", "source", "human_judgement", "author_decision"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^F-[0-9]{3}$" },
+        "rule_id": { "$ref": "#/definitions/rule_id" },
+        "related_rules": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/rule_id" } },
+        "category": { "enum": ["goal_and_scope", "system_boundary", "inventory", "impact_assessment", "interpretation", "reporting"] },
+        "type": { "enum": ["calculation_error", "framework_nonconformity", "potential_inconsistency", "missing_information", "insufficient_transparency", "methodological_choice", "expert_judgement", "cannot_assess"] },
+        "severity": { "enum": ["major", "moderate", "minor", "note"] },
+        "confidence": { "enum": ["high", "medium", "low"] },
+        "section": { "type": "string", "minLength": 1 },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["quote", "location"],
+            "properties": {
+              "quote": { "type": "string", "minLength": 1 },
+              "location": { "type": "string", "minLength": 1 }
+            }
+          }
+        },
+        "searched": { "type": "array", "items": { "type": "string" } },
+        "framework": { "enum": ["good practice", "ILCD"] },
+        "explanation": { "type": "string", "minLength": 10 },
+        "recommendation": { "type": "string", "minLength": 5 },
+        "source": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["document", "version", "location"],
+          "properties": {
+            "document": { "enum": ["ILCD-PROV", "LAURENT-2020"] },
+            "version": { "type": "string" },
+            "location": { "type": "string", "minLength": 2 }
+          }
+        },
+        "human_judgement": { "type": "boolean" },
+        "author_decision": { "enum": ["open", "accepted", "rejected", "unsure"] }
+      },
+      "anyOf": [
+        { "properties": { "evidence": { "minItems": 1 } } },
+        { "properties": { "searched": { "minItems": 1 } } }
+      ],
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "enum": ["methodological_choice", "cannot_assess"] } } },
+          "then": { "properties": { "severity": { "const": "note" } } }
+        },
+        {
+          "if": { "properties": { "type": { "enum": ["methodological_choice", "expert_judgement"] } } },
+          "then": { "properties": { "human_judgement": { "const": true } } }
+        },
+        {
+          "if": { "properties": { "confidence": { "const": "low" } } },
+          "then": { "properties": { "human_judgement": { "const": true } } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "framework_nonconformity" } } },
+          "then": { "properties": { "framework": { "const": "ILCD" } } }
+        }
+      ]
+    }
+  }
+}

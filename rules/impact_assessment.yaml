@@ -1,0 +1,135 @@
+# LCA Preflight rules: life cycle impact assessment.
+# AI-drafted. A rule is released only when its status is maintainer_checked.
+
+- id: IA-01
+  title: Impact categories and methods are named, versioned and fit the goal
+  category: impact_assessment
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - List the impact categories, indicators and methods with their versions.
+    - Check that they fit the goal and the product's likely main impacts, and that left-out categories are named and justified.
+    - If the study is a declared carbon footprint, do not flag other categories as missing. Check that it states it cannot show overall environmental performance.
+  required_evidence:
+    - Method statements, the category list and the reasons for exclusions.
+  example_issues:
+    - A method family is named with no version, level (midpoint or endpoint) or perspective.
+    - A fertiliser study reports only climate change and calls the product environmentally better.
+    - Categories with large contributions are dropped with no reason.
+  legitimate_exceptions:
+    - A declared carbon footprint study covers climate change only and states that limit.
+    - A sector rule may fix the categories; the study should name it.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "5.2 II", page: 15, strength: shall, ilcd_marker: "none", anchor: "Impact coverage limitations"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 I", page: 37, strength: shall, ilcd_marker: "ISO!", anchor: "in accordance with the goal of the study"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 II", page: 37, strength: should, ilcd_marker: "none", anchor: "All impact categories that are environmentally relevant"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 VII", page: 39, strength: should, ilcd_marker: "ISO+", anchor: "should be justified as being not relevant"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 XVI", page: 42, strength: shall, ilcd_marker: "ISO!", anchor: "LCIA methods to be applied by default"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 118, strength: shall, ilcd_marker: "none", anchor: "impact categories and category indicators considered"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: Which categories matter for a product needs domain knowledge.
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IA-02
+  title: Characterisation factors and the climate metric are stated
+  category: impact_assessment
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - For climate change, find the source of the global warming potentials and the time horizon.
+    - Check that changed, added or regionalised factors are listed with their source and reason.
+    - Check whether important flows without a factor are reported.
+  required_evidence:
+    - Method statements and any custom factors.
+  example_issues:
+    - Results are in kg CO2-equivalents with no source or time horizon for the factors.
+    - A custom factor for a new emission has no source.
+    - The method does not characterise some emissions in the inventory, and this is not mentioned.
+  legitimate_exceptions:
+    - Older warming potentials may be required by a programme or used to compare with earlier work, if stated.
+    - One statement in the methods can cover the whole study.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 X", page: 39, strength: should, ilcd_marker: "ISO+", anchor: "Missing characterisation factors"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 XI", page: 40, strength: shall, ilcd_marker: "ISO!", anchor: "methods that have been derived from the original"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 118, strength: shall, ilcd_marker: "none", anchor: "characterization factors and methods used"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 118, strength: shall, ilcd_marker: "ISO!", anchor: "modifications of original, default LCIA method"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: none
+  judgement_note: ""
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IA-03
+  title: Normalisation and weighting are disclosed and kept separate
+  category: impact_assessment
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: The study reports normalised, weighted or single-score results.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote the normalisation and weighting sets and their sources.
+    - Check that characterised results are also reported, and that categories are not added without a stated weighting.
+    - Check that conclusions do not rest only on weighted results without saying so. For public comparisons see GS-05.
+  required_evidence:
+    - Statements of the sets used, and results before and after these steps.
+  example_issues:
+    - Only a single score is reported.
+    - A weighting set is named without its source or version.
+    - Normalised values from different categories are added with no weighting stated.
+  legitimate_exceptions:
+    - Single scores can support internal decisions where the characterised results are also shown.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.7 XIII", page: 41, strength: may, ilcd_marker: "none", anchor: "Normalisation and weighting are in addition optional"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "8.3 II", page: 105, strength: shall, ilcd_marker: "none", anchor: "normalised results shall not directly be summed up"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "8.4 III", page: 106, strength: shall, ilcd_marker: "none", anchor: "Weighting shall not be used"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.2 IV", page: 116, strength: shall, ilcd_marker: "ISO!", anchor: "normalised or weighted LCIA results the previous steps"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: none
+  judgement_note: ""
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: IA-04
+  title: Indicator results are not over-read
+  category: impact_assessment
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Check statements that compare or add results from different impact categories.
+    - Check that indicator results are not presented as actual damage, exceeded limits or risk.
+    - Check that endpoint results come with midpoint results.
+  required_evidence:
+    - The sentences and tables concerned.
+  example_issues:
+    - Climate change is called the largest impact by comparing kg CO2-equivalents with kg SO2-equivalents.
+    - Midpoint results are turned into numbers of disease cases.
+    - Percentage changes are averaged across categories.
+  legitimate_exceptions:
+    - Statements across categories that rest on a named normalisation or weighting step.
+    - Relative comparisons within one category.
+    - An endpoint method with no midpoint step can be reported without midpoint results.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "8.2 III", page: 104, strength: shall, ilcd_marker: "none", anchor: "summing up shall not be done across impact categories"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.2 IV", page: 116, strength: shall, ilcd_marker: "ISO!", anchor: "supplemented by midpoint level impact category results"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 119, strength: shall, ilcd_marker: "none", anchor: "LCIA results are relative expressions"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Some statements across categories are defensible if their basis is clear.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"

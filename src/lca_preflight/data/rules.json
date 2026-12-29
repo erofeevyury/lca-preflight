@@ -1,0 +1,793 @@
+{
+ "generated_by": "scripts/build.py. Do not edit.",
+ "ruleset_version": "0.1.0",
+ "ruleset_status": "draft",
+ "status_line": "Ruleset 0.1.0, DRAFT: 29 rules, 0 of them checked by the maintainer. Not validated. Put this line in every report.",
+ "rules": [
+  {
+   "id": "GS-01",
+   "title": "The goal of the study is stated",
+   "category": "goal_and_scope",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "5.2 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "5.2 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "5.2 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "5.2 VI"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "5.2 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "5.3 I"
+    }
+   ]
+  },
+  {
+   "id": "GS-02",
+   "title": "Functional unit and reference flow are stated and used throughout",
+   "category": "goal_and_scope",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.4 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.4 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.4 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.4 IX"
+    }
+   ]
+  },
+  {
+   "id": "GS-03",
+   "title": "Compared alternatives deliver the same function",
+   "category": "goal_and_scope",
+   "default_severity": "major",
+   "human_judgement": "required",
+   "study_types": [
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 VIII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 III"
+    }
+   ]
+  },
+  {
+   "id": "GS-04",
+   "title": "Compared systems are modelled on the same basis",
+   "category": "goal_and_scope",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 V"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 I"
+    }
+   ]
+  },
+  {
+   "id": "GS-05",
+   "title": "Public comparative claims carry the required safeguards",
+   "category": "goal_and_scope",
+   "default_severity": "major",
+   "human_judgement": "required",
+   "study_types": [
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "8.4 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.11 I"
+    }
+   ]
+  },
+  {
+   "id": "GS-06",
+   "title": "The modelling approach is stated and applied consistently",
+   "category": "goal_and_scope",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.3.4 II"
+    }
+   ]
+  },
+  {
+   "id": "SB-01",
+   "title": "The system boundary is stated and consistent across the study",
+   "category": "system_boundary",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.6 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.6 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "SB-02",
+   "title": "Exclusions and cut-off rules are stated and justified",
+   "category": "system_boundary",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.6 V"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.6 VIII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.2.3 I"
+    }
+   ]
+  },
+  {
+   "id": "SB-03",
+   "title": "Time, place and technology coverage are stated and matched by the data",
+   "category": "system_boundary",
+   "default_severity": "moderate",
+   "human_judgement": "required",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.8.2 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.8.3 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.8.4 I"
+    }
+   ]
+  },
+  {
+   "id": "LI-01",
+   "title": "Data sources are traceable",
+   "category": "inventory",
+   "default_severity": "moderate",
+   "human_judgement": "none",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "7.3 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.3 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "LI-02",
+   "title": "Data quality is assessed and the data are plausible",
+   "category": "inventory",
+   "default_severity": "moderate",
+   "human_judgement": "required",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.9 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.2.11 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.2.11 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "LI-03",
+   "title": "Missing data, proxies and estimates are disclosed",
+   "category": "inventory",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.2.11 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.2.11 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.8 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.8 VI"
+    }
+   ]
+  },
+  {
+   "id": "LI-04",
+   "title": "Multifunctional processes are handled openly and consistently",
+   "category": "inventory",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.9.3 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.9.3 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.9.3 VIII"
+    }
+   ]
+  },
+  {
+   "id": "LI-05",
+   "title": "Recycling and end-of-life modelling is stated and counts no benefit twice",
+   "category": "inventory",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.5.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.9.3 VI"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.9.3 VIII"
+    }
+   ]
+  },
+  {
+   "id": "LI-06",
+   "title": "Electricity modelling is stated and consistent",
+   "category": "inventory",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.8.2 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.8.3 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "LI-07",
+   "title": "Biogenic carbon, storage and long-term emissions are handled openly",
+   "category": "inventory",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.3.6 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.3.7 V"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.3.7 VI"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.3.7 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "8.2 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 I"
+    }
+   ]
+  },
+  {
+   "id": "IA-01",
+   "title": "Impact categories and methods are named, versioned and fit the goal",
+   "category": "impact_assessment",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "5.2 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 VII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 XVI"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "IA-02",
+   "title": "Characterisation factors and the climate metric are stated",
+   "category": "impact_assessment",
+   "default_severity": "moderate",
+   "human_judgement": "none",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 X"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 XI"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "IA-03",
+   "title": "Normalisation and weighting are disclosed and kept separate",
+   "category": "impact_assessment",
+   "default_severity": "moderate",
+   "human_judgement": "none",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.7 XIII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "8.3 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "8.4 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.2 IV"
+    }
+   ]
+  },
+  {
+   "id": "IA-04",
+   "title": "Indicator results are not over-read",
+   "category": "impact_assessment",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "8.2 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.2 IV"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 IV"
+    }
+   ]
+  },
+  {
+   "id": "IN-01",
+   "title": "The main contributors and choices are identified",
+   "category": "interpretation",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "9.2 I"
+    },
+    {
+     "document": "LAURENT-2020",
+     "location": "section 4.4.1"
+    }
+   ]
+  },
+  {
+   "id": "IN-02",
+   "title": "Sensitivity and uncertainty are addressed for what drives the results",
+   "category": "interpretation",
+   "default_severity": "moderate",
+   "human_judgement": "required",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "9.3.3 I"
+    },
+    {
+     "document": "LAURENT-2020",
+     "location": "sections 3.2 and 4.3"
+    }
+   ]
+  },
+  {
+   "id": "IN-03",
+   "title": "Differences between alternatives are supported",
+   "category": "interpretation",
+   "default_severity": "major",
+   "human_judgement": "required",
+   "study_types": [
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "6.10 XII"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 II"
+    },
+    {
+     "document": "LAURENT-2020",
+     "location": "section 4.3.2"
+    }
+   ]
+  },
+  {
+   "id": "IN-04",
+   "title": "Completeness and consistency are checked and reported",
+   "category": "interpretation",
+   "default_severity": "minor",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.2.1 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.3.2 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.3.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.3.4 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.3.4 IV"
+    },
+    {
+     "document": "LAURENT-2020",
+     "location": "sections 4.1 and 4.2"
+    }
+   ]
+  },
+  {
+   "id": "IN-05",
+   "title": "Conclusions stay within the goal, scope and limitations",
+   "category": "interpretation",
+   "default_severity": "major",
+   "human_judgement": "required",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 II"
+    },
+    {
+     "document": "LAURENT-2020",
+     "location": "section 4.5"
+    }
+   ]
+  },
+  {
+   "id": "RC-01",
+   "title": "Enough is disclosed to repeat the study",
+   "category": "reporting",
+   "default_severity": "moderate",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "6.2.2 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.2 III"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 V"
+    }
+   ]
+  },
+  {
+   "id": "RC-02",
+   "title": "Numbers, units and bases agree across the study",
+   "category": "reporting",
+   "default_severity": "major",
+   "human_judgement": "none",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "7.4.2.9 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.8 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "7.10 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.2 I"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.2 II"
+    }
+   ]
+  },
+  {
+   "id": "RC-03",
+   "title": "Abstract and conclusions match the reported results",
+   "category": "reporting",
+   "default_severity": "major",
+   "human_judgement": "partial",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "9.4 II"
+    },
+    {
+     "document": "ILCD-PROV",
+     "location": "10.2 I"
+    }
+   ]
+  },
+  {
+   "id": "RC-04",
+   "title": "Data and supplements are available as the study says",
+   "category": "reporting",
+   "default_severity": "minor",
+   "human_judgement": "none",
+   "study_types": [
+    "single_system",
+    "comparison"
+   ],
+   "sources": [
+    {
+     "document": "ILCD-PROV",
+     "location": "10.3 I"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use LCA Preflight, please cite it. It is a draft: say which version and commit you used."
+title: "LCA Preflight"
+type: software
+version: "0.1.0"
+authors:
+  - family-names: "Erofeev"
+    given-names: "Yury"
+    orcid: "https://orcid.org/0000-0002-8568-4258"
+repository-code: "https://github.com/erofeevyury/lca-preflight"
+abstract: >-
+  Draft pre-submission check for life cycle assessment studies: rules, an AI assistant skill,
+  a prompt, a checklist and local automated checks. The rules are not yet checked by a person,
+  and the toolkit has not been independently validated.
+keywords:
+  - "life cycle assessment"
+  - "LCA"
+  - "research reporting"
+  - "reproducibility"
+license:
+  - MIT
+  - CC-BY-4.0

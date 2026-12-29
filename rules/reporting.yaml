@@ -1,0 +1,128 @@
+# LCA Preflight rules: reporting and consistency.
+# AI-drafted. A rule is released only when its status is maintainer_checked.
+
+- id: RC-01
+  title: Enough is disclosed to repeat the study
+  category: reporting
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Check that assumptions, main inputs and outputs per unit process, data sources and calculation steps are given in the text or supplement.
+    - If a cited supplement or repository was not provided, mark it 'cannot assess' and say what is needed.
+    - List steps a reader could not repeat, for example how a transport distance or a yield was derived.
+    - For an ILCD study, check that the full inventory results are included, which the guide requires.
+  required_evidence:
+    - Where the inventory, assumptions and calculations are given, or where you looked.
+  example_issues:
+    - The inventory is shown only as grouped totals.
+    - A statement that data are available on request replaces the inventory.
+    - The calculation of a key flow is not explained.
+  legitimate_exceptions:
+    - Confidential or licensed values may be withheld if the study says so and gives what it can.
+    - Outside ILCD, a journal article need not print full inventory results if foreground data let others repeat the work.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.2.2 I", page: 22, strength: shall, ilcd_marker: "none", anchor: "enable another LCA practitioner to sufficiently reproduce"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.2 III", page: 115, strength: shall, ilcd_marker: "none", anchor: "as good as possible reproducibility"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 I", page: 116, strength: shall, ilcd_marker: "none", anchor: "full LCI results shall be included"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 V", page: 120, strength: should, ilcd_marker: "ISO!", anchor: "list of all assumptions"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Whether missing detail blocks reproduction depends on its weight in the results.
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: RC-02
+  title: Numbers, units and bases agree across the study
+  category: reporting
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Recompute totals and percentages from the reported parts and show the arithmetic.
+    - Compare the same quantity across abstract, text, tables, figures and supplement.
+    - Check units and prefixes (kg and t, g and mg, per-unit bases).
+    - Allow for rounding.
+  required_evidence:
+    - Both conflicting values with their locations, and the calculation.
+  example_issues:
+    - Stage results add to 12.4 but the total says 14.2.
+    - The abstract says a 35% reduction; the tables give 25%.
+    - A table is in g per unit and the text quotes the number as kg.
+  legitimate_exceptions:
+    - Small differences from rounding.
+    - Values read from a figure are approximate.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.2.9 I", page: 72, strength: shall, ilcd_marker: "none", anchor: "Correct scaling to the functional unit(s)"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.8 I", page: 91, strength: shall, ilcd_marker: "none", anchor: "correctly scaled to each other"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.10 I", page: 100, strength: shall, ilcd_marker: "none", anchor: "same calculation procedures"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.2 I", page: 115, strength: shall, ilcd_marker: "none", anchor: "completely and accurately reported"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.2 II", page: 115, strength: shall, ilcd_marker: "none", anchor: "Use SI units"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: none
+  judgement_note: ""
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: RC-03
+  title: Abstract and conclusions match the reported results
+  category: reporting
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: [ILCD]
+  instructions:
+    - Compare claims in the title, highlights, abstract and conclusions with the results.
+    - Check that the direction, size, categories covered and conditions (scenario) match.
+  required_evidence:
+    - Each claim and the result it should match.
+  example_issues:
+    - The abstract says all impacts fall, but toxicity rises in the results.
+    - Conclusions report the best scenario as the main result.
+  legitimate_exceptions:
+    - Abstracts may round and summarise, but direction and conditions must still match.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "9.4 II", page: 114, strength: shall, ilcd_marker: "none", anchor: "avoid misinterpretations"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.2 I", page: 115, strength: shall, ilcd_marker: "none", anchor: "completely and accurately reported without bias"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: partial
+  judgement_note: Deciding whether a summary is fair can need judgement.
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: RC-04
+  title: Data and supplements are available as the study says
+  category: reporting
+  class: good_practice
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: Always.
+  requirement_for: []
+  instructions:
+    - Find the data availability statement and each reference to supplementary material.
+    - If the supplement was provided, check that it holds what the text says it holds.
+    - Note whether the inventory is offered in a reusable form, for example a spreadsheet or a repository with a DOI.
+  required_evidence:
+    - The availability statement and the supplement references.
+  example_issues:
+    - The text cites Table S4, which the supplement does not contain.
+    - There is no data availability statement although the results rest on new primary data.
+    - The inventory is only a picture of a table.
+  legitimate_exceptions:
+    - Confidential or licensed data may not be shared; the statement should say so.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 I", page: 116, strength: may, ilcd_marker: "none", anchor: "recommended to enclose the modelled LCI data sets"}
+  iso_pointer: ""
+  default_severity: minor
+  human_judgement: none
+  judgement_note: ""
+  automation: high
+  status: source_checked
+  last_reviewed: "2026-12-29"

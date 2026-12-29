@@ -59,8 +59,8 @@ Added by the design: `class`, `default_severity`, `iso_pointer`. The format is d
 | Status | Meaning | Rules now |
 |---|---|---|
 | `draft` | Written, sources not checked | 0 |
-| `source_checked` | AI located every cited ILCD passage by page and anchor words, and read it | 0 |
-| `maintainer_checked` | The maintainer read the cited text and agrees | 29 |
+| `source_checked` | AI located every cited ILCD passage by page and anchor words, and read it | 2 |
+| `maintainer_checked` | The maintainer read the cited text and agrees | 27 |
 
 Only `maintainer_checked` rules are released. [Rule authoring guidelines](rule_authoring_guidelines.md) say how to check one.
 

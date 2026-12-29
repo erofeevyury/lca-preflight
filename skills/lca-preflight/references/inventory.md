@@ -157,7 +157,7 @@ Applies when: Electricity is used in the foreground system or is a relevant cont
 
 ## LI-07 Biogenic carbon, storage and long-term emissions are handled openly
 
-Default severity: major · judgement: partial (How to treat biogenic carbon depends on the product and the guidance followed) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (How to treat biogenic carbon depends on the product and the guidance followed) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: The system includes biomass, land use or land use change, carbon stored in products or landfill, or emissions after 100 years.
 
@@ -178,4 +178,4 @@ Applies when: The system includes biomass, land use or land use change, carbon s
 - Some guidance counts neither uptake nor release. This can be legitimate if stated and consistent, but the ILCD guide asks for uptake to be inventoried.
 - Land use change may be left out where the study explains why.
 
-**Sources:** ILCD-PROV 7.4.3.6 III (SHALL, p. 80: "Emissions from land use and transformation"); ILCD-PROV 7.4.3.7 V (SHALL, p. 81: "beyond the next 100 years"); ILCD-PROV 7.4.3.7 VI (SHALL, p. 81: "Resources from air"); ILCD-PROV 7.4.3.7 VII (SHALL, p. 82: "explicitly required to meet the specific goal"); ILCD-PROV 8.2 IV (SHALL, p. 104: "LCIA results of long-term emissions"); ILCD-PROV 9.4 I (SHALL, p. 113: "results including and excluding carbon storage")
+**Sources:** ILCD-PROV 7.4.3.6 II (SHALL, p. 80: "shall be inventoried along the needs"); ILCD-PROV 7.4.3.6 III (SHALL, p. 80: "Emissions from land use and transformation"); ILCD-PROV 7.4.3.7 V (SHALL, p. 81: "beyond the next 100 years"); ILCD-PROV 7.4.3.7 VI (SHALL, p. 81: "Resources from air"); ILCD-PROV 7.4.3.7 VII (SHALL, p. 82: "explicitly required to meet the specific goal"); ILCD-PROV 8.2 IV (SHALL, p. 104: "LCIA results of long-term emissions"); ILCD-PROV 9.4 I (SHALL, p. 113: "results including and excluding carbon storage")

@@ -215,7 +215,7 @@ def checklist(chosen, release, date):
             "ILCD passage was located in the guide, and the maintainer has checked them."
         )
         if unchecked:
-            title = "# LCA Preflight checklist (draft, not yet checked by the maintainer)"
+            title = "# LCA Preflight checklist (draft, some checks not yet checked by the maintainer)"
             status = f"**Status: draft, not a release.** Checks not yet checked by the maintainer: {unchecked}."
     out = [
         title,

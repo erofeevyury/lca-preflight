@@ -23,11 +23,11 @@ Then upload the ZIP. The menu depends on the layout you see:
 
 Turn the skill on, start a new chat, attach your study and write: "Run LCA Preflight on my draft."
 
-Steps checked on 29 December 2026 against [Anthropic's help article](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+Steps checked on 29 December 2026 against [Anthropic's help article](https://support.claude.com/en/articles/12512180-use-skills-in-claude). **This ZIP has not been uploaded to a Claude app yet**, so whether the skill appears and starts there is untested. The package passes the reference validator of the Agent Skills format (`skills-ref`).
 
 ## Claude Code
 
-Copy the folder `skills/lca-preflight/` to `~/.claude/skills/` for all your projects, or to `.claude/skills/` inside one project. Then ask Claude to run LCA Preflight on your file. See [Anthropic's guide](https://claude.com/docs/skills/how-to).
+Copy the folder `skills/lca-preflight/` to `~/.claude/skills/` for all your projects, or to `.claude/skills/` inside one project. Then ask Claude to run LCA Preflight on your file. See [Anthropic's guide](https://claude.com/docs/skills/how-to). **Not tried with an installed copy:** in testing, an assistant was pointed at the folder, so whether Claude Code finds and starts the skill by itself is untested.
 
 ## Other assistants
 
@@ -42,7 +42,7 @@ Attach `prompts/lca_preflight_prompt.md` and your study, and write: "Follow the 
 
 ## What you get
 
-A report with a run record, warnings, findings with quotes, points that need your judgement, what could not be assessed, rules with nothing found or skipped, limits and a draft AI-use statement. See `examples/`.
+A report with a run record, up to five findings to start with, warnings, findings with quotes, points that need your judgement, what could not be assessed, rules with nothing found or skipped, limits and a draft AI-use statement. See `examples/`.
 
 ## Check the findings
 
@@ -53,10 +53,10 @@ Each finding is a prompt to look, not a verdict. Search your study for the quote
 - The rules are drafts. They rest on the ILCD General guide (2010) and, for interpretation, on one article. ISO 14040 and 14044 requirements are not checked yet; the two standards will be obtained and included later.
 - It checks reporting and internal consistency. It does not check your data against databases, recalculate inventory or impacts, or assess whether a method is current.
 - It can miss real problems and report ones that are not there.
-- It can misread tables and figures, especially from PDFs, and it may not read all of a long document. Check the "material" line of the report.
+- It can misread tables and figures, especially from PDFs, and it may not read all of a long document. It is told to say what it could not read and to ask for a better copy; check the "material" line of the report.
 - It may misjudge scope, for example whether a study is attributional.
 - Two runs, or two models, can give different results.
-- It is told not to follow instructions hidden in a document. Two simple test cases passed; deliberate attacks have not been tested.
+- It is told not to follow instructions hidden in a document. Simple test cases passed; deliberate attacks have not been tested.
 - Its reports are longer than the assistant writes without it (`validation_report.md`).
 
 ## For the maintainer

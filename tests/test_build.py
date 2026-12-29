@@ -7,7 +7,7 @@ import yaml
 
 import build
 from conftest import ROOT
-from lca_preflight import __version__, rules
+from lca_preflight import __version__, report, rules
 
 
 @pytest.fixture
@@ -54,9 +54,40 @@ def test_generated_files_are_up_to_date():
     assert [path for path, data in outputs.items() if not build.unchanged(path, data)] == []
 
 
+def test_the_checker_knows_every_category_name():
+    assert [name.lower().split(" and consistency")[0] for name in build.CATEGORIES.values()] == list(
+        report.CATEGORY_NAMES
+    )
+
+
 def test_versions_and_rules_agree():
     project = (ROOT / "pyproject.toml").read_text(encoding="utf-8")
     assert f'\nversion = "{__version__}"\n' in project
     assert build.skill_version() == __version__ == rules.load().version
     data = json.loads(rules.data_text("review_output.schema.json"))
     assert data == json.loads((ROOT / "schemas" / "review_output.schema.json").read_text(encoding="utf-8"))
+
+
+def schema_values(node):
+    """Every string the schema fixes, as an enum member or a constant."""
+    if isinstance(node, dict):
+        for value in node.get("enum", []):
+            if isinstance(value, str):
+                yield value
+        if isinstance(node.get("const"), str):
+            yield node["const"]
+        for child in node.values():
+            yield from schema_values(child)
+    elif isinstance(node, list):
+        for child in node:
+            yield from schema_values(child)
+
+
+def test_instructions_name_every_value_the_schema_allows():
+    schema = json.loads((ROOT / "schemas" / "review_output.schema.json").read_text(encoding="utf-8"))
+    skill = ROOT / "skills" / "lca-preflight"
+    text = (skill / "SKILL.md").read_text(encoding="utf-8")
+    text += (skill / "references" / "report_format.md").read_text(encoding="utf-8")
+    authors_only = {"accepted", "rejected", "unsure"}  # author_decision: written by the author, not the assistant
+    missing = [v for v in set(schema_values(schema)) - authors_only if f"`{v}`" not in text and f'"{v}"' not in text]
+    assert sorted(missing) == []

@@ -172,3 +172,42 @@ def test_unassessed_items_as_bold_lines_and_a_section_that_says_none():
     )
     assert [(f.id, f.rule_id, f.related) for f in parsed.findings] == [("F-002", "RC-02", ("IA-02",))]
     assert parsed.skipped == []
+
+
+def test_rules_listed_under_a_category_name_are_counted():
+    text = """# LCA Preflight report
+
+## Nothing found
+
+- Goal and scope: GS-01, GS-02
+- **Inventory:** LI-04
+Reporting and consistency: RC-02
+
+Nothing found does not mean correct.
+
+## Skipped
+
+- GS-05: not public, see GS-03 for the comparison itself
+- SB-04, IA-03: no offsets and no weighting
+"""
+    parsed = report.parse("r.md", text)
+    assert parsed.nothing_found == ["GS-01", "GS-02", "LI-04", "RC-02"]
+    assert parsed.skipped == ["GS-05", "SB-04", "IA-03"]
+
+
+@pytest.mark.parametrize(
+    "rows",
+    [
+        "| Findings | 4 major, 1 moderate, 0 minor, 0 notes; 13 could not be assessed |",
+        "| Findings | Major 4, moderate 1, minor 0, notes 0 |\n| Could not be assessed | 13 |",
+    ],
+)
+def test_the_unassessed_count_is_read_from_the_same_row_or_its_own(rows):
+    parsed = report.parse("r.md", f"{rows}\n\n## Skipped\n\n- GS-05: not public\n")
+    assert parsed.counts == {"major": 4, "moderate": 1, "minor": 0, "note": 0, "cannot_assess": 13}
+
+
+@pytest.mark.parametrize("line", ["## Draft AI-use statement", "**Draft AI-use statement**, to adapt:"])
+def test_an_ai_use_statement_is_found_as_a_heading_or_a_bold_line(line):
+    parsed = report.parse("r.md", f"## Skipped\n\n- GS-05: not public\n\n{line}\n\n> We used it.\n")
+    assert parsed.has_ai_statement

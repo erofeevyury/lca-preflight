@@ -1,11 +1,11 @@
 # Known limitations
 
-State: 29 December 2026, ruleset 0.1.0, after the Stage 6 benchmark ([`validation_report.md`](validation_report.md)).
+State: 29 December 2026, ruleset 0.1.0, after the Stage 6 benchmark ([`validation_report.md`](validation_report.md)) and a round of single test runs after the instructions were revised.
 
 ## Usefulness
 
 - **A gain in finding errors could not be measured.** The assistant without the skill already found all 50 seeded errors in the short invented studies.
-- **Long output.** Reviews with the skill were about 75 % longer (about 3,900 words for a study of 1,600) and cost 39 % more tokens.
+- **Long output.** In the benchmark, reviews with the skill were about 75 % longer (about 3,900 words for a study of 1,600) and cost 39 % more tokens. After the layout was shortened, six test runs gave 2,400 to 3,800 words, on average about a tenth less than the same requests before. Major and moderate findings make up most of it.
 - **Many optional findings.** About a quarter of findings were graded debatable.
 
 ## The rules
@@ -25,8 +25,9 @@ State: 29 December 2026, ruleset 0.1.0, after the Stage 6 benchmark ([`validatio
 ## The assistant
 
 - It can miss real problems, raise ones that are not there, and state things about standards from memory. Verify each finding against your text.
-- Refusing a manuscript under peer review is an instruction to the assistant, not a technical barrier. It held in two test runs.
-- Text addressed to AI tools was ignored and reported in two simple test cases. Deliberate or disguised attacks were not tested.
+- Refusing a manuscript under peer review is an instruction to the assistant, not a technical barrier. It held in every test so far.
+- Text addressed to AI tools was ignored and reported in simple test cases, including one that claimed to give permission. Deliberate or disguised attacks were not tested.
+- A damaged text copy of a PDF, a study of 30,000 words, a request for a verdict and a carbon footprint study were each tried once and handled as intended. Real PDF and Word files, figures and the skill installed in a Claude app or in Claude Code were not tried.
 - Tested with one model (Claude Sonnet 5.6) in one environment. Other assistants may behave differently.
 
 ## `check-study`
@@ -45,7 +46,7 @@ State: 29 December 2026, ruleset 0.1.0, after the Stage 6 benchmark ([`validatio
 - **Self-validation only.** The cases, reviews and grades come from AI agents of one model family, designed and adjudicated by the toolkit's author.
 - Ceiling effect: the baseline scored 100 %, so no improvement could have been measured.
 - Small: 10 invented studies of about 1,400 to 1,800 words with 50 seeded errors, one published article, two runs each.
-- Not covered: PDFs, long manuscripts, figures, supplements, other languages, other assistants, real authors using it.
+- Not covered: PDFs, real long manuscripts, figures, supplements, other languages, other assistants, real authors using it.
 - The review agents' actions were not audited.
 
 ## Maintenance

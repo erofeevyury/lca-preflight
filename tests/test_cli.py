@@ -4,10 +4,11 @@ import sys
 
 import pytest
 
-from conftest import EXAMPLE, ROOT
+from conftest import EXAMPLE, REVIEW, ROOT
 from lca_preflight.cli import main
 
-STUDY, REPORT_MD, REPORT_JSON = (str(EXAMPLE / n) for n in ("study.md", "report.md", "report.json"))
+STUDY = str(EXAMPLE / "study.md")
+REPORT_MD, REPORT_JSON = (str(REVIEW / n) for n in ("report.md", "report.json"))
 
 
 def test_check_study_exit_code_and_json(capsys):

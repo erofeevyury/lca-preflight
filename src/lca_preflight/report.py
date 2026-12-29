@@ -25,8 +25,11 @@ TYPES = (
     "cannot_assess",
 )
 RULE_ID = re.compile(r"\b[A-Z]{2}-\d{2}\b")
+# The category names a report may put before its rule IDs, as in "- Inventory: LI-04, LI-06"
+CATEGORY_NAMES = ("goal and scope", "system boundary", "inventory", "impact assessment", "interpretation", "reporting")
 _FINDING_HEADING = re.compile(r"#{3,5} *\**(F-\d{3})\b(.*)")
 _FINDING_REF = re.compile(r"\bF-\d{3}\b")
+_BOLD_AI_STATEMENT = re.compile(r"\s*\*\*(draft )?ai[- ]use", re.I)
 _UNASSESSED = re.compile(r"(F-\d{3})\** *[·:—–-] *\**([A-Z]{2}-\d{2})\b")
 _UNASSESSED_LINE = re.compile(r" *\*\*(F-\d{3})\** *[·:—–-] *\**([A-Z]{2}-\d{2})\b")
 _UNASSESSED_ROW = re.compile(r" *\| *\**(F-\d{3})\** *\| *\**([A-Z]{2}-\d{2})\b")
@@ -228,7 +231,11 @@ def _listed_rules(lines: list[str]) -> list[str]:
         if line.lstrip(" -*+_").lower().startswith("none"):  # "None. RC-01 was applied because …"
             continue
         if _BULLET.match(line):
-            found += RULE_ID.findall(line.split(":")[0])
+            label, _, rest = line.partition(":")
+            ids = RULE_ID.findall(label)
+            if not ids and label.lstrip(" -*+_").lower().startswith(CATEGORY_NAMES):
+                ids = RULE_ID.findall(rest)
+            found += ids
         elif "does not mean" not in line:
             found += RULE_ID.findall(line)
     return found
@@ -312,11 +319,15 @@ def parse_markdown(text: str) -> Report:
 
     row = next((line for line in lines if re.match(r"\| *Findings *\|", line)), "")
     if row:
-        report.counts = _stated_counts(row)
+        # Some reports give the unassessed number a row of its own.
+        extra = next((line for line in lines if re.match(r"\| *Could not be assessed *\|", line, re.I)), "")
+        report.counts = _stated_counts(f"{row} {' '.join(extra.replace('|', ' ').split())}")
     version = re.search(r"Ruleset (\d+\.\d+\.\d+)", text)
     report.ruleset_version = version[1] if version else ""
     report.has_limits = any("limits" in title for title in sections)
-    report.has_ai_statement = any("ai-use" in title or "ai use" in title for title in sections)
+    report.has_ai_statement = any("ai-use" in title or "ai use" in title for title in sections) or any(
+        _BOLD_AI_STATEMENT.match(line) for line in lines
+    )
     report.prose = _own_words(lines)
     return report
 

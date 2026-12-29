@@ -97,7 +97,7 @@ def _check_finding(
     for document, place in finding.sources:
         if (document, place) not in allowed:
             add("source-not-listed", f"{document} {place} is not a source of {finding.rule_id} or its related rules.")
-    if not finding.sources:
+    if not finding.sources and finding.type != "cannot_assess":  # the Markdown form lists these in one line
         add("no-source", "The finding names no source.", "note")
 
     if finding.type in {"methodological_choice", "cannot_assess"}:

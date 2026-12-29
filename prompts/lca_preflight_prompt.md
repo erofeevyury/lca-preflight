@@ -120,7 +120,7 @@ Use the report format: Markdown by default, JSON on request. Say that findings a
 
 # Rule index
 
-**Status:** Ruleset 0.1.0, DRAFT: 29 rules, 27 of them checked by the maintainer. Put this line in every report.
+**Status:** Ruleset 0.1.0, DRAFT: 32 rules, 16 of them checked by the maintainer. Put this line in every report.
 
 A rule applies if its study type fits and its condition is met. When unsure, apply it.
 
@@ -135,6 +135,7 @@ A rule applies if its study type fits and its condition is met. When unsure, app
 | SB-01 | The system boundary is stated and consistent across the study | all | Always | major | partial | yes |
 | SB-02 | Exclusions and cut-off rules are stated and justified | all | Always | moderate | partial | yes |
 | SB-03 | Time, place and technology coverage are stated and matched by the data | all | Always | moderate | required | yes |
+| SB-04 | Offsets and outside carbon credits are kept out of the results | all | The study mentions offsets, carbon credits, compensation, or carbon neutral or net zero results. | major | partial | yes |
 | LI-01 | Data sources are traceable | all | Always | moderate | none | yes |
 | LI-02 | Data quality is assessed and the data are plausible | all | Always | moderate | required | yes |
 | LI-03 | Missing data, proxies and estimates are disclosed | all | Always | moderate | partial | yes |
@@ -142,8 +143,9 @@ A rule applies if its study type fits and its condition is met. When unsure, app
 | LI-05 | Recycling and end-of-life modelling is stated and counts no benefit twice | all | The system uses recycled or recovered inputs, or recovers materials or energy. | major | partial | yes |
 | LI-06 | Electricity modelling is stated and consistent | all | Electricity is used in the foreground system or is a relevant contributor. | moderate | partial | yes |
 | LI-07 | Biogenic carbon, storage and long-term emissions are handled openly | all | The system includes biomass, land use or land use change, carbon stored in products or landfill, or emissions after 100 years. | major | partial | yes |
+| LI-08 | Field emissions are modelled for farm and forest products | all | The study models crop growing, livestock on land, forestry or other managed land, or a farm crop or feed is a main input. | major | required | yes |
 | IA-01 | Impact categories and methods are named, versioned and fit the goal | all | Always | major | partial | yes |
-| IA-02 | Characterisation factors and the climate metric are stated | all | Always | moderate | none | yes |
+| IA-02 | Characterisation factors and the climate metric are stated | all | Always | moderate | partial | yes |
 | IA-03 | Normalisation and weighting are disclosed and kept separate | all | The study reports normalised, weighted or single-score results. | moderate | none | yes |
 | IA-04 | Indicator results are not over-read | all | Always | moderate | partial | yes |
 | IN-01 | The main contributors and choices are identified | all | Always | moderate | partial | yes |
@@ -151,10 +153,11 @@ A rule applies if its study type fits and its condition is met. When unsure, app
 | IN-03 | Differences between alternatives are supported | comparison only | The study compares two or more products or systems. | major | required | yes |
 | IN-04 | Completeness and consistency are checked and reported | all | Always | minor | partial | yes |
 | IN-05 | Conclusions stay within the goal, scope and limitations | all | Always | major | required | yes |
-| RC-01 | Enough is disclosed to repeat the study | all | Always | moderate | partial | yes |
+| RC-01 | Enough is disclosed to repeat the study | all | Always | major | partial | yes |
 | RC-02 | Numbers, units and bases agree across the study | all | Always | major | none | yes |
 | RC-03 | Abstract and conclusions match the reported results | all | Always | major | partial | yes |
 | RC-04 | Data and supplements are available as the study says | all | Always | minor | none | no |
+| RC-05 | A stated critical review can be traced | all | The study says it was critically or externally reviewed, or claims ILCD compliance. | moderate | partial | yes |
 
 ---
 
@@ -166,7 +169,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ### GS-01 The goal of the study is stated
 
-Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
@@ -185,17 +188,20 @@ Applies when: Always
 **Legitimate, not a problem**
 - Research or method demonstration is a valid application if the study says so.
 - Funding and other actors may appear in the journal's funding and competing-interest statements.
+- A journal article that claims no standard need not name its audience or commissioner separately.
+- If the study claims no standard, a missing funding or competing-interest statement alone is a note at most.
 
 **Sources:** ILCD-PROV 5.2 I (SHALL, p. 15: "intended applications of"); ILCD-PROV 5.2 III (SHALL, p. 15: "internal or external reason(s)"); ILCD-PROV 5.2 IV (SHALL, p. 15: "audience(s) to whom"); ILCD-PROV 5.2 VI (SHALL, p. 16: "comparisons or comparative assertions across systems"); ILCD-PROV 5.2 VII (SHALL, p. 16: "commissioner of the study"); ILCD-PROV 5.3 I (SHALL, p. 16: "archetype goal situations")
 
 ### GS-02 Functional unit and reference flow are stated and used throughout
 
-Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - Quote the functional unit and reference flow. Check the unit says what is provided, how much, for how long and how well, where these apply.
+- For a product whose performance changes with use or age (battery, solar panel, insulation), check the study considers the change and quantifies it where possible.
 - Check the reference flow is the amount of product that delivers the unit, with its assumptions (lifetime, losses, servings).
 - Compare the basis of results in tables, figures, abstract and conclusions with the stated unit, and check conversions.
 - If only a declared unit is used, check that the study says why.
@@ -266,14 +272,15 @@ Applies when: The study compares two or more products or systems.
 
 ### GS-05 Public comparative claims carry the required safeguards
 
-Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: The study states that one product is better than or equal to another, in a text meant for the public.
 
 **Check**
 - Quote each claim of superiority or equality, including in the title and abstract.
-- If only one or a few impact categories were assessed, check the study says the comparison cannot show overall environmental preference.
-- Check that no weighting supports the claim, and that the study says whether a critical review was done.
+- Check the claim rests on impact assessment results, not only on inventory figures such as energy use or mass.
+- If only one or a few impact categories were assessed, check the study says the comparison cannot show overall environmental preference. For an ILCD study, check it also names other impacts found likely to matter.
+- Check that no weighting supports the claim, and that the study says whether a critical review was done. Do not count a journal's peer review as the critical review.
 - Report what is missing. Leave it to the author to decide whether the claim is a comparative assertion.
 
 **Evidence needed**
@@ -282,25 +289,27 @@ Applies when: The study states that one product is better than or equal to anoth
 **Typical problems**
 - A comparison of carbon footprints calls product A more sustainable than product B.
 - A weighted single score supports a superiority claim in the abstract.
+- A product is called environmentally better on energy use alone, taken from the inventory.
 - A study that claims ILCD compliance says nothing about critical review.
 
 **Legitimate, not a problem**
 - Scenario or method studies that make no claim about marketed products.
+- A study that states internal use only and makes no public claim needs at most a note on what publication would require.
 - A clear statement that the comparison covers climate change only and does not show overall preference.
 - A comparison on one impact category may go further if it shows that other relevant impacts do not differ enough to change the conclusion.
 
-**Sources:** ILCD-PROV 6.10 VII (SHALL, p. 49: "not suitable to identify environmental preferable alternatives"); ILCD-PROV 8.4 III (SHALL, p. 106: "Weighting shall not be used"); ILCD-PROV 10.3 VII (SHALL, p. 120: "comparative studies intended to be disclosed to the public"); ILCD-PROV 6.11 I (SHALL, p. 51: "Decide whether a critical review shall be performed")
+**Sources:** ILCD-PROV 6.10 VII (SHALL, p. 49: "not suitable to identify environmental preferable alternatives"); ILCD-PROV 8.4 III (SHALL, p. 106: "Weighting shall not be used"); ILCD-PROV 10.3 VII (SHALL, p. 120: "comparative studies intended to be disclosed to the public"); ILCD-PROV 6.11 I (SHALL, p. 51: "Decide whether a critical review shall be performed"); ILCD-PROV 6.10 VI (SHALL, p. 49: "A Life Cycle Impact Assessment shall be performed")
 
 ### GS-06 The modelling approach is stated and applied consistently
 
-Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - Find whether the study calls itself attributional or consequential (or names an ILCD goal situation), or what its choices imply.
 - Check that the data mixes (average or marginal) and the treatment of co-products and end of life fit that approach.
-- If the study is consequential, record that version 1 of this toolkit does not cover it, and limit the check.
+- If the study turns out to be consequential, stop. This version of the toolkit does not cover it.
 
 **Evidence needed**
 - Quotes naming the approach, the data mixes and the co-product rules.
@@ -347,15 +356,17 @@ Applies when: Always
 
 ### SB-02 Exclusions and cut-off rules are stated and justified
 
-Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Whether an excluded item could matter needs knowledge of the product system) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - List what is left out (processes, flows, capital goods, infrastructure, services, packaging, transport, business travel).
 - Check for a cut-off rule, a reason for each exclusion and the coverage reached.
-- Check that the reasons relate to environmental relevance, not only to mass or to missing data.
+- Check that missing data alone is not the reason for an exclusion. For an ILCD study, check the cut-off relates to overall environmental impact, not only to mass.
 - Compare the process description with the inventory for inputs that silently disappear.
+- Check that waste and waste water are followed through treatment to disposal, or that the study says where it stops and why.
+- For an ILCD comparison, check the cut-off is also met for mass and energy.
 
 **Evidence needed**
 - Quotes of exclusions and the cut-off rule, or where you looked.
@@ -364,12 +375,13 @@ Applies when: Always
 - Capital goods are excluded as negligible with no estimate.
 - A 1% mass cut-off drops a small input with a potentially high impact, such as a catalyst with precious metals.
 - An input named in the process description is not in the inventory.
+- Process waste water leaves the factory and its treatment is neither modelled nor mentioned.
 
 **Legitimate, not a problem**
 - Excluding capital goods or infrastructure can be justified for the goal.
 - A screening estimate showing that an input is minor is a valid reason.
 
-**Sources:** ILCD-PROV 6.6 V (SHALL, p. 35: "foreseen to be excluded from the analysed system"); ILCD-PROV 6.6 VIII (SHALL, p. 36: "shall generally relate to the quantitative degree of coverage"); ILCD-PROV 7.2.3 I (SHALL, p. 56: "Justify and document exclusions")
+**Sources:** ILCD-PROV 6.6 V (SHALL, p. 35: "foreseen to be excluded from the analysed system"); ILCD-PROV 6.6 VIII (SHALL, p. 36: "shall generally relate to the quantitative degree of coverage"); ILCD-PROV 7.2.3 I (SHALL, p. 56: "Justify and document exclusions"); ILCD-PROV 6.10 IV (SHALL, p. 49: "shall also be met for mass and energy"); ILCD-PROV 7.4.4.2 I (SHALL, p. 89: "modelled consistently to the boundary between technosphere and ecosphere")
 
 ### SB-03 Time, place and technology coverage are stated and matched by the data
 
@@ -395,6 +407,30 @@ Applies when: Always
 - Future or laboratory-scale studies are legitimate if labelled as such.
 
 **Sources:** ILCD-PROV 6.8.2 I (SHALL, p. 43: "as good as required technological representativeness"); ILCD-PROV 6.8.3 I (SHALL, p. 45: "as good as required geographical representativeness"); ILCD-PROV 6.8.4 I (SHALL, p. 46: "as good as required time-related representativeness")
+
+### SB-04 Offsets and outside carbon credits are kept out of the results
+
+Default severity: major · judgement: partial (Whether a measure lies outside the system can need judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+
+Applies when: The study mentions offsets, carbon credits, compensation, or carbon neutral or net zero results.
+
+**Check**
+- Find offsets, bought carbon credits and similar measures outside the system, including behind claims such as carbon neutral.
+- Check they are not inside the system boundary, not subtracted in the inventory or results, and not used to support a conclusion.
+
+**Evidence needed**
+- Quotes about the offsets or credits, and the results or claims they affect.
+
+**Typical problems**
+- Bought carbon credits are subtracted from the footprint.
+- A product is called carbon neutral because its maker buys offsets.
+
+**Legitimate, not a problem**
+- Credits for co-products or recovered energy modelled inside the system are not offsets (LI-04, LI-05).
+- A note that offsets were bought is not a problem if no result or conclusion uses them.
+- Green electricity certificates are an electricity modelling choice (LI-06), not offsets.
+
+**Sources:** ILCD-PROV 6.6 VII (SHALL, p. 36: "shall not be integrated into the inventory")
 
 ## Inventory
 
@@ -475,7 +511,7 @@ Applies when: Always
 
 ### LI-04 Multifunctional processes are handled openly and consistently
 
-Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: A process or the system delivers more than one useful product or function (co-products, by-products, waste treatment with recovery).
 
@@ -483,7 +519,9 @@ Applies when: A process or the system delivers more than one useful product or f
 - List the multifunctional processes.
 - For each, quote the method (subdivision, substitution or system expansion, or allocation and its key) and the reason.
 - Check that similar cases follow the same rule, that allocated shares add up to 100%, and that key values (prices, heating values) are given.
-- Do not call a method wrong. For an ILCD study in Situation A, check the guide's order (subdivision, then substitution, then allocation) or a stated reason for departing.
+- Where several methods are legitimate, do not call one of them wrong.
+- For an ILCD study, check the guide's order for its goal situation (subdivision first; then substitution in A, B and C1, or allocation in C2) and that any other route is explained.
+- For an ILCD study that allocates, check it looked for a physical cause first and says why none exists before using market value.
 
 **Evidence needed**
 - The co-product list, method statements and allocation factors.
@@ -497,11 +535,11 @@ Applies when: A process or the system delivers more than one useful product or f
 - Several methods can be legitimate if stated, justified and applied consistently.
 - A second method in a sensitivity analysis is good practice, not an inconsistency.
 
-**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 29: "Subdivision and virtual subdivision for black box unit processes"); ILCD-PROV 7.9.3 III (SHALL, p. 94: "following two-step procedure"); ILCD-PROV 7.9.3 VII (SHALL, p. 100: "using the same allocation criteria"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products")
+**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 29: "Subdivision and virtual subdivision for black box unit processes"); ILCD-PROV 7.9.3 III (SHALL, p. 94: "following two-step procedure"); ILCD-PROV 7.9.3 VII (SHALL, p. 100: "using the same allocation criteria"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products"); ILCD-PROV 6.5.4 I (MAY, p. 30: "if modelling of substitution is not feasible"); ILCD-PROV 6.5.4 I (SHALL, p. 33: "Multifunctionality of processes and systems shall be solved with substitution"); ILCD-PROV 7.9.3 III (SHALL, p. 95: "Justify non-existence of determining physical causality")
 
 ### LI-05 Recycling and end-of-life modelling is stated and counts no benefit twice
 
-Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: The system uses recycled or recovered inputs, or recovers materials or energy.
 
@@ -509,7 +547,8 @@ Applies when: The system uses recycled or recovered inputs, or recovers material
 - Quote the approach for recycled inputs and for recovery at end of life (for example recycled content, a substitution credit, or a formula that shares the benefit).
 - Check that the same material does not get both a burden-free input and a full recovery credit without a stated rule.
 - Check that recovery rates, quality losses and the displaced product are given.
-- For an ILCD study in Situation A, check that the avoided primary production is substituted at end of life, as the guide requires.
+- For an ILCD study in Situation A, B or C1, check recovery at end of life substitutes the avoided primary production. If the study allocates instead, check it says why substitution was not feasible and that this does not favour the studied product.
+- For an ILCD study in Situation C2, check recovery is handled by allocation.
 
 **Evidence needed**
 - Quotes of the approach, rates, quality factors and displaced products.
@@ -520,10 +559,11 @@ Applies when: The system uses recycled or recovered inputs, or recovers material
 - A credit appears in the results but not in the methods.
 
 **Legitimate, not a problem**
-- Different approaches to recycling are legitimate if stated and applied consistently.
+- Outside an ILCD claim, different approaches to recycling are legitimate if stated and applied consistently.
+- Under ILCD, allocation is accepted where substitution was not feasible and allocation does not favour the studied product.
 - Showing results with and without credits is good practice.
 
-**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 31: "Recyclability substitution of primary route market mix"); ILCD-PROV 7.9.3 VI (SHALL, p. 96: "Attributional modelling of reuse, recycling, recovery"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products")
+**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 31: "Recyclability substitution of primary route market mix"); ILCD-PROV 7.9.3 VI (SHALL, p. 96: "Attributional modelling of reuse, recycling, recovery"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products"); ILCD-PROV 6.5.4 I (MAY, p. 32: "if modelling the substitution is not feasible"); ILCD-PROV 6.5.4 I (SHALL, p. 33: "Cases of waste and end-of-life treatment shall be solved via allocation")
 
 ### LI-06 Electricity modelling is stated and consistent
 
@@ -560,6 +600,7 @@ Applies when: The system includes biomass, land use or land use change, carbon s
 - Quote how biogenic carbon uptake and release are counted, and whether land use change emissions are included.
 - Check that any credit for storage or delayed emissions is declared, justified by the goal, and shown with and without the credit.
 - Check that emissions after 100 years are reported separately where relevant, for example from landfill.
+- Judge a gap by whether it could change a result or conclusion. Where it clearly cannot, report it as a note.
 
 **Evidence needed**
 - Quotes of the carbon accounting and land use statements.
@@ -571,22 +612,48 @@ Applies when: The system includes biomass, land use or land use change, carbon s
 
 **Legitimate, not a problem**
 - Some guidance counts neither uptake nor release. This can be legitimate if stated and consistent, but the ILCD guide asks for uptake to be inventoried.
-- Land use change may be left out where the study explains why.
+- Outside an ILCD claim, land use change may be left out where the study explains why; ILCD asks for direct land use change to be inventoried where the impact method needs it.
 
 **Sources:** ILCD-PROV 7.4.3.6 II (SHALL, p. 80: "shall be inventoried along the needs"); ILCD-PROV 7.4.3.6 III (SHALL, p. 80: "Emissions from land use and transformation"); ILCD-PROV 7.4.3.7 V (SHALL, p. 81: "beyond the next 100 years"); ILCD-PROV 7.4.3.7 VI (SHALL, p. 81: "Resources from air"); ILCD-PROV 7.4.3.7 VII (SHALL, p. 82: "explicitly required to meet the specific goal"); ILCD-PROV 8.2 IV (SHALL, p. 104: "LCIA results of long-term emissions"); ILCD-PROV 9.4 I (SHALL, p. 113: "results including and excluding carbon storage")
+
+### LI-08 Field emissions are modelled for farm and forest products
+
+Default severity: major · judgement: required (Which emission model suits a site needs knowledge of the farming system) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+
+Applies when: The study models crop growing, livestock on land, forestry or other managed land, or a farm crop or feed is a main input.
+
+**Check**
+- Find how emissions to air and water from applied fertilisers and agrochemicals are estimated, and quote the method or model.
+- Check that nitrogen and phosphorus losses are covered (for example nitrous oxide, ammonia, nitrate, phosphate).
+- For an ILCD study, check only the amounts leaving the site are counted as emissions to air or water.
+- For bought crops or feed, check the dataset is named so a reader can tell whether it includes field emissions.
+
+**Evidence needed**
+- Quotes of the field emission method, or of the dataset that includes these emissions.
+
+**Typical problems**
+- Fertiliser use is listed but no nitrous oxide or nitrate emission.
+- The whole applied amount of a pesticide is counted as an emission to water.
+
+**Legitimate, not a problem**
+- A named background dataset that already includes field emissions.
+- Emissions that would occur without land management need not be counted.
+- Outside an ILCD claim, a stated database convention, such as counting applied pesticide as an emission to farm soil, is not a problem.
+
+**Sources:** ILCD-PROV 7.4.4.1 I (SHALL, p. 84: "net interventions related to human land management"); ILCD-PROV 7.4.4.1 I (SHALL, p. 85: "only the amounts that leave the site"); ILCD-PROV 7.4.4.1 I (SHOULD, p. 85: "Nitrate, Phosphate and other substances")
 
 ## Impact assessment
 
 ### IA-01 Impact categories and methods are named, versioned and fit the goal
 
-Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Which categories matter for a product needs domain knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - List the impact categories, indicators and methods with their versions.
 - Check that they fit the goal and the product's likely main impacts, and that left-out categories are named and justified.
-- If the study is a declared carbon footprint, do not flag other categories as missing. Check that it states it cannot show overall environmental performance.
+- If the study says it covers climate change only, do not flag other categories as missing. Check it says this cannot show overall environmental performance.
 
 **Evidence needed**
 - Method statements, the category list and the reasons for exclusions.
@@ -597,20 +664,21 @@ Applies when: Always
 - Categories with large contributions are dropped with no reason.
 
 **Legitimate, not a problem**
-- A declared carbon footprint study covers climate change only and states that limit.
+- A study that covers climate change only, on purpose, and states that limit.
 - A sector rule may fix the categories; the study should name it.
 
 **Sources:** ILCD-PROV 5.2 II (SHALL, p. 15: "Impact coverage limitations"); ILCD-PROV 6.7 I (SHALL, p. 37: "in accordance with the goal of the study"); ILCD-PROV 6.7 II (SHOULD, p. 37: "All impact categories that are environmentally relevant"); ILCD-PROV 6.7 VII (SHOULD, p. 39: "should be justified as being not relevant"); ILCD-PROV 6.7 XVI (SHALL, p. 42: "LCIA methods to be applied by default"); ILCD-PROV 10.3 IV (SHALL, p. 118: "impact categories and category indicators considered")
 
 ### IA-02 Characterisation factors and the climate metric are stated
 
-Default severity: moderate · judgement: none · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a flow without a factor matters is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - For climate change, find the source of the global warming potentials and the time horizon.
 - Check that changed, added or regionalised factors are listed with their source and reason.
+- For an ILCD study that changes or regionalises factors, check it shows they differ significantly from the generic ones and presents both.
 - Check whether important flows without a factor are reported.
 
 **Evidence needed**
@@ -802,7 +870,7 @@ Applies when: Always
 
 ### RC-01 Enough is disclosed to repeat the study
 
-Default severity: moderate · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether missing detail blocks reproduction depends on its weight in the results) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
@@ -876,7 +944,7 @@ Applies when: Always
 
 ### RC-04 Data and supplements are available as the study says
 
-Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · checked by the maintainer
+Default severity: minor · judgement: none · study type: all studies · ILCD requirement: no · draft, not yet checked by the maintainer
 
 Applies when: Always
 
@@ -895,8 +963,33 @@ Applies when: Always
 
 **Legitimate, not a problem**
 - Confidential or licensed data may not be shared; the statement should say so.
+- In a report that is not a journal draft, a missing data availability statement alone is a note at most.
 
 **Sources:** ILCD-PROV 10.3 I (MAY, p. 116: "recommended to enclose the modelled LCI data sets")
+
+### RC-05 A stated critical review can be traced
+
+Default severity: moderate · judgement: partial (Whether a review is required depends on the goal, the audience and the review schemes) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+
+Applies when: The study says it was critically or externally reviewed, or claims ILCD compliance.
+
+**Check**
+- Quote what the study says about critical review.
+- If it says it was reviewed, check the reviewers and their affiliations are named, and the review report and responses are included or located.
+- For an ILCD claim with no word on review, report a note. Whether a review is required depends on the ILCD review schemes, which this toolkit does not check.
+- Do not count journal peer review as a critical review.
+
+**Evidence needed**
+- Quotes of the review statement, or the sections searched.
+
+**Typical problems**
+- The study says external experts reviewed it but names no one and gives no review report.
+- Journal peer review is presented as the critical review.
+
+**Legitimate, not a problem**
+- A study that claims no review and no ILCD compliance need not mention one (for public comparisons see GS-05).
+
+**Sources:** ILCD-PROV 10.3 IV (SHALL, p. 120: "name and affiliation of reviewers"); ILCD-PROV 6.11 I (SHALL, p. 51: "Decide whether a critical review shall be performed")
 
 ---
 

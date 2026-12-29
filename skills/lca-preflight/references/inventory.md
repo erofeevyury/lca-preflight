@@ -80,7 +80,7 @@ Applies when: Always
 
 ## LI-04 Multifunctional processes are handled openly and consistently
 
-Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether an allocation key reflects a real relationship between co-products is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: A process or the system delivers more than one useful product or function (co-products, by-products, waste treatment with recovery).
 
@@ -88,7 +88,9 @@ Applies when: A process or the system delivers more than one useful product or f
 - List the multifunctional processes.
 - For each, quote the method (subdivision, substitution or system expansion, or allocation and its key) and the reason.
 - Check that similar cases follow the same rule, that allocated shares add up to 100%, and that key values (prices, heating values) are given.
-- Do not call a method wrong. For an ILCD study in Situation A, check the guide's order (subdivision, then substitution, then allocation) or a stated reason for departing.
+- Where several methods are legitimate, do not call one of them wrong.
+- For an ILCD study, check the guide's order for its goal situation (subdivision first; then substitution in A, B and C1, or allocation in C2) and that any other route is explained.
+- For an ILCD study that allocates, check it looked for a physical cause first and says why none exists before using market value.
 
 **Evidence needed**
 - The co-product list, method statements and allocation factors.
@@ -102,11 +104,11 @@ Applies when: A process or the system delivers more than one useful product or f
 - Several methods can be legitimate if stated, justified and applied consistently.
 - A second method in a sensitivity analysis is good practice, not an inconsistency.
 
-**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 29: "Subdivision and virtual subdivision for black box unit processes"); ILCD-PROV 7.9.3 III (SHALL, p. 94: "following two-step procedure"); ILCD-PROV 7.9.3 VII (SHALL, p. 100: "using the same allocation criteria"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products")
+**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 29: "Subdivision and virtual subdivision for black box unit processes"); ILCD-PROV 7.9.3 III (SHALL, p. 94: "following two-step procedure"); ILCD-PROV 7.9.3 VII (SHALL, p. 100: "using the same allocation criteria"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products"); ILCD-PROV 6.5.4 I (MAY, p. 30: "if modelling of substitution is not feasible"); ILCD-PROV 6.5.4 I (SHALL, p. 33: "Multifunctionality of processes and systems shall be solved with substitution"); ILCD-PROV 7.9.3 III (SHALL, p. 95: "Justify non-existence of determining physical causality")
 
 ## LI-05 Recycling and end-of-life modelling is stated and counts no benefit twice
 
-Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Spotting double counting across life cycles can need expert knowledge) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: The system uses recycled or recovered inputs, or recovers materials or energy.
 
@@ -114,7 +116,8 @@ Applies when: The system uses recycled or recovered inputs, or recovers material
 - Quote the approach for recycled inputs and for recovery at end of life (for example recycled content, a substitution credit, or a formula that shares the benefit).
 - Check that the same material does not get both a burden-free input and a full recovery credit without a stated rule.
 - Check that recovery rates, quality losses and the displaced product are given.
-- For an ILCD study in Situation A, check that the avoided primary production is substituted at end of life, as the guide requires.
+- For an ILCD study in Situation A, B or C1, check recovery at end of life substitutes the avoided primary production. If the study allocates instead, check it says why substitution was not feasible and that this does not favour the studied product.
+- For an ILCD study in Situation C2, check recovery is handled by allocation.
 
 **Evidence needed**
 - Quotes of the approach, rates, quality factors and displaced products.
@@ -125,10 +128,11 @@ Applies when: The system uses recycled or recovered inputs, or recovers material
 - A credit appears in the results but not in the methods.
 
 **Legitimate, not a problem**
-- Different approaches to recycling are legitimate if stated and applied consistently.
+- Outside an ILCD claim, different approaches to recycling are legitimate if stated and applied consistently.
+- Under ILCD, allocation is accepted where substitution was not feasible and allocation does not favour the studied product.
 - Showing results with and without credits is good practice.
 
-**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 31: "Recyclability substitution of primary route market mix"); ILCD-PROV 7.9.3 VI (SHALL, p. 96: "Attributional modelling of reuse, recycling, recovery"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products")
+**Sources:** ILCD-PROV 6.5.4 I (SHALL, p. 31: "Recyclability substitution of primary route market mix"); ILCD-PROV 7.9.3 VI (SHALL, p. 96: "Attributional modelling of reuse, recycling, recovery"); ILCD-PROV 7.9.3 VIII (SHALL, p. 100: "sum of the inventories allocated to all co-products"); ILCD-PROV 6.5.4 I (MAY, p. 32: "if modelling the substitution is not feasible"); ILCD-PROV 6.5.4 I (SHALL, p. 33: "Cases of waste and end-of-life treatment shall be solved via allocation")
 
 ## LI-06 Electricity modelling is stated and consistent
 
@@ -165,6 +169,7 @@ Applies when: The system includes biomass, land use or land use change, carbon s
 - Quote how biogenic carbon uptake and release are counted, and whether land use change emissions are included.
 - Check that any credit for storage or delayed emissions is declared, justified by the goal, and shown with and without the credit.
 - Check that emissions after 100 years are reported separately where relevant, for example from landfill.
+- Judge a gap by whether it could change a result or conclusion. Where it clearly cannot, report it as a note.
 
 **Evidence needed**
 - Quotes of the carbon accounting and land use statements.
@@ -176,6 +181,32 @@ Applies when: The system includes biomass, land use or land use change, carbon s
 
 **Legitimate, not a problem**
 - Some guidance counts neither uptake nor release. This can be legitimate if stated and consistent, but the ILCD guide asks for uptake to be inventoried.
-- Land use change may be left out where the study explains why.
+- Outside an ILCD claim, land use change may be left out where the study explains why; ILCD asks for direct land use change to be inventoried where the impact method needs it.
 
 **Sources:** ILCD-PROV 7.4.3.6 II (SHALL, p. 80: "shall be inventoried along the needs"); ILCD-PROV 7.4.3.6 III (SHALL, p. 80: "Emissions from land use and transformation"); ILCD-PROV 7.4.3.7 V (SHALL, p. 81: "beyond the next 100 years"); ILCD-PROV 7.4.3.7 VI (SHALL, p. 81: "Resources from air"); ILCD-PROV 7.4.3.7 VII (SHALL, p. 82: "explicitly required to meet the specific goal"); ILCD-PROV 8.2 IV (SHALL, p. 104: "LCIA results of long-term emissions"); ILCD-PROV 9.4 I (SHALL, p. 113: "results including and excluding carbon storage")
+
+## LI-08 Field emissions are modelled for farm and forest products
+
+Default severity: major · judgement: required (Which emission model suits a site needs knowledge of the farming system) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
+
+Applies when: The study models crop growing, livestock on land, forestry or other managed land, or a farm crop or feed is a main input.
+
+**Check**
+- Find how emissions to air and water from applied fertilisers and agrochemicals are estimated, and quote the method or model.
+- Check that nitrogen and phosphorus losses are covered (for example nitrous oxide, ammonia, nitrate, phosphate).
+- For an ILCD study, check only the amounts leaving the site are counted as emissions to air or water.
+- For bought crops or feed, check the dataset is named so a reader can tell whether it includes field emissions.
+
+**Evidence needed**
+- Quotes of the field emission method, or of the dataset that includes these emissions.
+
+**Typical problems**
+- Fertiliser use is listed but no nitrous oxide or nitrate emission.
+- The whole applied amount of a pesticide is counted as an emission to water.
+
+**Legitimate, not a problem**
+- A named background dataset that already includes field emissions.
+- Emissions that would occur without land management need not be counted.
+- Outside an ILCD claim, a stated database convention, such as counting applied pesticide as an emission to farm soil, is not a problem.
+
+**Sources:** ILCD-PROV 7.4.4.1 I (SHALL, p. 84: "net interventions related to human land management"); ILCD-PROV 7.4.4.1 I (SHALL, p. 85: "only the amounts that leave the site"); ILCD-PROV 7.4.4.1 I (SHOULD, p. 85: "Nitrate, Phosphate and other substances")

@@ -20,6 +20,8 @@
   legitimate_exceptions:
     - Research or method demonstration is a valid application if the study says so.
     - Funding and other actors may appear in the journal's funding and competing-interest statements.
+    - A journal article that claims no standard need not name its audience or commissioner separately.
+    - If the study claims no standard, a missing funding or competing-interest statement alone is a note at most.
   sources:
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "5.2 I", page: 15, strength: shall, ilcd_marker: "none", anchor: "intended applications of"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "5.2 III", page: 15, strength: shall, ilcd_marker: "none", anchor: "internal or external reason(s)"}
@@ -32,7 +34,7 @@
   human_judgement: partial
   judgement_note: Whether a short statement of purpose is specific enough is a judgement.
   automation: high
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-02
@@ -44,6 +46,7 @@
   requirement_for: [ILCD]
   instructions:
     - Quote the functional unit and reference flow. Check the unit says what is provided, how much, for how long and how well, where these apply.
+    - For a product whose performance changes with use or age (battery, solar panel, insulation), check the study considers the change and quantifies it where possible.
     - Check the reference flow is the amount of product that delivers the unit, with its assumptions (lifetime, losses, servings).
     - Compare the basis of results in tables, figures, abstract and conclusions with the stated unit, and check conversions.
     - If only a declared unit is used, check that the study says why.
@@ -66,7 +69,7 @@
   human_judgement: partial
   judgement_note: Whether the unit captures the function that users care about is a judgement.
   automation: high
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-03
@@ -141,17 +144,20 @@
   requirement_for: [ILCD]
   instructions:
     - Quote each claim of superiority or equality, including in the title and abstract.
-    - If only one or a few impact categories were assessed, check the study says the comparison cannot show overall environmental preference.
-    - Check that no weighting supports the claim, and that the study says whether a critical review was done.
+    - Check the claim rests on impact assessment results, not only on inventory figures such as energy use or mass.
+    - If only one or a few impact categories were assessed, check the study says the comparison cannot show overall environmental preference. For an ILCD study, check it also names other impacts found likely to matter.
+    - Check that no weighting supports the claim, and that the study says whether a critical review was done. Do not count a journal's peer review as the critical review.
     - Report what is missing. Leave it to the author to decide whether the claim is a comparative assertion.
   required_evidence:
     - The claiming sentences, and the statements on limitations, weighting and review (or where you looked).
   example_issues:
     - A comparison of carbon footprints calls product A more sustainable than product B.
     - A weighted single score supports a superiority claim in the abstract.
+    - A product is called environmentally better on energy use alone, taken from the inventory.
     - A study that claims ILCD compliance says nothing about critical review.
   legitimate_exceptions:
     - Scenario or method studies that make no claim about marketed products.
+    - A study that states internal use only and makes no public claim needs at most a note on what publication would require.
     - A clear statement that the comparison covers climate change only and does not show overall preference.
     - A comparison on one impact category may go further if it shows that other relevant impacts do not differ enough to change the conclusion.
   sources:
@@ -159,12 +165,13 @@
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "8.4 III", page: 106, strength: shall, ilcd_marker: "none", anchor: "Weighting shall not be used"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 VII", page: 120, strength: shall, ilcd_marker: "none", anchor: "comparative studies intended to be disclosed to the public"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.11 I", page: 51, strength: shall, ilcd_marker: "ISO!", anchor: "Decide whether a critical review shall be performed"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.10 VI", page: 49, strength: shall, ilcd_marker: "none", anchor: "A Life Cycle Impact Assessment shall be performed"}
   iso_pointer: ""
   default_severity: major
   human_judgement: required
   judgement_note: Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: GS-06
@@ -177,7 +184,7 @@
   instructions:
     - Find whether the study calls itself attributional or consequential (or names an ILCD goal situation), or what its choices imply.
     - Check that the data mixes (average or marginal) and the treatment of co-products and end of life fit that approach.
-    - If the study is consequential, record that version 1 of this toolkit does not cover it, and limit the check.
+    - If the study turns out to be consequential, stop. This version of the toolkit does not cover it.
   required_evidence:
     - Quotes naming the approach, the data mixes and the co-product rules.
   example_issues:
@@ -195,5 +202,5 @@
   human_judgement: partial
   judgement_note: Reading the approach from the choices alone needs care.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"

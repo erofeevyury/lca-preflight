@@ -28,11 +28,11 @@
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 I", page: 116, strength: shall, ilcd_marker: "none", anchor: "full LCI results shall be included"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 V", page: 120, strength: should, ilcd_marker: "ISO!", anchor: "list of all assumptions"}
   iso_pointer: ""
-  default_severity: moderate
+  default_severity: major
   human_judgement: partial
   judgement_note: Whether missing detail blocks reproduction depends on its weight in the results.
   automation: high
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: RC-02
@@ -117,6 +117,7 @@
     - The inventory is only a picture of a table.
   legitimate_exceptions:
     - Confidential or licensed data may not be shared; the statement should say so.
+    - In a report that is not a journal draft, a missing data availability statement alone is a note at most.
   sources:
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 I", page: 116, strength: may, ilcd_marker: "none", anchor: "recommended to enclose the modelled LCI data sets"}
   iso_pointer: ""
@@ -124,5 +125,35 @@
   human_judgement: none
   judgement_note: ""
   automation: high
-  status: maintainer_checked
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: RC-05
+  title: A stated critical review can be traced
+  category: reporting
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: The study says it was critically or externally reviewed, or claims ILCD compliance.
+  requirement_for: [ILCD]
+  instructions:
+    - Quote what the study says about critical review.
+    - If it says it was reviewed, check the reviewers and their affiliations are named, and the review report and responses are included or located.
+    - For an ILCD claim with no word on review, report a note. Whether a review is required depends on the ILCD review schemes, which this toolkit does not check.
+    - Do not count journal peer review as a critical review.
+  required_evidence:
+    - Quotes of the review statement, or the sections searched.
+  example_issues:
+    - The study says external experts reviewed it but names no one and gives no review report.
+    - Journal peer review is presented as the critical review.
+  legitimate_exceptions:
+    - A study that claims no review and no ILCD compliance need not mention one (for public comparisons see GS-05).
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 120, strength: shall, ilcd_marker: "none", anchor: "name and affiliation of reviewers"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.11 I", page: 51, strength: shall, ilcd_marker: "ISO!", anchor: "Decide whether a critical review shall be performed"}
+  iso_pointer: ""
+  default_severity: moderate
+  human_judgement: partial
+  judgement_note: Whether a review is required depends on the goal, the audience and the review schemes.
+  automation: partial
+  status: source_checked
   last_reviewed: "2026-12-29"

@@ -5,7 +5,7 @@ Sources: `ILCD-PROV` is the ILCD Handbook, General guide for Life Cycle Assessme
 
 ## GS-01 The goal of the study is stated
 
-Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Whether a short statement of purpose is specific enough is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
@@ -24,17 +24,20 @@ Applies when: Always
 **Legitimate, not a problem**
 - Research or method demonstration is a valid application if the study says so.
 - Funding and other actors may appear in the journal's funding and competing-interest statements.
+- A journal article that claims no standard need not name its audience or commissioner separately.
+- If the study claims no standard, a missing funding or competing-interest statement alone is a note at most.
 
 **Sources:** ILCD-PROV 5.2 I (SHALL, p. 15: "intended applications of"); ILCD-PROV 5.2 III (SHALL, p. 15: "internal or external reason(s)"); ILCD-PROV 5.2 IV (SHALL, p. 15: "audience(s) to whom"); ILCD-PROV 5.2 VI (SHALL, p. 16: "comparisons or comparative assertions across systems"); ILCD-PROV 5.2 VII (SHALL, p. 16: "commissioner of the study"); ILCD-PROV 5.3 I (SHALL, p. 16: "archetype goal situations")
 
 ## GS-02 Functional unit and reference flow are stated and used throughout
 
-Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: partial (Whether the unit captures the function that users care about is a judgement) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - Quote the functional unit and reference flow. Check the unit says what is provided, how much, for how long and how well, where these apply.
+- For a product whose performance changes with use or age (battery, solar panel, insulation), check the study considers the change and quantifies it where possible.
 - Check the reference flow is the amount of product that delivers the unit, with its assumptions (lifetime, losses, servings).
 - Compare the basis of results in tables, figures, abstract and conclusions with the stated unit, and check conversions.
 - If only a declared unit is used, check that the study says why.
@@ -105,14 +108,15 @@ Applies when: The study compares two or more products or systems.
 
 ## GS-05 Public comparative claims carry the required safeguards
 
-Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · checked by the maintainer
+Default severity: major · judgement: required (Whether wording amounts to a public comparative assertion is for the author and the journal. The ILCD review type follows a separate document that this toolkit has not assessed) · study type: comparisons only · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: The study states that one product is better than or equal to another, in a text meant for the public.
 
 **Check**
 - Quote each claim of superiority or equality, including in the title and abstract.
-- If only one or a few impact categories were assessed, check the study says the comparison cannot show overall environmental preference.
-- Check that no weighting supports the claim, and that the study says whether a critical review was done.
+- Check the claim rests on impact assessment results, not only on inventory figures such as energy use or mass.
+- If only one or a few impact categories were assessed, check the study says the comparison cannot show overall environmental preference. For an ILCD study, check it also names other impacts found likely to matter.
+- Check that no weighting supports the claim, and that the study says whether a critical review was done. Do not count a journal's peer review as the critical review.
 - Report what is missing. Leave it to the author to decide whether the claim is a comparative assertion.
 
 **Evidence needed**
@@ -121,25 +125,27 @@ Applies when: The study states that one product is better than or equal to anoth
 **Typical problems**
 - A comparison of carbon footprints calls product A more sustainable than product B.
 - A weighted single score supports a superiority claim in the abstract.
+- A product is called environmentally better on energy use alone, taken from the inventory.
 - A study that claims ILCD compliance says nothing about critical review.
 
 **Legitimate, not a problem**
 - Scenario or method studies that make no claim about marketed products.
+- A study that states internal use only and makes no public claim needs at most a note on what publication would require.
 - A clear statement that the comparison covers climate change only and does not show overall preference.
 - A comparison on one impact category may go further if it shows that other relevant impacts do not differ enough to change the conclusion.
 
-**Sources:** ILCD-PROV 6.10 VII (SHALL, p. 49: "not suitable to identify environmental preferable alternatives"); ILCD-PROV 8.4 III (SHALL, p. 106: "Weighting shall not be used"); ILCD-PROV 10.3 VII (SHALL, p. 120: "comparative studies intended to be disclosed to the public"); ILCD-PROV 6.11 I (SHALL, p. 51: "Decide whether a critical review shall be performed")
+**Sources:** ILCD-PROV 6.10 VII (SHALL, p. 49: "not suitable to identify environmental preferable alternatives"); ILCD-PROV 8.4 III (SHALL, p. 106: "Weighting shall not be used"); ILCD-PROV 10.3 VII (SHALL, p. 120: "comparative studies intended to be disclosed to the public"); ILCD-PROV 6.11 I (SHALL, p. 51: "Decide whether a critical review shall be performed"); ILCD-PROV 6.10 VI (SHALL, p. 49: "A Life Cycle Impact Assessment shall be performed")
 
 ## GS-06 The modelling approach is stated and applied consistently
 
-Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · checked by the maintainer
+Default severity: moderate · judgement: partial (Reading the approach from the choices alone needs care) · study type: all studies · ILCD requirement: yes · draft, not yet checked by the maintainer
 
 Applies when: Always
 
 **Check**
 - Find whether the study calls itself attributional or consequential (or names an ILCD goal situation), or what its choices imply.
 - Check that the data mixes (average or marginal) and the treatment of co-products and end of life fit that approach.
-- If the study is consequential, record that version 1 of this toolkit does not cover it, and limit the check.
+- If the study turns out to be consequential, stop. This version of the toolkit does not cover it.
 
 **Evidence needed**
 - Quotes naming the approach, the data mixes and the co-product rules.

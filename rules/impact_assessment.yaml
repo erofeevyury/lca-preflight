@@ -11,7 +11,7 @@
   instructions:
     - List the impact categories, indicators and methods with their versions.
     - Check that they fit the goal and the product's likely main impacts, and that left-out categories are named and justified.
-    - If the study is a declared carbon footprint, do not flag other categories as missing. Check that it states it cannot show overall environmental performance.
+    - If the study says it covers climate change only, do not flag other categories as missing. Check it says this cannot show overall environmental performance.
   required_evidence:
     - Method statements, the category list and the reasons for exclusions.
   example_issues:
@@ -19,7 +19,7 @@
     - A fertiliser study reports only climate change and calls the product environmentally better.
     - Categories with large contributions are dropped with no reason.
   legitimate_exceptions:
-    - A declared carbon footprint study covers climate change only and states that limit.
+    - A study that covers climate change only, on purpose, and states that limit.
     - A sector rule may fix the categories; the study should name it.
   sources:
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "5.2 II", page: 15, strength: shall, ilcd_marker: "none", anchor: "Impact coverage limitations"}
@@ -33,7 +33,7 @@
   human_judgement: partial
   judgement_note: Which categories matter for a product needs domain knowledge.
   automation: high
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: IA-02
@@ -46,6 +46,7 @@
   instructions:
     - For climate change, find the source of the global warming potentials and the time horizon.
     - Check that changed, added or regionalised factors are listed with their source and reason.
+    - For an ILCD study that changes or regionalises factors, check it shows they differ significantly from the generic ones and presents both.
     - Check whether important flows without a factor are reported.
   required_evidence:
     - Method statements and any custom factors.
@@ -63,10 +64,10 @@
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "10.3 IV", page: 118, strength: shall, ilcd_marker: "ISO!", anchor: "modifications of original, default LCIA method"}
   iso_pointer: ""
   default_severity: moderate
-  human_judgement: none
-  judgement_note: ""
+  human_judgement: partial
+  judgement_note: Whether a flow without a factor matters is a judgement.
   automation: high
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: IA-03

@@ -8,7 +8,7 @@
 | `01_reusable_cup/report.md` | The check, as a readable report |
 | `01_reusable_cup/report.json` | The same findings as JSON, matching `schemas/review_output.schema.json` |
 
-**This is not a test of how well the tool finds problems.** Claude Sonnet 5.6 wrote the study and then the report in one session, applying the skill's steps itself, so it knew what had been planted. The installed skill was not run. The example shows the format and the intended behaviour. For a real trial, give a new chat the skill and `study.md` only.
+**This is not a test of how well the tool finds problems.** Claude Sonnet 5.6 wrote the study and then the report in one session, applying the skill's steps itself, so it knew what had been planted. The installed skill was not run. When rules were added and changed on 29 December 2026, the same model checked the study against the new and changed rules only, and updated the report where a finding changed. The example shows the format and the intended behaviour. For a real trial, give a new chat the skill and `study.md` only.
 
 What was planted, and where the report picks it up:
 

@@ -59,8 +59,8 @@ Added by the design: `class`, `default_severity`, `iso_pointer`. The format is d
 | Status | Meaning | Rules now |
 |---|---|---|
 | `draft` | Written, sources not checked | 0 |
-| `source_checked` | AI located every cited ILCD passage by page and anchor words, and read it | 2 |
-| `maintainer_checked` | The maintainer read the cited text and agrees | 27 |
+| `source_checked` | AI located every cited ILCD passage by page and anchor words, and read it | 16 |
+| `maintainer_checked` | The maintainer read the cited text and agrees | 16 |
 
 Only `maintainer_checked` rules are released. [Rule authoring guidelines](rule_authoring_guidelines.md) say how to check one.
 
@@ -69,11 +69,11 @@ Only `maintainer_checked` rules are released. [Rule authoring guidelines](rule_a
 | Area | Topic: rules |
 |---|---|
 | Goal and scope | Intended application, objectives, audience: GS-01. Functional unit, reference flow: GS-02. Comparative assertions: GS-05. Methodological consistency: GS-06, IN-04 |
-| System boundary | Included stages: SB-01. Exclusions, cut-off, infrastructure and capital goods: SB-02. Place, time, technology: SB-03 |
-| Inventory | Primary and secondary data, provenance: LI-01. Data quality, mass and energy balances: LI-02. Completeness, missing and proxy data: LI-03. Allocation, multifunctionality: LI-04. Recycling: LI-05. Electricity: LI-06. Biogenic carbon and storage: LI-07. Representativeness: SB-03 |
+| System boundary | Included stages: SB-01. Exclusions, cut-off, infrastructure and capital goods: SB-02. Place, time, technology: SB-03. Offsets and outside credits: SB-04 |
+| Inventory | Primary and secondary data, provenance: LI-01. Data quality, mass and energy balances: LI-02. Completeness, missing and proxy data: LI-03. Allocation, multifunctionality: LI-04. Recycling: LI-05. Electricity: LI-06. Biogenic carbon and storage: LI-07. Farm and forest field emissions: LI-08. Representativeness: SB-03 |
 | Impact assessment | Categories, methods, versions: IA-01. Factors, GWPs, time horizon: IA-02. Normalisation, weighting: IA-03. Reading indicators: IA-04 |
 | Interpretation | Significant issues: IN-01. Sensitivity, uncertainty: IN-02. Differences between alternatives: IN-03. Completeness and consistency checks: IN-04. Limitations, robustness, generalisability: IN-05 |
-| Reporting | Transparency, assumptions, reproducibility: RC-01. Numbers and units: RC-02. Abstract and conclusions against results: RC-03. Data availability, supplements: RC-04 |
+| Reporting | Transparency, assumptions, reproducibility: RC-01. Numbers and units: RC-02. Abstract and conclusions against results: RC-03. Data availability, supplements: RC-04. Critical review claims: RC-05 |
 
 Comparison rules (GS-03, GS-04, GS-05, IN-03) are skipped when nothing is compared.
 

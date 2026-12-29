@@ -10,7 +10,7 @@ State: 29 December 2026, ruleset 0.1.0, after the Stage 6 benchmark ([`validatio
 
 ## The rules
 
-- **Draft rules.** All 29 were drafted by AI, checked by AI against their sources and then by the maintainer. GS-04 and LI-07 have since had a citation corrected and wait for the maintainer's re-check. None is released yet.
+- **Draft rules.** All 32 were drafted by AI and checked by AI against their sources. The maintainer has checked 16; 16 changed or new rules wait for that check. None is released yet.
 - They rest on the ILCD General guide (2010) and, for interpretation, on one article. The guide follows ISO 14044:2006 and predates its amendments. **No ISO 14040 or 14044 requirement is checked yet;** the two standards will be obtained and included later.
 - Outside their scope: carbon footprint standards, PEF, EPD and consequential LCA.
 - In the benchmark the assistant often applied rules that should have been skipped, and often lowered the default severity, which suggests the applicability wording and the defaults need work.

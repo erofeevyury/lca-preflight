@@ -110,7 +110,9 @@
     - List the multifunctional processes.
     - For each, quote the method (subdivision, substitution or system expansion, or allocation and its key) and the reason.
     - Check that similar cases follow the same rule, that allocated shares add up to 100%, and that key values (prices, heating values) are given.
-    - Do not call a method wrong. For an ILCD study in Situation A, check the guide's order (subdivision, then substitution, then allocation) or a stated reason for departing.
+    - Where several methods are legitimate, do not call one of them wrong.
+    - For an ILCD study, check the guide's order for its goal situation (subdivision first; then substitution in A, B and C1, or allocation in C2) and that any other route is explained.
+    - For an ILCD study that allocates, check it looked for a physical cause first and says why none exists before using market value.
   required_evidence:
     - The co-product list, method statements and allocation factors.
   example_issues:
@@ -125,12 +127,15 @@
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 III", page: 94, strength: shall, ilcd_marker: "ISO!", anchor: "following two-step procedure"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VII", page: 100, strength: shall, ilcd_marker: "none", anchor: "using the same allocation criteria"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VIII", page: 100, strength: shall, ilcd_marker: "none", anchor: "sum of the inventories allocated to all co-products"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 30, strength: may, ilcd_marker: "ISO!", anchor: "if modelling of substitution is not feasible"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 33, strength: shall, ilcd_marker: "ISO!", anchor: "Multifunctionality of processes and systems shall be solved with substitution"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 III", page: 95, strength: shall, ilcd_marker: "ISO!", anchor: "Justify non-existence of determining physical causality"}
   iso_pointer: ""
   default_severity: major
   human_judgement: partial
   judgement_note: Whether an allocation key reflects a real relationship between co-products is a judgement.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-05
@@ -144,7 +149,8 @@
     - Quote the approach for recycled inputs and for recovery at end of life (for example recycled content, a substitution credit, or a formula that shares the benefit).
     - Check that the same material does not get both a burden-free input and a full recovery credit without a stated rule.
     - Check that recovery rates, quality losses and the displaced product are given.
-    - For an ILCD study in Situation A, check that the avoided primary production is substituted at end of life, as the guide requires.
+    - For an ILCD study in Situation A, B or C1, check recovery at end of life substitutes the avoided primary production. If the study allocates instead, check it says why substitution was not feasible and that this does not favour the studied product.
+    - For an ILCD study in Situation C2, check recovery is handled by allocation.
   required_evidence:
     - Quotes of the approach, rates, quality factors and displaced products.
   example_issues:
@@ -152,18 +158,21 @@
     - A credit is applied with no recycling rate or substitution ratio.
     - A credit appears in the results but not in the methods.
   legitimate_exceptions:
-    - Different approaches to recycling are legitimate if stated and applied consistently.
+    - Outside an ILCD claim, different approaches to recycling are legitimate if stated and applied consistently.
+    - Under ILCD, allocation is accepted where substitution was not feasible and allocation does not favour the studied product.
     - Showing results with and without credits is good practice.
   sources:
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 31, strength: shall, ilcd_marker: "ISO!", anchor: "Recyclability substitution of primary route market mix"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VI", page: 96, strength: shall, ilcd_marker: "ISO!", anchor: "Attributional modelling of reuse, recycling, recovery"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.9.3 VIII", page: 100, strength: shall, ilcd_marker: "none", anchor: "sum of the inventories allocated to all co-products"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 32, strength: may, ilcd_marker: "ISO!", anchor: "if modelling the substitution is not feasible"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "6.5.4 I", page: 33, strength: shall, ilcd_marker: "ISO!", anchor: "Cases of waste and end-of-life treatment shall be solved via allocation"}
   iso_pointer: ""
   default_severity: major
   human_judgement: partial
   judgement_note: Spotting double counting across life cycles can need expert knowledge.
   automation: partial
-  status: maintainer_checked
+  status: source_checked
   last_reviewed: "2026-12-29"
 
 - id: LI-06
@@ -209,6 +218,7 @@
     - Quote how biogenic carbon uptake and release are counted, and whether land use change emissions are included.
     - Check that any credit for storage or delayed emissions is declared, justified by the goal, and shown with and without the credit.
     - Check that emissions after 100 years are reported separately where relevant, for example from landfill.
+    - Judge a gap by whether it could change a result or conclusion. Where it clearly cannot, report it as a note.
   required_evidence:
     - Quotes of the carbon accounting and land use statements.
   example_issues:
@@ -217,7 +227,7 @@
     - Land use change is not mentioned for a crop-based product.
   legitimate_exceptions:
     - Some guidance counts neither uptake nor release. This can be legitimate if stated and consistent, but the ILCD guide asks for uptake to be inventoried.
-    - Land use change may be left out where the study explains why.
+    - Outside an ILCD claim, land use change may be left out where the study explains why; ILCD asks for direct land use change to be inventoried where the impact method needs it.
   sources:
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.6 II", page: 80, strength: shall, ilcd_marker: "none", anchor: "shall be inventoried along the needs"}
     - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.3.6 III", page: 80, strength: shall, ilcd_marker: "ISO!", anchor: "Emissions from land use and transformation"}
@@ -230,6 +240,39 @@
   default_severity: major
   human_judgement: partial
   judgement_note: How to treat biogenic carbon depends on the product and the guidance followed.
+  automation: partial
+  status: source_checked
+  last_reviewed: "2026-12-29"
+
+- id: LI-08
+  title: Field emissions are modelled for farm and forest products
+  category: inventory
+  class: framework_specific
+  applies_to: {study_types: [single_system, comparison], frameworks: [any]}
+  triggered_when: The study models crop growing, livestock on land, forestry or other managed land, or a farm crop or feed is a main input.
+  requirement_for: [ILCD]
+  instructions:
+    - Find how emissions to air and water from applied fertilisers and agrochemicals are estimated, and quote the method or model.
+    - Check that nitrogen and phosphorus losses are covered (for example nitrous oxide, ammonia, nitrate, phosphate).
+    - For an ILCD study, check only the amounts leaving the site are counted as emissions to air or water.
+    - For bought crops or feed, check the dataset is named so a reader can tell whether it includes field emissions.
+  required_evidence:
+    - Quotes of the field emission method, or of the dataset that includes these emissions.
+  example_issues:
+    - Fertiliser use is listed but no nitrous oxide or nitrate emission.
+    - The whole applied amount of a pesticide is counted as an emission to water.
+  legitimate_exceptions:
+    - A named background dataset that already includes field emissions.
+    - Emissions that would occur without land management need not be counted.
+    - Outside an ILCD claim, a stated database convention, such as counting applied pesticide as an emission to farm soil, is not a problem.
+  sources:
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.4.1 I", page: 84, strength: shall, ilcd_marker: "ISO!", anchor: "net interventions related to human land management"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.4.1 I", page: 85, strength: shall, ilcd_marker: "ISO!", anchor: "only the amounts that leave the site"}
+    - {document: ILCD-PROV, version: "1st edition, March 2010", location: "7.4.4.1 I", page: 85, strength: should, ilcd_marker: "ISO!", anchor: "Nitrate, Phosphate and other substances"}
+  iso_pointer: ""
+  default_severity: major
+  human_judgement: required
+  judgement_note: Which emission model suits a site needs knowledge of the farming system.
   automation: partial
   status: source_checked
   last_reviewed: "2026-12-29"

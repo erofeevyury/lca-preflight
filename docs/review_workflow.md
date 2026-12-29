@@ -7,9 +7,9 @@ The workflow in outline. The instructions the assistant follows are in `skills/l
 | Step | What happens | Stops or warns |
 |---|---|---|
 | 0 Permission | Asks: your own study, co-authored with consent, or openly licensed? | A manuscript received for review: stop and offer the checklist. Hosted assistant: warn about confidential data |
-| 1 Scope and profile | Is it in scope? Study type, comparison, public claim, claimed frameworks, what was provided (text, supplement, data) | Stops if out of scope. Asks when unclear |
-| 2 Select rules | Takes the rules that fit and lists the ones skipped, with the reason | |
-| 3 Find evidence | For each rule, quotes with their location, or a record of where it looked | |
+| 1 Scope and profile | Is it in scope? Study type, comparison, public claim, claimed frameworks, what was provided (text, supplement, data) | Stops if out of scope. Asks when unclear, and asks for a better copy of anything that cannot be read |
+| 2 Select rules | Answers the condition of every conditional rule first, then lists the ones skipped, with the reason | A skipped rule appears nowhere else |
+| 3 Find evidence | Reads the whole study, in parts if it is long. For each rule, quotes with their location, or a record of where it looked | Parts not read or not readable: `cannot_assess` |
 | 4 Judge | Gives a type, severity and confidence | Without evidence or a search record there is no finding |
 | 5 Cross-check | Functional unit, reference flow, boundary and key numbers across abstract, methods, tables and conclusions. Sums recomputed, with code where the assistant can run it | |
 | 6 Report | Findings, what could not be assessed, limits, AI-use statement | |

@@ -124,13 +124,14 @@ An invented study, cut down to two findings and one skipped rule, so it does not
 ## Report outline
 
 1. Run record and study profile
-2. Warnings, if any
-3. Findings: major, moderate, minor, notes
-4. Needs your judgement
-5. Could not be assessed
-6. Rules with nothing found, and rules skipped
-7. Limits of this check
-8. Draft AI-use statement
+2. Start here: up to five major findings, one line each
+3. Warnings, if any
+4. Findings: major, moderate, minor, notes
+5. Needs your judgement
+6. Could not be assessed
+7. Rules with nothing found, and rules skipped
+8. Limits of this check
+9. Draft AI-use statement
 
 The layout the skill follows is in `skills/lca-preflight/references/report_format.md`.
 

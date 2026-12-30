@@ -4,11 +4,12 @@ from __future__ import annotations
 
 import argparse
 import sys
+import traceback
 from pathlib import Path
 
 from . import __version__, document, report, report_checks, results, rules, study
 from .errors import InputError
-from .textio import read_text
+from .textio import printable, read_text
 
 STUDY_PREFACE = "Computed mismatches and word-pattern hints, not judgements. Check each one in the study."
 REPORT_PREFACE = "What can be checked mechanically. It does not say whether a finding is right."
@@ -46,14 +47,21 @@ def _run(args: argparse.Namespace) -> tuple[str, list[results.Item], list[str], 
 
 
 def main(argv: list[str] | None = None) -> int:
+    """Run the command line and return the exit code. See EXIT_CODES."""
     args = build_parser().parse_args(argv)
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
             stream.reconfigure(errors="replace")
     try:
         title, items, notes, inputs, preface = _run(args)
-    except InputError as error:
-        print(f"error: {error}", file=sys.stderr)
+    except (InputError, OSError) as error:
+        print(f"error: {printable(str(error), 600)}", file=sys.stderr)
+        return 2
+    except Exception as error:  # a fault here must not exit with 1, which means "something to look at"
+        for frame in traceback.format_tb(error.__traceback__):
+            print(frame.rstrip(), file=sys.stderr)
+        print(f"error: the check failed ({type(error).__name__}: {printable(str(error), 300)}).", file=sys.stderr)
+        print("Please report this as a bug. Do not send a study you may not share.", file=sys.stderr)
         return 2
     if args.json:
         print(results.as_json(args.command, inputs, items, notes))

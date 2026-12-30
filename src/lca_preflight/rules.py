@@ -11,6 +11,8 @@ from typing import Any
 
 @dataclass(frozen=True)
 class Rule:
+    """What the checker needs to know about one rule."""
+
     id: str
     title: str
     category: str
@@ -21,6 +23,8 @@ class Rule:
 
 @dataclass(frozen=True)
 class Ruleset:
+    """The rules shipped with the package, and whether they are still a draft."""
+
     version: str
     status: str  # "draft" or "released"
     status_line: str
@@ -39,6 +43,7 @@ def schema() -> dict[str, Any]:
 
 @cache
 def load() -> Ruleset:
+    """The packaged ruleset, read once."""
     data = json.loads(data_text("rules.json"))
     rules = {
         r["id"]: Rule(

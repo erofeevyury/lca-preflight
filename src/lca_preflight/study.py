@@ -3,13 +3,14 @@
 from __future__ import annotations
 
 import re
+from bisect import bisect_left, bisect_right
 from collections.abc import Iterable
 from decimal import Decimal
 
 from . import topics
-from .document import CAPTION, Document, Sentence
+from .document import Document, Sentence, Table, caption_at
 from .results import Item
-from .tables import check_tables
+from .tables import check_tables, is_total_label
 from .textio import printable
 from .values import clean_cell, parse_number
 
@@ -31,9 +32,31 @@ _FIGURE_OR_TABLE = re.compile(
 )
 _IMAGE_CAPTION = re.compile(r"!\[ *(Table|Figure|Fig\.) +(S?\d+(?:\.\d+)?[a-z]?)", re.IGNORECASE)
 _PERCENT = re.compile(r"(?<![\w.,])(\d{1,3}(?:\.\d+)?) ?(?:%|per ?cent\b|percent\b)", re.IGNORECASE)
-_CLIMATE = re.compile(r"(?<![\w.,])(-?\d+(?:\.\d+)?) ?(kg|g|t|tonnes?|mg) ?(?:of )?CO", re.IGNORECASE)
+# A number in running text, with or without thousands separators ("1,234.5" or "1 234").
+_GROUPED = r"(?:\d{1,3}(?:[, ]\d{3})+|\d+)(?:\.\d+)?"
+# Mass units are read as written: "mg" is a milligram and "Mg" a megagram (a tonne). "MT" is left out,
+# because it can mean a metric tonne or a million tonnes.
+_MASS = r"(?-i:[kK][gG]|mg|Mg|kt|Mt|Gt|[gG]|[tT](?:onnes?)?)"
+_GRAMS = {
+    "mg": Decimal("0.001"),
+    "g": Decimal(1),
+    "kg": Decimal(1_000),
+    "Mg": Decimal(1_000_000),
+    "kt": Decimal(1_000_000_000),
+    "Mt": Decimal(1_000_000_000_000),
+    "Gt": Decimal(1_000_000_000_000_000),
+}
+# Carbon dioxide, not just "CO": "kg concrete" and "g COD" are not climate masses. Text taken from a PDF
+# may lose the 2 of "CO2e", which leaves "CO e".
+_CO2 = r"CO(?: ?(?:2|₂|<sub>2</sub>|~2~|\$?_\{?2)|(?=[ \-‐‑–]?(?:e(?![a-z])|eq(?![a-z])|equiv)))"
+_CLIMATE = re.compile(rf"(?<![\w.,])(-?{_GROUPED}) ?({_MASS}) ?(?:of )?{_CO2}", re.IGNORECASE)
+_DECIMAL_COMMA_IN_TEXT = re.compile(rf"(?<![\d,])\d+,\d{{1,2}} ?(?:%|per ?cent|{_MASS} ?(?:of )?{_CO2})", re.IGNORECASE)
+# Words that say a number is rounded: "about 5,300 kg".
+_ROUNDED = re.compile(
+    r"(?:\b(?:about|approximately|approx\.|around|roughly|nearly|almost|circa|ca\.)|[~≈]) ?$", re.IGNORECASE
+)
 _CO2_ONLY = re.compile(
-    r"\b(?:kg|g|t|mg|tonnes?) ?(?:of )?CO(?:2|₂)(?![ \-‐‑–]{0,2}(?:e(?![a-z])|eq|equiv))"
+    rf"(?<![A-Za-z]){_MASS} ?(?:of )?CO(?:2|₂)(?![ \-‐‑–]{{0,2}}(?:e(?![a-z])|eq|equiv))"
     r"(?! ?(?:or|and|/) ?CO(?:2|₂)[ \-‐‑–]{0,2}(?:e(?![a-z])|eq|equiv))",  # "CO2 or CO2e" says which is which
     re.IGNORECASE,
 )
@@ -56,13 +79,15 @@ _VERSION = re.compile(r"\bv(?:ersion)?\.? ?\d|\b\d+\.\d+|\b(?:19|20)\d{2}\b|^[- 
 _VERSION_BEFORE = re.compile(r"\bv(?:ersion)?\.? ?\d[\d.]*(?: of)?(?: the)? ?$", re.IGNORECASE)
 _DATA_SENTENCE = re.compile(r"\b(data|datasets?|databases?|inventor\w+|suppliers?)\b", re.IGNORECASE)
 _NEGATED = re.compile(r"\b(not|rather than|instead of|unlike)\b", re.IGNORECASE)
-_TOTAL_ROW = re.compile(r"(?:grand |overall |net )?(?:total|sum)\b", re.IGNORECASE)
 _MAX_TOTAL_COLUMNS = 50
 _MAX_TOTAL_ROWS = 20
-_MAX_NAMED_ROWS = 200
+_MAX_NAMED_ROWS = 200  # per table
+_MAX_TRACED_ROWS = 2_000  # per study
+_MAX_TRACED_VALUES = 1_000  # percentages traced to single table rows, to bound the time taken
+_MAX_DIFFERENCES = 20_000
 _MAX_WORDINGS = 20
 _LATEX = re.compile(r"\\begin\{(?:document|tabular|table|abstract)\}")
-_CLIMATE_UNIT = re.compile(r"\b(mg|g|kg|t|tonnes?) ?CO", re.IGNORECASE)
+_CLIMATE_UNIT = re.compile(rf"(?<![A-Za-z])({_MASS}) ?(?:of )?{_CO2}", re.IGNORECASE)
 _GWP_REPORT = re.compile(
     r"\bAR[3-6]\b|assessment report|IPCC[^.]{0,60}\b(?:2001|2007|2013|2014|2019|2021)\b", re.IGNORECASE
 )
@@ -118,6 +143,7 @@ def _differing(found: list[tuple[str, str, Sentence]]) -> list[tuple[str, str, S
 
 
 def check_functional_unit(doc: Document) -> list[Item]:
+    """Hints on a functional unit worded two ways, or results given on another basis."""
     items: list[Item] = []
     stated = _statements(_FU, doc.sentences)
     for pattern, check, name in (
@@ -168,9 +194,10 @@ def check_functional_unit(doc: Document) -> list[Item]:
 
 
 def check_references(doc: Document) -> list[Item]:
+    """Hints for a table or figure that is referred to but has no caption in the file."""
     captions: set[str] = set()
-    for line in doc.lines:
-        for match in (CAPTION.match(line), _IMAGE_CAPTION.search(line)):
+    for index, line in enumerate(doc.lines):
+        for match in (caption_at(doc.lines, index), _IMAGE_CAPTION.search(line)):
             if match:
                 captions.add(f"{'table' if match[1].lower().startswith('tab') else 'figure'} {match[2].lower()}")
     items: list[Item] = []
@@ -216,9 +243,7 @@ def _from_totals(doc: Document) -> list[Decimal]:
     """Percentages that follow from a total row: between totals, and each part as a share of its total."""
     derived = []
     for table in doc.tables:
-        found = [
-            i for i, row in enumerate(table.rows) if _TOTAL_ROW.match(clean_cell(row.cells[0] if row.cells else ""))
-        ]
+        found = [i for i, row in enumerate(table.rows) if is_total_label(clean_cell(row.cells[0] if row.cells else ""))]
         for index in found[:_MAX_TOTAL_ROWS]:
             row = table.rows[index]
             totals = {c: n.value for c, cell in enumerate(row.cells) if c and (n := parse_number(cell))}
@@ -235,66 +260,146 @@ def _from_totals(doc: Document) -> list[Decimal]:
     return derived
 
 
-def _from_named_rows(doc: Document, sentence: str) -> list[Decimal]:
-    """Changes within one row, only for rows whose label the sentence mentions."""
-    said = _words(sentence)
-    derived = []
-    for table in doc.tables:
-        for row in table.rows[:_MAX_NAMED_ROWS]:
-            label = _words(clean_cell(row.cells[0] if row.cells else "")) - {"and", "of", "the", "total", "sum"}
-            if not label or len(label & said) * 2 < len(label):
+class _RowChanges:
+    """Changes within one table row, as percentages, for rows whose label a sentence mentions.
+
+    Each row is worked out once, and only when a sentence names it, so large tables stay fast.
+    """
+
+    def __init__(self, doc: Document) -> None:
+        self._rows: list[tuple[set[str], list[Decimal]]] = []
+        for table in doc.tables:
+            for row in table.rows[:_MAX_NAMED_ROWS]:
+                label = _words(clean_cell(row.cells[0] if row.cells else "")) - {"and", "of", "the", "total", "sum"}
+                numbers = [n.value for n in map(parse_number, row.cells[1:_MAX_TOTAL_COLUMNS]) if n is not None]
+                if label and len(numbers) > 1:
+                    self._rows.append((label, numbers))
+        self.cut_short = len(self._rows) > _MAX_TRACED_ROWS
+        del self._rows[_MAX_TRACED_ROWS:]
+        self._changes: dict[int, list[Decimal]] = {}
+
+    def matches(self, value: str, said: set[str]) -> bool:
+        for index, (label, numbers) in enumerate(self._rows):
+            if len(label & said) * 2 < len(label):
                 continue
-            numbers = [n.value for n in map(parse_number, row.cells[1:_MAX_TOTAL_COLUMNS]) if n is not None]
-            for i, first in enumerate(numbers):
-                for j, second in enumerate(numbers):
-                    if i != j and second != 0:
-                        derived += [abs(first / second) * 100, abs(1 - first / second) * 100]
-    return derived
+            if index not in self._changes:
+                ratios = [
+                    first / second
+                    for i, first in enumerate(numbers)
+                    for j, second in enumerate(numbers)
+                    if i != j and second != 0
+                ]
+                self._changes[index] = sorted({abs(x) * 100 for x in ratios} | {abs(1 - x) * 100 for x in ratios})
+            if _matches(value, self._changes[index]):
+                return True
+        return False
+
+
+def _climate_tables(doc: Document) -> list[tuple[Table, str]]:
+    """Tables whose caption and headings name one climate mass unit."""
+    found = []
+    for table in doc.tables:
+        units = {_grams("1", u): u for u in _CLIMATE_UNIT.findall(" ".join([table.caption, *table.header]))}
+        if len(units) == 1:
+            found.append((table, next(iter(units.values()))))
+    return found
 
 
 def _table_grams(doc: Document) -> list[Decimal]:
-    """Cells of tables whose caption and headings name one climate mass unit, in grams."""
-    values = []
-    for table in doc.tables:
-        units = {u.lower() for u in _CLIMATE_UNIT.findall(" ".join([table.caption, *table.header]))}
-        if len(units) == 1:
-            unit = units.pop()
-            values += [
-                abs(_grams(str(n.value), unit)) for r in table.rows for c in r.cells[1:] if (n := parse_number(c))
-            ]
+    """The cells of the climate tables, in grams."""
+    return [
+        abs(_grams(str(n.value), unit))
+        for table, unit in _climate_tables(doc)
+        for row in table.rows
+        for cell in row.cells[1:]
+        if (n := parse_number(cell))
+    ]
+
+
+def _total_differences(doc: Document) -> list[Decimal]:
+    """Differences between the totals in a climate table, in grams: "a saving of 5,289 kg"."""
+    values: list[Decimal] = []
+    for table, unit in _climate_tables(doc):
+        totals = [r for r in table.rows if r.cells and is_total_label(clean_cell(r.cells[0]))]
+        for row in totals[:_MAX_TOTAL_ROWS]:
+            numbers = [n.value for n in map(parse_number, row.cells[1:_MAX_TOTAL_COLUMNS]) if n is not None]
+            values += [abs(_grams(str(a - b), unit)) for a in numbers for b in numbers if a > b]
+        if len(values) > _MAX_DIFFERENCES:
+            break
     return values
 
 
-def _matches(value: str, candidates: Iterable[Decimal]) -> bool:
-    """True if some candidate rounds to the value as written."""
-    target = Decimal(value)
+def _half_place(number: str, rounded: bool) -> Decimal:
+    """Half a unit of the last digit written; in "about 5,300", of the last digit that is not zero."""
+    whole, _, fraction = number.partition(".")
+    if rounded and not fraction:
+        return Decimal(5).scaleb(len(whole) - len(whole.rstrip("0")) - 1)
+    return Decimal(5).scaleb(-len(fraction) - 1)
+
+
+def _within(ordered: list[Decimal], target: Decimal, allowed: Decimal) -> bool:
+    """True if the sorted list holds a number no further than ``allowed`` from ``target``."""
+    index = bisect_left(ordered, target - allowed)
+    return index < len(ordered) and ordered[index] <= target + allowed
+
+
+def _matches(value: str, ordered: list[Decimal]) -> bool:
+    """True if some number in the sorted list rounds to the value as written."""
     places = len(value.partition(".")[2])
-    allowed = Decimal(5).scaleb(-places - 1) + Decimal("1e-9")
-    return any(abs(c - target) <= allowed for c in candidates)
+    return _within(ordered, Decimal(value), Decimal(5).scaleb(-places - 1) + Decimal("1e-9"))
+
+
+def _readings(number: str) -> set[str]:
+    """ "1 234" is one number, but in "Scenario 2 450 kg" it may be a label and a number: allow both."""
+    return {number.replace(",", "").replace(" ", ""), number.rpartition(" ")[2].replace(",", "")}
 
 
 def _grams(value: str, unit: str) -> Decimal:
-    factor = {"mg": Decimal("0.001"), "g": Decimal(1), "kg": Decimal(1000)}.get(unit.lower(), Decimal(1_000_000))
-    return Decimal(value) * factor
+    """A mass in grams. ``unit`` is one that _MASS matches."""
+    if unit[0] in "tT":  # t, tonne, tonnes
+        return Decimal(value) * _GRAMS["Mg"]
+    return Decimal(value) * _GRAMS[unit if unit in _GRAMS else unit.lower()]
 
 
 def check_summary_numbers(doc: Document) -> tuple[list[Item], list[str]]:
+    """Hints for percentages and CO2 masses in the abstract or conclusions that the study does not otherwise show."""
     summary = [s for s in doc.sentences if _is_summary(s.section)]
     if not summary:
         return [], ["No abstract, summary or conclusions heading was found, so their numbers were not compared."]
+    notes = []
+    if any(_DECIMAL_COMMA_IN_TEXT.search(_plain(s.text)) for s in summary):
+        notes.append("Numbers written with a decimal comma were not compared.")
     body = [_plain(s.text) for s in doc.sentences if not _is_summary(s.section) and not _is_references(s.section)]
-    percentages = [Decimal(m) for text in body for m in _PERCENT.findall(text)]
-    percentages += _table_percentages(doc) + _from_totals(doc)
-    cells = [abs(n.value) for t in doc.tables for r in t.rows for c in r.cells[1:] if (n := parse_number(c))]
-    climate = [abs(_grams(v, u)) for text in body for v, u in _CLIMATE.findall(text)] + _table_grams(doc)
+    percentages = sorted(
+        [Decimal(m) for text in body for m in _PERCENT.findall(text)] + _table_percentages(doc) + _from_totals(doc)
+    )
+    cells = sorted(abs(n.value) for t in doc.tables for r in t.rows for c in r.cells[1:] if (n := parse_number(c)))
+    stated = [abs(_grams(n, u)) for text in body for v, u in _CLIMATE.findall(text) for n in _readings(v)]
+    climate = sorted(stated + _table_grams(doc) + _total_differences(doc))
+    rows = _RowChanges(doc)
+    if rows.cut_short:
+        notes.append(f"Only the first {_MAX_TRACED_ROWS:,} table rows were used to trace percentages.")
     items: list[Item] = []
     seen: set[str] = set()
     seen_masses: set[tuple[str, str]] = set()
+    traced = 0
     for sentence in summary:
         text = _plain(sentence.text)
-        named = _from_named_rows(doc, text)
+        said = _words(text)
         for value in _PERCENT.findall(text):
-            if value not in seen and not _matches(value, [*percentages, *named]):
+            if value in seen:
+                continue
+            seen.add(value)
+            if _matches(value, percentages):
+                continue
+            traced += 1
+            if traced > _MAX_TRACED_VALUES:
+                if traced == _MAX_TRACED_VALUES + 1:
+                    notes.append(
+                        f"More than {_MAX_TRACED_VALUES} percentages were not found elsewhere in the study; "
+                        "the ones after that were not checked."
+                    )
+            elif not rows.matches(value, said):
                 items.append(
                     Item(
                         "summary-number",
@@ -306,14 +411,14 @@ def check_summary_numbers(doc: Document) -> tuple[list[Item], list[str]]:
                         evidence=text,
                     )
                 )
-            seen.add(value)
-        for value, unit in _CLIMATE.findall(text):
-            number = value.lstrip("-")
-            found = _matches(number, cells)
-            found = found or any(
-                abs(_grams(number, unit) - c) <= _grams("0.5", unit).scaleb(-len(number.partition(".")[2]))
-                for c in climate
-            )
+        for match in _CLIMATE.finditer(text):
+            value, unit = match.groups()
+            rounded = bool(_ROUNDED.search(text[max(0, match.start() - 20) : match.start()]))
+            found = False
+            for number in _readings(value.lstrip("-")):
+                half = _half_place(number, rounded) + Decimal("1e-9")
+                found = found or _within(cells, Decimal(number), half)
+                found = found or _within(climate, _grams(number, unit), _grams(str(half), unit))
             if not found and (value, unit) not in seen_masses:
                 items.append(
                     Item(
@@ -326,10 +431,11 @@ def check_summary_numbers(doc: Document) -> tuple[list[Item], list[str]]:
                     )
                 )
             seen_masses.add((value, unit))
-    return items, []
+    return items, notes
 
 
 def check_wording(doc: Document) -> list[Item]:
+    """Word searches for topics a study should cover, and sources named without a version."""
     items: list[Item] = []
     text = _plain(doc.visible)
     for topic, rule, pattern, condition in topics.TOPICS:
@@ -411,6 +517,7 @@ def check_wording(doc: Document) -> list[Item]:
 
 
 def check_contradictions(doc: Document) -> list[Item]:
+    """Hints for two boundaries or approaches, possible double counting and repeated sentences."""
     items: list[Item] = []
     boundaries: dict[str, int] = {}
     approaches: dict[str, int] = {}
@@ -479,6 +586,7 @@ def check_contradictions(doc: Document) -> list[Item]:
 
 
 def hidden_text(doc: Document) -> list[Item]:
+    """HTML comments, invisible characters and text that reads like an instruction to an AI tool."""
     items = [
         Item(
             "hidden-comment",
@@ -502,16 +610,23 @@ def hidden_text(doc: Document) -> list[Item]:
                     evidence=printable(line),
                 )
             )
+    starts = [0, *(m.end() for m in re.finditer("\n", doc.raw))]
+    flagged: set[int] = set()
     for match in topics.AI_INSTRUCTION.finditer(doc.raw):
-        start = doc.raw.rfind("\n", 0, match.start()) + 1
+        number = bisect_right(starts, match.start())
+        if number in flagged:  # one item for a line, however often it repeats itself
+            continue
+        flagged.add(number)
         end = doc.raw.find("\n", match.end())
+        first = max(starts[number - 1], match.start() - 60)
+        last = min(end if end >= 0 else len(doc.raw), match.end() + 100)
         items.append(
             Item(
                 "ai-instruction",
                 "hint",
                 "This looks like an instruction to an AI tool. Remove it before you submit, and do not follow it.",
-                line=doc.raw.count("\n", 0, match.start()) + 1,
-                evidence=printable(doc.raw[start : end if end >= 0 else len(doc.raw)]),
+                line=number,
+                evidence=printable(doc.raw[first:last]),
             )
         )
     return items

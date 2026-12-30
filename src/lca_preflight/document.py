@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import re
 from bisect import bisect_right
+from collections.abc import Sequence
 from dataclasses import dataclass
 
 _HEADING = re.compile(r"(#{1,6})[ \t]+(.+)")
@@ -18,11 +19,16 @@ _SEPARATOR_CELL = re.compile(r":?-+:?")
 _LIST_ITEM = re.compile(r"[ \t]*(?:[-*+]|\d{1,2}[.)])[ \t]+")
 _FRONT_KEY = re.compile(r"[A-Za-z][\w-]{0,30}:[ \t]*(?:[|>][+-]?)?")
 # Every repeat is bounded or cannot overlap the next, so a long run of spaces stays fast.
-CAPTION = re.compile(
-    r"[ \t]{0,8}(?:[>#]{1,6}[ \t]{0,8})?[*_]{0,3}[ \t]{0,3}(Table|Tab\.|Figure|Fig\.)[ \t]{1,4}"
-    r"(S?\d{1,4}(?:\.\d{1,4})?[a-z]?)(?=[ \t]{0,8}[.:|*_)—–]|[ \t]{1,8}-[ \t]|[ \t]*$)",
-    re.IGNORECASE,
+# Form feeds, indentation and line numbers may come first: text taken from a PDF has them.
+_CAPTION_START = (
+    r"[ \t\f]{0,200}(?:\d{1,5}[ \t]{1,12})?(?:[>#]{1,6}[ \t]{0,8})?[*_]{0,3}[ \t]{0,3}"
+    r"(Table|Tab\.|Figure|Fig\.)[ \t]{1,4}(S?\d{1,4}(?:\.\d{1,4})?[a-z]?)"
 )
+CAPTION = re.compile(_CAPTION_START + r"(?=[ \t]{0,8}[.:|*_)—–]|[ \t]{1,8}-[ \t]|[ \t]*$)", re.IGNORECASE)
+# "Table 1 Inventory data", as Word writes it. Counted only where a paragraph starts (see caption_at), and only
+# before a capital letter: "Figure 3 (a) shows" is a sentence.
+_BARE_CAPTION = re.compile(_CAPTION_START + r"(?=[ \t]{1,8}(?-i:[A-Z]))", re.IGNORECASE)
+_PANDOC_CAPTION = re.compile(r"[ \t]{0,3}(?:Table)?:[ \t]+(\S.*)")  # ": Text" or "Table: Text"
 _SENTENCE_END = re.compile(r"[.!?][\"”')\]]*[ \t]+(?=[\"“(\[*_]*[A-Z0-9])")
 _ABBREVIATION = re.compile(
     r"(?:\b(?:e\.g|i\.e|fig|figs|eq|eqs|ref|refs|al|vs|approx|ca|cf|no|dr|prof|sect)|\b[A-Z])\.$",
@@ -32,12 +38,16 @@ _ABBREVIATION = re.compile(
 
 @dataclass(frozen=True)
 class Row:
+    """One table row: its line number in the file and its cells."""
+
     line: int
     cells: tuple[str, ...]
 
 
 @dataclass(frozen=True)
 class Table:
+    """A Markdown pipe table, with the label and caption found next to it."""
+
     line: int
     label: str  # "Table 2", or "table at line 12" without a caption
     caption: str
@@ -47,6 +57,8 @@ class Table:
 
 @dataclass(frozen=True)
 class Sentence:
+    """One sentence, with the line it starts on and the title of its section."""
+
     line: int
     section: str
     text: str
@@ -54,6 +66,8 @@ class Sentence:
 
 @dataclass(frozen=True)
 class Document:
+    """A study as the checks see it: lines, section titles, tables, sentences and HTML comments."""
+
     raw: str
     lines: tuple[str, ...]  # with HTML comments blanked; same line numbers as the file
     comments: tuple[tuple[int, str], ...]
@@ -65,16 +79,13 @@ class Document:
     def section_of(self, line: int) -> str:
         return self.sections[line - 1]
 
-    def in_section(self, line: int, *words: str) -> bool:
-        title = self.section_of(line).lower()
-        return any(word in title for word in words)
-
     @property
     def visible(self) -> str:
         return "\n".join(self.lines)
 
 
 def split_row(line: str) -> tuple[str, ...]:
+    """The cells of a table line, without the outer pipes. An escaped pipe stays in its cell."""
     body = line.strip()
     body = body[1:] if body.startswith("|") else body
     body = body[:-1] if body.endswith("|") and not body.endswith("\\|") else body
@@ -86,23 +97,78 @@ def _is_separator(line: str) -> bool:
     return "|" in line and all(_SEPARATOR_CELL.fullmatch(cell) for cell in cells)
 
 
-def _find_caption(lines: list[str], start: int, end: int) -> tuple[str, str]:
-    """Look for a table caption just above, then just below, lines[start:end]."""
-    above = [line for line in lines[max(0, start - 4) : start] if line.strip()][::-1]
-    below = [line for line in lines[end : end + 4] if line.strip()]
-    for group in (above, below):
-        for line in group[:2]:
-            if "|" in line:
-                break
-            match = CAPTION.match(line)
-            if match and match[1].lower().startswith("tab"):
-                return f"Table {match[2]}", line.strip()
-    return f"table at line {start + 1}", ""
+def caption_at(lines: Sequence[str], number: int) -> re.Match[str] | None:
+    """The "Table N" or "Figure N" caption that starts on ``lines[number]``, if one does.
+
+    A caption without punctuation after the number counts only at the start of a paragraph,
+    so that a sentence wrapped onto its own line is not taken for one.
+    """
+    match = CAPTION.match(lines[number])
+    previous = lines[number - 1].strip() if number else ""
+    if match or (previous and not previous.startswith(("|", "<", "#"))):
+        return match
+    return _BARE_CAPTION.match(lines[number])
+
+
+def _caption_beside(lines: list[str], numbers: list[int]) -> tuple[int, str] | None:
+    """(line, table number) of a caption among the two nearest lines with text, up to another table."""
+    for number in numbers[:2]:
+        if "|" in lines[number]:
+            break
+        match = caption_at(lines, number)
+        if match and match[1].lower().startswith("tab"):
+            return number, match[2]
+    return None
+
+
+def _unlabelled_caption(lines: list[str], start: int, end: int) -> str:
+    """The caption pandoc writes without "Table N": ": Text", or the text inside a table's <div>."""
+    for number in (start - 1, start - 2, end, end + 1):
+        if 0 <= number < len(lines) and (match := _PANDOC_CAPTION.match(lines[number])):
+            return match[1].strip()
+    opening = next((n for n in range(start - 1, max(start - 4, -1), -1) if lines[n].startswith("<div")), None)
+    if opening is None:
+        return ""
+    inside = []
+    for number in [*range(opening + 1, start), *range(end, min(end + 8, len(lines)))]:
+        text = lines[number].strip()
+        if text.startswith("</div>"):
+            break
+        if text and not text.startswith("<"):
+            inside.append(text)
+    return " ".join(inside)
+
+
+def _label_tables(lines: list[str], spans: list[tuple[int, int]]) -> list[tuple[str, str]]:
+    """A label and a caption for each table, given as (first line, line after the last).
+
+    A document puts "Table N" above or below its tables. The side with more captions is
+    served first, so that one table does not take another's.
+    """
+    found = []
+    for start, end in spans:
+        above = [n for n in range(start - 1, max(start - 5, -1), -1) if lines[n].strip()]
+        below = [n for n in range(end, min(end + 4, len(lines))) if lines[n].strip()]
+        found.append((_caption_beside(lines, above), _caption_beside(lines, below)))
+    below_first = sum(b is not None for _, b in found) > sum(a is not None for a, _ in found)
+    chosen: dict[int, tuple[int, str]] = {}
+    taken: set[int] = set()
+    for side in (1, 0) if below_first else (0, 1):
+        for index, candidates in enumerate(found):
+            caption = candidates[side]
+            if index not in chosen and caption and caption[0] not in taken:
+                chosen[index] = caption
+                taken.add(caption[0])
+    return [
+        (f"Table {chosen[i][1]}", lines[chosen[i][0]].strip())
+        if i in chosen
+        else (f"table at line {start + 1}", _unlabelled_caption(lines, start, end))
+        for i, (start, end) in enumerate(spans)
+    ]
 
 
 def _tables(lines: list[str]) -> tuple[list[Table], set[int]]:
-    tables: list[Table] = []
-    used: set[int] = set()
+    spans: list[tuple[int, int]] = []
     index = 0
     while index < len(lines) - 1:
         if "|" not in lines[index] or not _is_separator(lines[index + 1]):
@@ -111,11 +177,14 @@ def _tables(lines: list[str]) -> tuple[list[Table], set[int]]:
         end = index + 2
         while end < len(lines) and "|" in lines[end] and lines[end].strip():
             end += 1
-        label, caption = _find_caption(lines, index, end)
-        rows = tuple(Row(n + 1, split_row(lines[n])) for n in range(index + 2, end))
-        tables.append(Table(index + 1, label, caption, split_row(lines[index]), rows))
-        used.update(range(index, end))
+        spans.append((index, end))
         index = end
+    tables: list[Table] = []
+    used: set[int] = set()
+    for (start, end), (label, caption) in zip(spans, _label_tables(lines, spans), strict=True):
+        rows = tuple(Row(n + 1, split_row(lines[n])) for n in range(start + 2, end))
+        tables.append(Table(start + 1, label, caption, split_row(lines[start]), rows))
+        used.update(range(start, end))
     return tables, used
 
 
@@ -171,6 +240,7 @@ def _front_matter(lines: list[str]) -> dict[int, str]:
 
 
 def parse(raw: str) -> Document:
+    """Split a study into the parts the checks read. Line numbers stay those of the file."""
     comments, visible = _split_comments(raw)
     lines = visible.split("\n")
     tables, table_lines = _tables(lines)

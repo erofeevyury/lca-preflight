@@ -42,11 +42,14 @@ _OTHER_QUOTE = re.compile(r"“([^“”]{1,1500})”|`([^`]{1,1500})`")
 _OPENS_AFTER = frozenset(" \t([{-—–/|*_:=>'‘“")
 _CLOSES_BEFORE = frozenset(" \t.,;:!?)]}<>[(-—–/|*_'’”…")
 _DOCUMENT = re.compile(r"(ILCD-PROV|LAURENT-2020)[ ,]*(.*)")
-_ILCD_PLACE = re.compile(r"\b(\d+(?:\.\d+)+) +([IVXL]+(?:(?: *, *| +and +)[IVXL]+)*)")
+# Bounded repeats: a long run of dotted numbers must not stall the reader.
+_ILCD_PLACE = re.compile(r"\b(\d{1,3}(?:\.\d{1,3}){1,6}) +([IVXL]+(?:(?: *, *| +and +)[IVXL]+)*)")
 
 
 @dataclass(frozen=True)
 class Finding:
+    """One finding, as read from a review report."""
+
     id: str
     rule_id: str
     related: tuple[str, ...] = ()
@@ -64,6 +67,8 @@ class Finding:
 
 @dataclass
 class Report:
+    """A review report, from Markdown or JSON, with the faults met while reading it."""
+
     kind: str  # "markdown" or "json"
     findings: list[Finding] = field(default_factory=list)
     nothing_found: list[str] = field(default_factory=list)
@@ -244,16 +249,18 @@ def _listed_rules(lines: list[str]) -> list[str]:
 def _stated_counts(row: str) -> dict[str, int]:
     """The numbers in the run record, written "3 major" or "Major 3"."""
     low = row.lower()
-    counts = {name: int(n) for n, name in re.findall(r"(\d+) (major|moderate|minor|note)", low)}
-    counts |= {name: int(n) for name, n in re.findall(r"\b(major|moderate|minor|note)s?\b:? (\d+)", low)}
-    unassessed = re.search(r"could not be assessed:? (\d+)", low) or re.search(
-        r"(\d+)[^|;,.·\d]{0,40}?could not be assessed", low
+    # At most six digits: int() refuses numbers of thousands of digits.
+    counts = {name: int(n) for n, name in re.findall(r"(\d{1,6}) (major|moderate|minor|note)", low)}
+    counts |= {name: int(n) for name, n in re.findall(r"\b(major|moderate|minor|note)s?\b:? (\d{1,6})", low)}
+    unassessed = re.search(r"could not be assessed:? (\d{1,6})", low) or re.search(
+        r"(\d{1,6})[^|;,.·\d]{0,40}?could not be assessed", low
     )
     counts["cannot_assess"] = int(unassessed[1]) if unassessed else 0
     return counts
 
 
 def parse_markdown(text: str) -> Report:
+    """Read a report written in the skill's Markdown layout."""
     lines = text.split("\n")
     report = Report("markdown")
     index = 0
@@ -293,8 +300,8 @@ def parse_markdown(text: str) -> Report:
     for match, entry in entries:
         if match[1] not in known:
             known.add(match[1])
-            source = re.search(r"Source: ([^)]*)\)", entry)
-            related = re.search(r"related: ([^);]*)", entry)
+            source = re.search(r"Source: ([^)]{0,500})\)", entry)
+            related = re.search(r"related: ([^);]{0,200})", entry)
             report.findings.append(
                 Finding(
                     id=match[1],
@@ -352,10 +359,15 @@ def _strings(value: Any) -> list[str]:
 
 
 def parse_json(text: str) -> Report:
+    """Read a JSON report. Differences from review_output.schema.json become problems."""
     try:
         data = json.loads(text)
-    except (json.JSONDecodeError, RecursionError) as error:
+    except json.JSONDecodeError as error:
         raise InputError(f"The report is not valid JSON: {error}") from error
+    except RecursionError as error:
+        raise InputError("The report is nested too deeply to read.") from error
+    except ValueError as error:  # json raises this for a number of thousands of digits
+        raise InputError("The report holds a number too long to read.") from error
     if not isinstance(data, dict) or "findings" not in data:
         raise InputError('This does not look like an LCA Preflight report: no "findings" list.')
     report = Report("json")
@@ -395,6 +407,7 @@ def parse_json(text: str) -> Report:
 
 
 def parse(name: str, text: str) -> Report:
+    """Read a report as JSON or Markdown, going by the file name and the first character."""
     if name.lower().endswith(".json") or text.lstrip().startswith("{"):
         return parse_json(text)
     return parse_markdown(text)

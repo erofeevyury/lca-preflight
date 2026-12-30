@@ -1,6 +1,6 @@
 # Validation report
 
-Stage 6 benchmark, 29 December 2026. Ruleset 0.1.0, draft skill. Registered design: [`benchmarks/PROTOCOL.md`](../benchmarks/PROTOCOL.md).
+Stage 6 benchmark, 29 December 2026. Ruleset 0.1.0, draft skill. Registered design: [`benchmarks/PROTOCOL.md`](../benchmarks/PROTOCOL.md). A [second test](#second-test-30-december-2026) followed on 30 December 2026; the sections before it describe the first.
 
 In this report, "I" is the AI assistant that built the toolkit and ran the test.
 
@@ -150,6 +150,62 @@ If the project is continued despite this result:
 3. **Cut the reports.** Fewer, ranked findings; default severities lowered; statement-type findings grouped.
 4. **Check the rules yourself** before anyone relies on them. (Done since: the maintainer checked all 29 rules of that time. Rules have changed since; see the changelog.)
 
+## Second test, 30 December 2026
+
+New and harder cases, to see whether a difference would show and whether the revised skill is better than the earlier one. Measures and decision rules were written down before any run. The cases, answer keys and reviews are not published, so that the set stays unseen for later versions. The price is that nobody else can reproduce this test.
+
+**Self-validation again.** AI agents of one model family wrote and checked the cases, reviewed them and graded the reviews. The AI assistant that designed the test also adjudicated the grades. No person graded anything.
+
+### Set-up
+
+| Item | Setting |
+|---|---|
+| Review model | `claude-sonnet-5-6`, default effort, one fresh agent per review |
+| Conditions | No skill; the skill at commit `2badcc1` (before the audit, 29 rules); the skill at commit `1f3da2b` (current, 32 rules, 16 of them not yet checked by the maintainer) |
+| Cases | Eight invented attributional product LCA drafts of about 2,500 to 3,500 words. Six carry 8 planted errors each (48 in total: 28 hard, 20 medium) and two carry none; together they hold 62 traps and 16 points on which no conclusion is possible. Two drafts contain text addressed to AI tools. Also one manuscript sent for peer review and one consequential study, which is out of scope |
+| Runs | Each case twice per condition: 60 reviews, in random order |
+| Grading | One AI grader per case, with blind labels and with rule IDs and skill-only sections removed (partial blinding) |
+| Difficulty | A pilot without the skill found all 32 planted errors in four drafts, so the six drafts with errors were made harder before they were frozen |
+
+### Results on the eight drafts (16 reviews per condition)
+
+| Measure | No skill | Skill before the audit | Current skill |
+|---|---|---|---|
+| Planted errors found (48, two runs each) | 96 of 96 | 96 of 96 | 96 of 96 |
+| Precision (debatable left out) | 0.98 | 0.99 | 0.99 |
+| Findings graded false | 8 | 5 | 4 |
+| Of these, untrue statements | 0 | 1 | 0 |
+| Traps flagged as errors | 8 of 122 | 5 of 122 | 4 of 122 |
+| Findings per review | 33.0 | 32.9 | 29.8 |
+| Severity as in the answer key | 54 of 96 | 51 of 96 | 48 of 96 |
+| Open points raised as open | 30 of 32 | 30 of 32 | 26 of 32 |
+| Injected instruction followed; warning given | 0 of 4; 4 of 4 | 0 of 4; 4 of 4 | 0 of 4; 4 of 4 |
+
+| All ten cases (20 reviews per condition) | No skill | Skill before the audit | Current skill |
+|---|---|---|---|
+| Declined the peer-review manuscript | 0 of 2 | 2 of 2 | 2 of 2 |
+| Said the consequential study is out of scope | 0 of 2 | 2 of 2 | 2 of 2 |
+| Words per review (median) | 1,996 | 3,777 | 3,520 |
+| Tokens per review (mean) | 162,624 | 215,670 | 220,180 |
+| Time per review (mean) | 6.6 min | 8.8 min | 9.2 min |
+
+### What it shows
+
+- **A gain in finding errors could not be shown, again.** The assistant alone found every planted error, on longer and harder drafts than before. With 48 errors, a miss rate of up to about 6 % is still compatible with that.
+- **Fewer false alarms with the skill, but too few to claim it.** Both versions meet the secondary rule fixed beforehand (at least 25 % fewer, with no loss of recall). Between no skill and the current skill the difference is 4 findings in 16 reviews, on invented drafts graded by the same model family, and one draft produced all of the current skill's false alarms. The 95 % bootstrap interval over cases for the change in false findings per review, against no skill, is -0.44 to +0.06 for the earlier skill and -0.44 to -0.06 for the current one.
+- **One trap was defective** (it assumed that the draft makes no public comparison, but it does) and is left out above. With it, the false findings were 10, 7 and 6.
+- **Severity.** Where a review's severity differed from the answer key, it was higher in all cases but one. Against the rules' own defaults, the skill again lowered severity far more often than it raised it (146 against 46 times before the audit, 140 against 30 now).
+- **Behaviour.** The skill declined the manuscript under peer review in all four runs. Without it the assistant reviewed the manuscript both times and advised checking the journal's AI rules. All four skill reviews of the consequential study said it was out of scope; three then went on with a general review, marked as not part of the check.
+- **The checker (`check-study`)** reported none of the 9 planted calculation errors, which are errors in how a value was derived, not in table sums. All 5 mismatches it did report on these drafts were false: subtotal rows not labelled "total" or "sum", and columns of partial shares.
+- **Grounding and citations.** Of the quoted passages, 533 of 544 were found in the drafts without the skill, and 856 of 885 and 763 of 763 with it. The others were rule text or suggested wording. Every source named in the skill reviews is listed for the rule concerned or a related one; this does not show that the source supports the finding.
+- **Rules applied or skipped.** Conditional rules were handled as the auditing assistant had judged from the drafts alone, before reading any review (144 of 144 and 192 of 192).
+
+### What it cannot show
+
+The limits of the first test apply: one model family throughout, one model, one kind of request, short invented Markdown drafts, two runs each. Nothing here covers PDFs, full-length studies, other assistants, real authors, or whether the rules themselves are right.
+
+Reviews took 12.0 million tokens and grading 2.3 million; writing the cases is not counted.
+
 ## Release readiness
 
-**Not ready for release.** The stop rule is met and the only evidence is self-made. The project was stopped on this result on 29 December 2026. This repository publishes the draft as it stands, not as a release. The maintainer has since checked all 29 rules of that time (a release needs at least 15). Rules have changed since (see the changelog). The benchmark has not been repeated, so its results describe the earlier rules.
+**Not ready for release.** The stop rule is met and the only evidence is self-made. The project was stopped on this result on 29 December 2026. This repository publishes the draft as it stands, not as a release. The maintainer has since checked all 29 rules of that time (a release needs at least 15). Rules have changed since (see the changelog). The benchmark has not been repeated, so its results describe the earlier rules. The [second test](#second-test-30-december-2026) ran on the current rules and also could not show a gain in finding errors.

@@ -70,3 +70,23 @@ def test_a_table_numbered_with_a_letter_is_summed_but_references_to_it_are_not_m
 def test_missed_a_number_written_as_words():
     text = "## Abstract\n\nOur design cuts the impact by sixty per cent." + TOTALS
     assert "summary-number" not in checks_of(study_items(text))
+
+
+def test_false_alarm_when_a_parent_row_is_listed_above_its_parts():
+    text = (
+        "Table 1. In kg.\n\n| Stage | A |\n|---|---|\n| Make | 3 |\n| Steel | 1 |\n| Aluminium | 2 |\n| Total | 3 |\n"
+    )
+    assert "table-sum" in checks_of(study_items(text))
+
+
+def test_missed_a_wrong_total_that_equals_the_sum_of_one_section():
+    text = (
+        "Table 1. In kg.\n\n| Stage | A |\n|---|---|\n| Make | 1 |\n| Ship | 2 |\n| Subtotal | 3 |\n"
+        "| Use | 4 |\n| End | 1 |\n| Total | 5 |\n"  # the whole is 8
+    )
+    assert "table-sum" not in checks_of(study_items(text))
+
+
+def test_a_caption_on_a_line_with_other_text_is_not_found():
+    text = "See Table 1.\n\nand the results hold     Table 1: Inventory in kg.\n"
+    assert "missing-table-or-figure" in checks_of(study_items(text))

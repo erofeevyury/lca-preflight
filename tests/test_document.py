@@ -32,7 +32,7 @@ def test_sections_tables_comments_and_sentences():
     table = doc.tables[0]
     assert (table.label, table.line, table.header) == ("Table 1", 11, ("Stage", "A"))
     assert table.rows[0].cells == ("Use | wash", "1")
-    assert doc.in_section(18, "conclusion")
+    assert "conclusion" in doc.section_of(18).lower()
     assert [s.text for s in doc.sentences if s.section == "Conclusions"] == ["- A bullet", "- Another bullet"]
 
 

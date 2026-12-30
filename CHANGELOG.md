@@ -15,6 +15,12 @@ Versions follow [semantic versioning](https://semver.org). A version is a **rele
 - New rule SB-04: offsets and outside carbon credits are kept out of the results (ILCD 6.6 VII).
 - New rule LI-08: field emissions for farm and forest products (ILCD 7.4.4.1 I).
 - New rule RC-05: a stated critical review can be traced (ILCD 10.3 IV).
+- Checks on tables: section totals and subtotals named at the end no longer cause false mismatches; columns headed "Climate change", "per functional unit" or "t CO2e/year" are now summed; CO2e spellings count as one unit; "Total nitrogen" rows are not read as totals; partial and share columns are left out of row totals.
+- Masses in a summary: "kg concrete" or "g COD" is no longer read as carbon dioxide; "Mg" is read as a tonne, not a milligram; kt, Mt and Gt are compared.
+- Numbers: "0,125" is read as a decimal comma, not as 125; thousands separated by spaces are read; ranges and footnoted cells are no longer misread; totals of numbers longer than 28 digits are added exactly. Summaries may give differences between totals and rounded values ("about 5,300").
+- Captions: "Table 4 Results" without punctuation, indented or numbered lines from PDF text and captions below tables are read.
+- Output and failures: control characters are removed from all output; a fault in the tool exits with 2, not 1; unreadable reports end with a message.
+- Speed: large summaries, long source lines and repeated AI instructions no longer stall the checks. An instruction to an AI tool is now reported once per line.
 - LI-05 no longer presents substitution as the only ILCD route: allocation is the fallback in Situations A, B and C1 and the method in C2. LI-04 covers every goal situation and the two allocation steps.
 - GS-01, GS-02, GS-05, GS-06, SB-02, LI-07, IA-01, IA-02 and RC-04 corrected or extended, mostly to avoid false findings. RC-01 now defaults to major, in line with the severity definition. Changed and new rules are marked as not yet checked by the maintainer.
 

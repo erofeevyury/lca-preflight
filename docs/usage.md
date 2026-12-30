@@ -14,7 +14,7 @@ The checks read Markdown or plain text in UTF-8.
 | LaTeX | `pandoc main.tex -s -t gfm -o study.md` (`-s` keeps the abstract) |
 | PDF | Not read. Use the Word or LaTeX source |
 
-Conversion can lose things. Table captions and numbers may move or vanish, a table with merged cells may become HTML (not summed), and hidden text or comments may not survive. Line numbers in the results refer to `study.md`.
+Conversion can lose things. Table captions and numbers may move or vanish (pandoc drops LaTeX table numbers; their captions are still read for units), a table with merged cells may become HTML (not summed), and hidden text or comments may not survive. Line numbers in the results refer to `study.md`.
 
 ## 2. Check the study
 
@@ -64,7 +64,7 @@ Add `--json` for machine-readable output. The same input gives the same output.
 |---|---|
 | 0 | Nothing beyond notes. **Not** a statement that the study is good |
 | 1 | Something to look at |
-| 2 | The check could not run; the message says why |
+| 2 | The check could not run; the message says why. A fault in the tool also ends with 2 and asks you to report it |
 
 ## A routine before you submit
 

@@ -39,15 +39,15 @@ Reads one Markdown or plain-text file. Kinds: **mismatch** is computed from your
 
 | ID | Kind | Raised when |
 |---|---|---|
-| `table-sum` | mismatch | A column does not add up to its "Total" or "Sum" row. Subtotals and "of which" rows are taken into account |
-| `row-sum` | mismatch | The last column is headed "Total" and a row does not add up to it |
+| `table-sum` | mismatch | A column does not add up to its "Total" or "Sum" row. Subtotals, section totals and "of which" rows are allowed for: a total is reported only if no such reading fits it |
+| `row-sum` | mismatch | The last column is headed "Total" and a row does not add up to it. Share columns, and columns that may repeat others (a subtotal, "A1-A3"), are allowed for |
 | `share-total` | mismatch | A column of shares does not come to 100% |
 | `no-unit` | hint | A table of numbers shows no unit anywhere near it |
 | `mixed-units` | hint | A table has a total row and one column mixes units |
-| `summary-number` | hint | A number in the abstract, summary or conclusions is not in the text or tables and cannot be derived from them |
+| `summary-number` | hint | A percentage or CO2 mass in the abstract, summary or conclusions is not in the text or tables and cannot be derived from them. The difference between two totals counts as derived, and "about 5,300" may be rounded. Masses are read in mg, g, kg, t, Mg, kt, Mt and Gt; "MT" is not, as it can mean a metric tonne or a million tonnes |
 | `fu-statements`, `reference-flow-statements` | hint | The functional unit or reference flow is worded in more than one way |
 | `result-basis` | hint | Something is given "per" a thing the functional unit does not name |
-| `missing-table-or-figure` | hint | "Table 3" or "Figure 2" is referred to, but the file has no such caption |
+| `missing-table-or-figure` | hint | "Table 3" or "Figure 2" is referred to, but the file has no such caption. A caption starts a line: "Table 3." or, at the start of a paragraph, "Table 3 Results" |
 | `no-wording` | hint | No related word for one of 22 topics (goal, functional unit, boundary, data quality, sensitivity and so on) |
 | `no-version` | hint | A named database, method or program has no version or year next to it |
 | `unnamed-database` | hint | "A commercial database" and similar, with no name |
@@ -60,7 +60,7 @@ Reads one Markdown or plain-text file. Kinds: **mismatch** is computed from your
 
 **Rounding.** Each number is taken as accurate to half a unit of its last digit. A total passes if it differs from the sum of its parts by no more than all those half units together.
 
-**Not summed, and said so.** A total labelled with words such as "excluding", "biogenic" or "only"; a column with a cell that is not a plain number (a range, "<0.1"); totals written with a decimal comma. Columns headed "mean", "ratio", "factor", "change" and similar are not summed and are not listed.
+**Not summed, and said so.** A total labelled with words such as "excluding", "biogenic" or "only"; a column with a cell that is not a plain number (a range, "<0.1"); numbers written with a decimal comma. Columns of years, IDs or units, and columns headed "mean", "ratio", "factor", "change" and similar, are not summed; a note names them. "Climate change" and "land use change" are impacts and are summed.
 
 The arithmetic here covers Markdown tables only. [QEDCheck](https://github.com/qedcheck/qedcheck) is a fuller arithmetic and statistics checker for LaTeX, CSV and PDF. Version 0.1.3 did not read Markdown or Word, which is why these checks exist.
 
@@ -96,6 +96,9 @@ Tests in `tests/` hold these in place, so a change in behaviour shows up.
 | A wrong percentage that happens to equal another number derived from the tables | Missed |
 | A percentage computed from rows the sentence does not name | False alarm |
 | "Per serving" where the functional unit says "one hot drink" | False alarm |
+| A parent row listed above its parts ("Make", then "Steel" and "Aluminium") | False alarm |
+| A wrong total that equals the sum of one section of the table | Missed |
+| A caption on the same line as other text (two columns in text taken from a PDF) | Reported as missing |
 | "No sensitivity analysis was done" | Counts as mentioned, so no hint |
 | A topic described without the expected words | False alarm |
 | Tables as images, as aligned text or in HTML | Not summed (a note says so when the code can tell) |
@@ -108,4 +111,4 @@ Tests in `tests/` hold these in place, so a change in behaviour shows up.
 
 ## Input safety
 
-The tool reads the files you name and writes only to the screen. It runs no code from them, opens no network connection and keeps nothing. Files over 2 MB, binary files and files that are not UTF-8 are refused. Study text is stripped of control characters before it is shown.
+The tool reads the files you name and writes only to the screen. It runs no code from them, opens no network connection and keeps nothing. Files over 2 MB, binary files and files that are not UTF-8 are refused. Control and invisible characters are removed from everything shown, including labels and IDs taken from your files.
